@@ -24,11 +24,13 @@ def replay():
             copy = Path(tmp) / folder
             copytree(source, copy)
             published = json.loads((source / "audit.json").read_text(encoding="utf8"))
-            actual = auditor.check(copy)
+            auditor.check(copy)
+            actual = json.loads((copy / "audit.json").read_text(encoding="utf8"))
             if {k: v for k, v in actual.items() if k not in ("wall_s", "cpu_s")} != {
                 k: v for k, v in published.items() if k not in ("wall_s", "cpu_s")
             }:
-                raise ValueError("Historical independent replay differs for " + tag)
+                keys = [k for k in actual if k not in ("cpu_s", "wall_s") and actual[k] != published.get(k)]
+                raise ValueError(f"Historical independent replay differs for {tag} at {keys}")
             receipts[tag] = {"status": actual["status"], "counts": actual["counts"],
                              "seconds": actual["wall_s"]}
     return {"status": "passed", "baseline": "9572083", "workbench": sealed["workbench"],

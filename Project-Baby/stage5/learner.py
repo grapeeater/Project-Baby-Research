@@ -9,7 +9,7 @@ from functools import lru_cache
 
 import numpy as np
 
-from stage4.history_learner import ALPHABET, bank, bank_bytes, simulate
+from stage4.history_learner import ALPHABET, bank, bank_bytes, bit_entropy, simulate
 
 
 @lru_cache(maxsize=1)
@@ -61,9 +61,100 @@ def indexed_bits(word, alive):
     return labels[alive, state]
 
 
+def _mask(bits):
+    return int.from_bytes(np.packbits(bits, bitorder="little").tobytes(), "little")
+
+
+class _CostTree:
+    """One-step rollout of a full acquisition tree; exact for small committees."""
+    def __init__(self, rows, candidates, weights):
+        self.full = (1 << len(weights)) - 1
+        self.rows = [(w, _mask(row), len(w) + 1) for row, w in zip(rows, candidates, strict=True)]
+        self.classes = [(_mask(weights == v), float(v)) for v in np.unique(weights)]
+        self.cache = {}
+
+    def mass(self, mask):
+        return sum((m & mask).bit_count() * w for m, w in self.classes)
+
+    def choices(self, mask):
+        # Words are in increasing price order. Identical binary partitions have
+        # the same future value, so only their cheapest representative matters.
+        total = self.mass(mask)
+        seen = set()
+        choices = []
+        for word, supporters, cost in self.rows:
+            yes = supporters & mask
+            no = mask ^ yes
+            key = min(yes, no)
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            chance = self.mass(yes) / total
+            entropy = bit_entropy(chance)
+            choices.append((entropy / cost, word, cost, yes, no, chance))
+        return choices
+
+    def after(self, choice):
+        _, _, cost, yes, no, p = choice
+        return cost + p * self.followup(yes) + (1 - p) * self.followup(no)
+
+    def followup(self, mask):
+        if not mask & (mask - 1):
+            return 0.
+        if mask not in self.cache:
+            choices = self.choices(mask)
+            if not choices:
+                value = 0.   # Remaining words cannot separate this leaf.
+            elif mask.bit_count() <= 8:
+                value = min(self.after(c) for c in choices)
+            else:
+                value = self.after(max(choices, key=lambda c: c[0]))
+            self.cache[mask] = value
+        return self.cache[mask]
+
+    def select(self):
+        choices = self.choices(self.full)
+        if not choices:
+            return None
+        n = self.full.bit_count()
+        if n > 160:
+            # Full rollouts on the largest prior would exceed the decision
+            # deadline. Use one-step information price until it is tractable.
+            choice = max(choices, key=lambda c: c[0])
+            return choice[1], "large_committee_split", None
+        if n <= 8:
+            shortlist = choices
+        else:
+            shortlist = sorted(choices, key=lambda c: -c[0])[:6]
+        value, choice = min(((self.after(c), c) for c in shortlist), key=lambda x: x[0])
+        return choice[1], "expected_followup_cost", value
+
+
+def _behavior_distances(leader, others):
+    """Exact disagreement probability for a random future button trajectory.
+
+    After each prefix, stop with probability 1/8, otherwise press one uniform
+    button. A product-machine linear system sums the entire infinite horizon.
+    This developmental prior uses no board identity, test words or responses.
+    """
+    transitions, labels = bank()[:2]
+    width = transitions.shape[1]
+    pairs = width * width
+    left = transitions[leader, :, None, :].astype(int)
+    right = transitions[others, None, :, :].astype(int)
+    successors = (left * width + right).reshape(len(others), pairs, len(ALPHABET))
+    system = np.broadcast_to(np.eye(pairs), (len(others), pairs, pairs)).copy()
+    boards = np.arange(len(others))[:, None]
+    origins = np.arange(pairs)[None, :]
+    for column in range(len(ALPHABET)):
+        system[boards, origins, successors[:, :, column]] -= (7 / 8) / len(ALPHABET)
+    disagree = (labels[leader, :, None] != labels[others, None, :]).reshape(len(others), pairs)
+    return np.linalg.solve(system, (disagree / 8)[..., None])[..., 0, 0]
+
+
 class Learner:
     def __init__(self, method="consistent"):
-        if method != "consistent":
+        if method not in ("consistent", "adaptive"):
             raise ValueError(f"Unknown inference method {method}")
         self.method = method
         self.obs = {}
@@ -110,6 +201,8 @@ class Learner:
         counts_prior = prior[sizes[self.alive]]
         # A bit of description cost for each additional state. Inside each
         # size class every distinct reachable minimal machine is equiprobable.
+        if self.method == "adaptive":
+            return counts_prior
         return np.ldexp(counts_prior, -sizes[self.alive].astype(int))
 
     def _bits(self, word):
@@ -121,6 +214,8 @@ class Learner:
         self.verify()
         candidates = sorted((tuple(w) for w in menu if len(w) + 1 <= remaining_cost
                              and tuple(w) not in self.obs), key=lambda w: (len(w), w))
+        if self.method == "adaptive" and len(self.alive):
+            return self._choose_adaptive(candidates)
         weights = self._weights()
         total = float(weights.sum())
         confidence = float(weights.max() / total)
@@ -147,6 +242,44 @@ class Learner:
         value, word, probability = best
         self.last.update(mode="disagreement_per_cost", probability_one=probability,
                          disagreement_per_cost=value)
+        return word
+
+    def _choose_adaptive(self, candidates):
+        n = len(self.alive)
+        self.last = dict(survivors=n)
+        if n == 1:
+            self.last["mode"] = "identified_in_index"
+            return None
+        if not candidates:
+            self.last["mode"] = "no_affordable_disagreement"
+            return None
+        sizes, readings, lookup, priors = bank()[2:]
+        # Robust stopping uses equal total prior mass per complexity stratum.
+        # This provides a second, less simplicity-biased interpretation of the
+        # same observations than the per-extra-state discount in candidate one.
+        weights = priors[sizes[self.alive]]
+        if n <= 64:
+            leader_idx = int(np.argmax(weights))
+            distances = _behavior_distances(self.alive[leader_idx], self.alive)
+            risk = float(weights @ distances / weights.sum())
+            self.last["forecast_disagreement"] = risk
+            # Guard against a high average agreement hiding one consequential
+            # alternative. A rival changing >=1/4 of future predictions is
+            # worth a direct challenge even when its individual prior is tiny.
+            self.last["max_forecast_disagreement"] = float(distances.max())
+            if risk <= .001 and distances.max() <= .25:
+                self.last["mode"] = "bounded_forecast_risk"
+                return None
+        if all(w in lookup for w in candidates):
+            rows = readings[np.ix_([lookup[w] for w in candidates], self.alive)]
+        else:
+            rows = [self._bits(w) for w in candidates]
+        plan = _CostTree(rows, candidates, weights).select()
+        if plan is None:
+            self.last["mode"] = "no_affordable_disagreement"
+            return None
+        word, mode, expected_cost = plan
+        self.last.update(mode=mode, estimated_followup_including_query=expected_cost)
         return word
 
     def predict(self, word):
