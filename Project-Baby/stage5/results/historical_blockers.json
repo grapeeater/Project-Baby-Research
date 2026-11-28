@@ -1,0 +1,26 @@
+{
+  "binary": {
+    "boards": 48,
+    "spent": 3809,
+    "unique": 2,
+    "wrong": 0,
+    "wrong_ambiguous": 0,
+    "wrong_determinate": 0,
+    "unanimous_queries": 99,
+    "spent_after_unique": 10,
+    "contradictory_boards": 0,
+    "evidence_rule_conflicts": 0
+  },
+  "ternary": {
+    "boards": 48,
+    "spent": 3811,
+    "unique": 25,
+    "wrong": 151,
+    "wrong_ambiguous": 109,
+    "wrong_determinate": 42,
+    "unanimous_queries": 266,
+    "spent_after_unique": 381,
+    "contradictory_boards": 11,
+    "evidence_rule_conflicts": 21
+  }
+}

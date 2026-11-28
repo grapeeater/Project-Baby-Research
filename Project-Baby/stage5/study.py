@@ -163,7 +163,7 @@ def run(out,dev,candidate):
 
     if candidate not in CANDIDATES:
         raise ValueError("Unknown candidate")
-    if not dev and P.get("official_candidate",candidate)!=candidate:
+    if not dev and P.get("official_candidate")!=candidate:
         raise ValueError("Candidate differs from the registered official choice")
     methods=[candidate,*[m for m in P["methods"] if m not in CANDIDATES]]
     if sorted(methods)!=sorted([candidate,"residual","version","suffix"]):
@@ -180,7 +180,8 @@ def run(out,dev,candidate):
     files=[*sorted(ROOT.glob("*.py")),*sorted(ROOT.glob("*.json")),PROJECT/"accounting.py",
            *[old/name for name in ("__init__.py","history_study.py","history_learner.py",
               "history_world.py","history_analysis.py","history_verify.py","verify.py","study.py",
-              "learner.py","world.py","public.py","analysis.py","history_protocol.json","protocol.json")]]
+              "learner.py","world.py","public.py","analysis.py","history_protocol.json","protocol.json",
+              "combined/__init__.py","combined/__main__.py","combined/history_diagnosis.py")]]
     if not dev:
         for f in files:
             blob=subprocess.check_output(["git","show",f"{commit}:{f.relative_to(repo).as_posix()}"],cwd=repo)

@@ -1,0 +1,21 @@
+{
+  "official_candidate": "consistent",
+  "development_rank": {
+    "consistent": [
+      false,
+      -0.1597222222222222,
+      0.0
+    ],
+    "adaptive": [
+      false,
+      -0.1597222222222222,
+      -0.006756756756756577
+    ]
+  },
+  "order": [
+    "passed all existing gates",
+    "worst paired accuracy or joint-goal lower bound",
+    "worst paired saving lower bound"
+  ],
+  "formal_worlds_opened": false
+}
