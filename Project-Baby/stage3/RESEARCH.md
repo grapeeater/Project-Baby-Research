@@ -1,0 +1,11 @@
+# Research basis
+
+Stage II's best fixed forgetting rate matched the learner that adapted its rate. Both shared the same test-selection calculation. Stage III therefore changes what gets updated: it fits the expected return of an investigation routine from ordinary completed jobs. Only the routine actually executed supplies a training target.
+
+Callaway and colleagues showed how features approximating the value of information can guide selection of computations. We borrow the separation between task actions and the decision to spend resources on further information. Baby pays for physical observations and learns her strategy scores from realized earnings. The paper's results concern the authors' tasks. [Callaway et al., Learning to Select Computations, UAI 2018](https://arxiv.org/abs/1711.06892)
+
+Li and colleagues distinguish disjoint linear reward models from models that share features across alternatives in contextual bandits. This motivates both the candidate and its strongest strategy-learning control. Both receive the same public context and delayed, chosen-action feedback. An advantage against a frozen scheduler alone cannot distinguish the proposed sharing from ordinary contextual learning. [Li et al., A Contextual-Bandit Approach to Personalized News Article Recommendation, WWW 2010](https://arxiv.org/abs/1003.0146)
+
+Sutton, Precup and Singh describe temporally extended actions with an internal policy and termination. Here, an investigation routine can branch on a test result, while strategy selection runs on a slower eight-job clock. These options and their allowed horizons are engineered. The empirical question is whether choosing among them gets better with experience. [Sutton, Precup and Singh, Between MDPs and Semi-MDPs, 1999](https://www.sciencedirect.com/science/article/pii/S0004370299000521)
+
+The block score contains the route reward and every paid observation and route fee. It captures some delayed effects but can credit chance rewards or miss a consequence beyond the block. The isolated evaluator measures such effects after execution at multiple horizons. The deployed learner has no access to those forks. No novelty or general regret guarantee follows for a changing, partially observed world.

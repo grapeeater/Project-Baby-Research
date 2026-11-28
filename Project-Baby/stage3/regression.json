@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "manifests": {
+    "stage1": {
+      "frozen_files": 19,
+      "source_revision": "88c9a3a2792623ad0f0ee110b4ab62a7b0d53a67"
+    },
+    "stage2": {
+      "frozen_files": 17,
+      "source_revision": "d9d6e8cfa00901f400677246f33a50373e1cd389"
+    }
+  },
+  "sealed_sha256": {
+    "results/official/manifest.json": "2186a43917fdb97e6482954cc5dd2552692eab8060cae9a7c015e33a0a05d081",
+    "results/official/summary.json": "de8c4b3da02eb9bcbd61484b039a2f4deb82663a833f360840a69dda05a44efd",
+    "results/official/evidence_audit.json": "ced03b48060f99124a01865d55e5fd0220d0ff0d890d3b5cde710ee02353ca44",
+    "stage2/results/official/manifest.json": "ef6906cd309d1df0afc8ab675b2b00452aec6d8fcfef9eeb2ac04a6a6cc78e27",
+    "stage2/results/official/summary.json": "45bf88fff0d8fe137f9133cf6623f757c02716138dbd637db079bd0ea1034b0c",
+    "stage2/results/official/audit.json": "6658e21dcf40fbab33eec9d878db2f475ec64ad00bf5f379e925d805206417fd",
+    "stage2/results/official/effects.json": "008a006184d7492342ad3adfa5e0f7c2c6b96d736d11480d09d320c4cf65f411",
+    "stage2/results/official/checkpoint_check.json": "208b26412f2f8b5a3c7c1574279f62474cdf80d657f09af2469ec3c79422e157"
+  },
+  "stage1": {
+    "workers": 64,
+    "events": 85032,
+    "paid_reads": 21918,
+    "eval_decision_ns": 1285842500,
+    "scored_episodes": 13824,
+    "discovery_actions": 51408,
+    "discovery_probe_fee": 41416,
+    "discovery_resets": 15360,
+    "discovery_successes": 9476,
+    "discovery_failures": 5884,
+    "discovery_abstentions": 0
+  },
+  "stage2": {
+    "jobs": 134400,
+    "production_ticks": 537600,
+    "diagnostics": 19625,
+    "records": 268800,
+    "matched_effects": 839,
+    "checkpoints": {
+      "status": "passed",
+      "restored_states": 1092,
+      "restored_branch_starts": 1008
+    }
+  },
+  "verified_outputs": [
+    "Stage I audit",
+    "Stage II audit excluding elapsed seconds",
+    "Stage II effects",
+    "Stage II checkpoint restoration"
+  ],
+  "wall_s": 50.98400000005495
+}

@@ -1,12 +1,14 @@
 # Project Baby
 
-**Newborn Stage II** adds self-directed investigation. The desktop launcher opens the updated viewer with both stages available. [Read the Stage II findings](stage2/OWNER_REPORT.md) · [Watch a recorded investigation](Watch%20One%20Investigation.cmd) · [Reproduce Stage II](stage2/README.md)
+**Newborn Stage III** tests whether experience helps Baby choose better ways to investigate. Double-click **Follow Stage III.cmd** to watch a running experiment or revisit the saved evidence. [Owner report](stage3/OWNER_REPORT.md) · [Research assessment](stage3/ASSESSMENT.md) · [Reproduce Stage III](stage3/README.md)
+
+**Newborn Stage II** added self-directed investigation. [Read the Stage II findings](stage2/OWNER_REPORT.md) · [Watch a recorded investigation](Watch%20One%20Investigation.cmd) · [Reproduce Stage II](stage2/README.md)
 
 Baby is a local CPU experiment in learning when to pay for information before an irreversible action. The live viewer steps through actual decisions, observations, paid exploratory mistakes and revisions. The frozen study compares the same learned laws under three planners and a small independently trained GRU world model.
 
 ## Open the viewer
 
-Double-click **Start Baby Viewer.cmd** in this directory, or run the following in PowerShell.
+**Start Baby Viewer.cmd** opens the current Stage III viewer. For the original Stage I interactive session, run the following in PowerShell.
 
 ```powershell
 Set-Location "$env:USERPROFILE\Documents\DaveLM-Research-Lab\Project-Baby"
