@@ -1,0 +1,40 @@
+{
+  "novelty": {
+    "binary": {
+      "boards": 48,
+      "distinct_laws": 32,
+      "boards_with_previously_exposed_laws": 47
+    },
+    "ternary": {
+      "boards": 48,
+      "distinct_laws": 48,
+      "boards_with_previously_exposed_laws": 0
+    }
+  },
+  "stopped_with_unresolved_rules": [
+    {
+      "seed": 74414,
+      "board": 2,
+      "errors": 4,
+      "cost": 22,
+      "stop": {
+        "survivors": 595,
+        "leading_mass": 0.9929662522202484,
+        "mode": "risk_threshold"
+      },
+      "failed_joint_goals_in_world": 11
+    },
+    {
+      "seed": 76309,
+      "board": 1,
+      "errors": 3,
+      "cost": 59,
+      "stop": {
+        "survivors": 6,
+        "leading_mass": 0.9933661865049277,
+        "mode": "risk_threshold"
+      },
+      "failed_joint_goals_in_world": 0
+    }
+  ]
+}
