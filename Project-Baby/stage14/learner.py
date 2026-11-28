@@ -47,11 +47,8 @@ class Testing(Stage13):
         return i if failed != ANY else None
 
     def observe(self, before, action, advanced):
-        i = action[0]
-        if not advanced and before[i] == 0 and any(
-                j != i and before[j] < TOP and self._needs(i, j) > 0.5
-                for j in range(len(before))):
-            self.refuted = True       # the challenge did not succeed
+        if not advanced:
+            self.refuted = True       # a spare action is gone: stop challenging in this episode
         super().observe(before, action, advanced)
 
     def unanimous(self, pair):
