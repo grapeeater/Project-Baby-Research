@@ -1,0 +1,402 @@
+{
+  "groups": {
+    "binary": {
+      "consistent": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 48.666666666666664,
+        "distinct_goals": 6.75,
+        "alias": null,
+        "queries": 710,
+        "physical_training_units": 2336,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 300,
+        "strict_solved": 300,
+        "random_word_success": 0.17658107661822986,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 6.8125,
+        "max_bytes": 5824749
+      },
+      "residual": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 79.0625,
+        "distinct_goals": 6.75,
+        "alias": null,
+        "queries": 969,
+        "physical_training_units": 3795,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 300,
+        "strict_solved": 300,
+        "random_word_success": 0.17658107661822986,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 1.015625,
+        "max_bytes": 38595
+      },
+      "version": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 60.666666666666664,
+        "distinct_goals": 6.75,
+        "alias": null,
+        "queries": 891,
+        "physical_training_units": 2912,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 300,
+        "strict_solved": 300,
+        "random_word_success": 0.17658107661822986,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 7.34375,
+        "max_bytes": 5826386
+      },
+      "suffix": {
+        "accuracy": 0.8324652777777778,
+        "joint": 0.953125,
+        "shortest": 0.953125,
+        "cost": 78.0,
+        "distinct_goals": 6.75,
+        "alias": null,
+        "queries": 1152,
+        "physical_training_units": 3744,
+        "correct_predictions": 1918,
+        "predictions": 2304,
+        "solved": 366,
+        "goals": 384,
+        "shortest_solved": 366,
+        "strict_goals": 300,
+        "strict_solved": 282,
+        "random_word_success": 0.17658107661822986,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 1.65625,
+        "max_bytes": 168076
+      }
+    },
+    "ternary": {
+      "consistent": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 49.5,
+        "distinct_goals": 5.375,
+        "alias": 1.0,
+        "queries": 760,
+        "physical_training_units": 2376,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 324,
+        "strict_solved": 324,
+        "random_word_success": 0.11064493149408937,
+        "aliases_tested": 48,
+        "aliases_correct": 48,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 48,
+        "cpu_s": 7.1875,
+        "max_bytes": 5824797
+      },
+      "residual": {
+        "accuracy": 0.9631076388888888,
+        "joint": 0.859375,
+        "shortest": 0.859375,
+        "cost": 79.75,
+        "distinct_goals": 5.375,
+        "alias": 0.8333333333333334,
+        "queries": 1056,
+        "physical_training_units": 3828,
+        "correct_predictions": 2219,
+        "predictions": 2304,
+        "solved": 330,
+        "goals": 384,
+        "shortest_solved": 330,
+        "strict_goals": 324,
+        "strict_solved": 270,
+        "random_word_success": 0.11064493149408937,
+        "aliases_tested": 48,
+        "aliases_correct": 40,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 40,
+        "cpu_s": 1.65625,
+        "max_bytes": 158243
+      },
+      "version": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 49.75,
+        "distinct_goals": 5.375,
+        "alias": 1.0,
+        "queries": 765,
+        "physical_training_units": 2388,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 324,
+        "strict_solved": 324,
+        "random_word_success": 0.11064493149408937,
+        "aliases_tested": 48,
+        "aliases_correct": 48,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 48,
+        "cpu_s": 7.3125,
+        "max_bytes": 5825634
+      },
+      "suffix": {
+        "accuracy": 0.8033854166666666,
+        "joint": 0.671875,
+        "shortest": 0.671875,
+        "cost": 78.0,
+        "distinct_goals": 5.375,
+        "alias": 0.3125,
+        "queries": 1152,
+        "physical_training_units": 3744,
+        "correct_predictions": 1851,
+        "predictions": 2304,
+        "solved": 258,
+        "goals": 384,
+        "shortest_solved": 258,
+        "strict_goals": 324,
+        "strict_solved": 202,
+        "random_word_success": 0.11064493149408937,
+        "aliases_tested": 48,
+        "aliases_correct": 15,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 15,
+        "cpu_s": 5.015625,
+        "max_bytes": 180604
+      }
+    }
+  },
+  "comparisons": {
+    "binary": {
+      "version": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.19794986985595708,
+          "interval": [
+            0.19127858600596992,
+            0.20347791438979962
+          ]
+        }
+      },
+      "suffix": {
+        "accuracy": {
+          "effect": 0.1675347222222222,
+          "interval": [
+            0.14322916666666666,
+            0.19227430555555558
+          ]
+        },
+        "joint": {
+          "effect": 0.046875,
+          "interval": [
+            0.0,
+            0.09375
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.37606837606837606,
+          "interval": [
+            0.3659188034188034,
+            0.38381410256410253
+          ]
+        }
+      },
+      "strongest": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.19794986985595708,
+          "interval": [
+            0.19127858600596992,
+            0.20347791438979962
+          ]
+        }
+      },
+      "residual": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.3844336202153425,
+          "interval": [
+            0.3742733874273633,
+            0.3923758709220827
+          ]
+        }
+      }
+    },
+    "ternary": {
+      "version": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.004525338909071634,
+          "interval": [
+            -0.0035891261056823845,
+            0.01405704645907245
+          ]
+        }
+      },
+      "suffix": {
+        "accuracy": {
+          "effect": 0.19661458333333331,
+          "interval": [
+            0.1571072048611111,
+            0.23395182291666652
+          ]
+        },
+        "joint": {
+          "effect": 0.328125,
+          "interval": [
+            0.171875,
+            0.4947916666666667
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.36538461538461536,
+          "interval": [
+            0.34107905982905984,
+            0.39023103632478623
+          ]
+        }
+      },
+      "strongest": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.004525338909071634,
+          "interval": [
+            -0.0035891261056823845,
+            0.01405704645907245
+          ]
+        }
+      },
+      "residual": {
+        "accuracy": {
+          "effect": 0.03689236111111111,
+          "interval": [
+            0.015625,
+            0.059895833333333336
+          ]
+        },
+        "joint": {
+          "effect": 0.140625,
+          "interval": [
+            0.015625,
+            0.296875
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.37934874605554764,
+          "interval": [
+            0.355885160560338,
+            0.4033738108590894
+          ]
+        }
+      }
+    }
+  },
+  "routes": {
+    "performance_gain": false,
+    "interaction_saving": false
+  },
+  "gates": {
+    "binary_mastery": true,
+    "ternary_mastery": true,
+    "material_advantage": false,
+    "aliases": true,
+    "novel_aliases": true
+  },
+  "performance_pass": false
+}

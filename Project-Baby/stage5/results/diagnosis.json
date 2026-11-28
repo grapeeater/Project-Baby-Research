@@ -1,0 +1,378 @@
+{
+  "historical_refit": {
+    "candidate": "consistent",
+    "counts": {
+      "predictions": 2304,
+      "new_errors": 115,
+      "ambiguous_old_errors": 109,
+      "ambiguous_corrected": 27,
+      "determined_old_errors": 42,
+      "determined_corrected": 42,
+      "previously_correct_lost": 33
+    },
+    "boards": [
+      {
+        "seed": 26003,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26003,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26003,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 1,
+        "ambiguous_old_errors": 7,
+        "ambiguous_corrected": 6,
+        "determined_old_errors": 5,
+        "determined_corrected": 5
+      },
+      {
+        "seed": 26113,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26113,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 5,
+        "ambiguous_old_errors": 6,
+        "ambiguous_corrected": 1
+      },
+      {
+        "seed": 26113,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26237,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26237,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26237,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 6,
+        "previously_correct_lost": 6
+      },
+      {
+        "seed": 26387,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0,
+        "determined_old_errors": 4,
+        "determined_corrected": 4
+      },
+      {
+        "seed": 26387,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26387,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 2,
+        "ambiguous_old_errors": 5,
+        "ambiguous_corrected": 3
+      },
+      {
+        "seed": 26513,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26513,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 10,
+        "ambiguous_old_errors": 12,
+        "ambiguous_corrected": 2
+      },
+      {
+        "seed": 26513,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 10,
+        "previously_correct_lost": 2,
+        "ambiguous_old_errors": 9,
+        "ambiguous_corrected": 1
+      },
+      {
+        "seed": 26627,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 16,
+        "ambiguous_old_errors": 16,
+        "ambiguous_corrected": 0
+      },
+      {
+        "seed": 26627,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26627,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26759,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26759,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 2,
+        "ambiguous_old_errors": 2,
+        "ambiguous_corrected": 0
+      },
+      {
+        "seed": 26759,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26881,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 26881,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 0,
+        "determined_old_errors": 6,
+        "determined_corrected": 6
+      },
+      {
+        "seed": 26881,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27061,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 5,
+        "ambiguous_old_errors": 5,
+        "ambiguous_corrected": 0
+      },
+      {
+        "seed": 27061,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27061,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 1,
+        "previously_correct_lost": 1
+      },
+      {
+        "seed": 27179,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27179,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 1,
+        "previously_correct_lost": 1
+      },
+      {
+        "seed": 27179,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 2,
+        "previously_correct_lost": 2
+      },
+      {
+        "seed": 27329,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27329,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 4,
+        "ambiguous_old_errors": 5,
+        "ambiguous_corrected": 1
+      },
+      {
+        "seed": 27329,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27449,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 4,
+        "determined_old_errors": 6,
+        "determined_corrected": 6,
+        "previously_correct_lost": 3,
+        "ambiguous_old_errors": 4,
+        "ambiguous_corrected": 3
+      },
+      {
+        "seed": 27449,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 2,
+        "determined_old_errors": 3,
+        "determined_corrected": 3,
+        "previously_correct_lost": 2
+      },
+      {
+        "seed": 27449,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 3,
+        "previously_correct_lost": 1,
+        "determined_old_errors": 2,
+        "determined_corrected": 2,
+        "ambiguous_old_errors": 2,
+        "ambiguous_corrected": 0
+      },
+      {
+        "seed": 27583,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0,
+        "determined_old_errors": 2,
+        "determined_corrected": 2
+      },
+      {
+        "seed": 27583,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 5,
+        "previously_correct_lost": 2,
+        "ambiguous_old_errors": 8,
+        "ambiguous_corrected": 5
+      },
+      {
+        "seed": 27583,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27701,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27701,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 11,
+        "previously_correct_lost": 11,
+        "ambiguous_old_errors": 2,
+        "ambiguous_corrected": 2
+      },
+      {
+        "seed": 27701,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 2,
+        "previously_correct_lost": 2
+      },
+      {
+        "seed": 27823,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 5,
+        "ambiguous_old_errors": 8,
+        "ambiguous_corrected": 3
+      },
+      {
+        "seed": 27823,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27823,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 0,
+        "determined_old_errors": 14,
+        "determined_corrected": 14
+      },
+      {
+        "seed": 27943,
+        "board": 0,
+        "predictions": 48,
+        "new_errors": 0
+      },
+      {
+        "seed": 27943,
+        "board": 1,
+        "predictions": 48,
+        "new_errors": 15,
+        "ambiguous_old_errors": 15,
+        "ambiguous_corrected": 0
+      },
+      {
+        "seed": 27943,
+        "board": 2,
+        "predictions": 48,
+        "new_errors": 3,
+        "ambiguous_old_errors": 3,
+        "ambiguous_corrected": 0
+      }
+    ]
+  },
+  "novelty": {
+    "binary": {
+      "historical_and_development_laws": 40,
+      "final_board_instances": 48,
+      "distinct_final_laws": 18,
+      "cross_split_overlap": 0
+    },
+    "ternary": {
+      "historical_and_development_laws": 69,
+      "final_board_instances": 48,
+      "distinct_final_laws": 48,
+      "cross_split_overlap": 0
+    }
+  },
+  "formal_audit_sha256": "321c27ac981ab286c5f2bd1bab87fd0e85ec441f541572829ffc967579e1ded8"
+}

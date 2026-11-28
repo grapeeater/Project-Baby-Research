@@ -1,5 +1,7 @@
 # Project Baby
 
+**Newborn Stage V** verifies learned rules against paid observations and tests the cost of distinguishing remaining explanations. [Owner report](stage5/OWNER_REPORT.md) | [Paired results and reproduction](stage5/README.md)
+
 **Newborn advancement study** tests whether Baby can build procedures and discover hidden state from her own experiments. [Plain-English findings](stage4/OWNER_REPORT.md) · [Text-only experiments and replication](stage4/README.md)
 
 **Newborn Stage III** tests whether experience helps Baby choose better ways to investigate. Double-click **Follow Stage III.cmd** to watch a running experiment or revisit the saved evidence. [Owner report](stage3/OWNER_REPORT.md) · [Research assessment](stage3/ASSESSMENT.md) · [Reproduce Stage III](stage3/README.md)

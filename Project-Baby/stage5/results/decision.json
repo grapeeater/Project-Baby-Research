@@ -1,0 +1,28 @@
+{
+  "advance": false,
+  "stage": "newborn",
+  "frozen_revision": "02e7e4548fb57438901d2c77175dd93e9a41c464",
+  "candidate": "consistent",
+  "requirements": {
+    "retained_workbench_capabilities": true,
+    "binary_mastery": true,
+    "ternary_mastery": true,
+    "material_advantage": false,
+    "aliases": true,
+    "novel_aliases": true,
+    "paid_evidence_consistent": true,
+    "formal_laws_unseen_during_development": true,
+    "retained_memory_within_ceiling": true
+  },
+  "old_component_peak_sum": 398907,
+  "new_three_model_peak": 5824797,
+  "combined_memory_bound": 6223704,
+  "memory_ceiling": 16000000,
+  "sha256": {
+    "prior_regression.json": "6a42983590e2fe8acba48e9b0927f17eed8cecffc03f57a8b1f1f02dad08ed48",
+    "stage4_replay.json": "b4e61169f4e37c595d82d39b031f597b65970850297a49613db90b00a6be0da1",
+    "historical_blockers.json": "2c9c0879490485c19d381ffb385b64008aea91cc006858e73c8f430e28569850",
+    "diagnosis.json": "8ca7d5f2f6101d48875815f6e7a75ce7270a58fd7bfb75e07cb12b043eb21ee9"
+  },
+  "formal_audit_sha256": "321c27ac981ab286c5f2bd1bab87fd0e85ec441f541572829ffc967579e1ded8"
+}
