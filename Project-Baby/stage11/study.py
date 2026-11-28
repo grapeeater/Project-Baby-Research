@@ -31,7 +31,7 @@ DEVELOPMENT = tuple(range(30001, 30013))
 FINAL = tuple(range(40001, 40025))
 PROBES = 20
 WORKERS = 8
-CODE = ("stage11/PROTOCOL.md", "stage11/__init__.py", "stage11/env.py", "stage11/families.py",
+CODE = ("stage11/PROTOCOL.md", "stage11/AMENDMENT.md", "stage11/DEVELOPMENT.md", "stage11/__init__.py", "stage11/env.py", "stage11/families.py",
         "stage11/learner.py", "stage11/study.py", "stage11/verify.py",
         "stage11/test_stage11.py", "stage11/sealed/__init__.py", "stage11/sealed/family.py",
         "accounting.py")
@@ -59,7 +59,11 @@ def changed_at(condition, episode):
 
 def training_scene(family, name, seed, index):
     rng = Random(f"train/{name}/{seed}/{index}")
-    return build_scene(family, rng, rng.randrange(1, 4))
+    for _ in range(20):
+        scene = build_scene(family, rng, rng.randrange(1, 4))
+        if scene is not None:
+            return scene
+    raise RuntimeError(f"No training scene for {name} {seed} {index}")
 
 
 def needed_set(family, scene):
@@ -77,7 +81,8 @@ def probe_scene(family, name, seed, kind, index, seen):
                              for s in range(TOP) for t in needed_set(family, scene)):
                 return scene
         else:
-            scene = build_scene(family, rng, 3 + index % 3, trap=kind == "trap")
+            depth = 3 + (index + attempt // 400) % 3
+            scene = build_scene(family, rng, depth, trap=kind == "trap")
             if scene and needed_set(family, scene) not in seen:
                 return scene
     raise RuntimeError(f"No {kind} probe for {name} {seed}")
@@ -146,8 +151,11 @@ def run_lifetime(task):
             probes += [dict(r, when="before") for r in
                        probe(learner, family, name, seed, "unaffected", False, seen)]
         scene = training_scene(family, name, seed, index)
+        new, current = learner.stats["new_contexts"], learner.current
         row = run_episode(learner, family, scene, changed_at(condition, index), MAX_ACTIONS)
-        row["index"] = index
+        row.update(index=index, context_before=current, context_after=learner.current,
+                   new_contexts=learner.stats["new_contexts"] - new,
+                   contexts=len(learner.contexts))
         episodes.append(row)
         seen.add(needed_set(family, scene))
         if index % 10 == 9:
@@ -189,6 +197,20 @@ def summarize(results, names, lifetimes):
         return sum(not e["success"] for e in
                    results[name, "alternate", L, arm]["episodes"][120:180])
 
+    def memory_use(name):
+        """Over the six later switches: how often memory changed, and how often by reuse."""
+        changed = reused = total = 0
+        for L in lifetimes:
+            rows = results[name, "alternate", L, "baby"]["episodes"]
+            for s in SWITCHES:
+                created = sum(r["new_contexts"] for r in rows[s:s + 10])
+                moved = created > 0 or rows[s + 9]["context_after"] != rows[s - 1]["context_after"]
+                total += 1
+                changed += moved
+                reused += moved and not created
+        return dict(switches=total, changed=changed / total,
+                    reused=reused / changed if changed else 0.0)
+
     cells = {}
     for arm, name in product(ARMS, names):
         for kind in ("compose", "trap"):
@@ -205,10 +227,19 @@ def summarize(results, names, lifetimes):
 
     composed = [f"{n}/{k}" for n in names for k in ("compose", "trap")]
     pooled = float(np.mean([cells[f"baby/{c}"]["mean"] for c in composed]))
-    difference = bootstrap([sum(failures(n, "ablated", L) - failures(n, "baby", L)
-                                for n in names) / len(names) for L in lifetimes])
-    base = float(np.mean([cells[f"baby/{n}/alternate_failures"] for n in names]))
-    cut = float(np.mean([cells[f"ablated/{n}/alternate_failures"] for n in names]))
+    def versus(arm):
+        return dict(
+            baby_failures=float(np.mean([cells[f"baby/{n}/alternate_failures"] for n in names])),
+            other_failures=float(np.mean([cells[f"{arm}/{n}/alternate_failures"] for n in names])),
+            difference=bootstrap([sum(failures(n, arm, L) - failures(n, "baby", L)
+                                      for n in names) / len(names) for L in lifetimes]))
+
+    harm, belief = versus("conventional"), versus("ablated")
+    use = {n: memory_use(n) for n in names}
+    c5a = bool(harm["difference"]["low"] > 0
+               and harm["other_failures"] >= 1.10 * harm["baby_failures"])
+    c5b = all(u["changed"] >= 0.5 for u in use.values())
+    c5c = all(u["reused"] >= 0.9 for u in use.values())
     invalid = [c for c in composed + [f"{n}/unaffected_after" for n in names]
                if cells[f"blank/{c}"]["mean"] >= 0.5]
     baby = [v for k, v in results.items() if k[3] == "baby"]
@@ -231,13 +262,13 @@ def summarize(results, names, lifetimes):
                 conflicts=sum(len(r["conflicts"]) for r in rows),
                 conflicts_in_probes=sum(len(p["conflicts"]) for v in baby for p in v["probes"]),
                 passed=all(cells[f"baby/{n}/switch_within_3"] >= 0.90 for n in names)),
-        C5=dict(baby_failures=base, ablated_failures=cut, difference=difference,
-                passed=bool(difference["low"] > 0 and cut >= 1.10 * base)),
+        C5=dict(harm_without_memory=harm, memory_use=use, C5a=c5a, C5b=c5b, C5c=c5c,
+                passed=bool(c5a and c5b and c5c)),
         C6=dict(invalid=invalid, passed=not invalid),
         C7_partial=dict(false_rules=false_rules, probes_novel=novel, peak_bytes=peak,
                         passed=bool(false_rules == 0 and novel and peak < 16_000_000)),
     )
-    return dict(cells=cells, gates=gates, cpu_s=sum(v["cpu_s"] for v in results.values()),
+    return dict(cells=cells, gates=gates, belief_finding=belief, cpu_s=sum(v["cpu_s"] for v in results.values()),
                 slowest_decision_s=max(r["slowest_decision_s"] for r in rows),
                 stats={k: sum(v["stats"][k] for v in baby) for k in baby[0]["stats"]})
 
@@ -255,6 +286,7 @@ def show(summary, names):
     for name, gate in summary["gates"].items():
         print(name, "pass" if gate["passed"] else "FAIL",
               {k: v for k, v in gate.items() if k not in ("passed", "values")})
+    print("belief finding", summary["belief_finding"])
     print("stats", summary["stats"])
 
 

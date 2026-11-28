@@ -360,6 +360,18 @@ class Learner:
                     self.stats["switches"] += 1
                     self._record(other, step, attrs, choice, advanced)
                     return
+            # Otherwise return to a memory of a different world that has never tested this
+            # rule. A guess it merely inherited is not evidence against going back to it.
+            for index, other in enumerate(self.contexts):
+                if (index != self.current and key not in other.confirmed
+                        and any(other.own[k] != know.own[k]
+                                for k in other.confirmed & know.confirmed)):
+                    other.own.pop(key, None)
+                    other.tables = None
+                    self._select(index)
+                    self.stats["switches"] += 1
+                    self._record(other, step, attrs, choice, advanced)
+                    return
         self.stats["revisions"] += 1
         inherited = key not in know.confirmed
         know_own = {k: v for k, v in know.own.items() if k != key}
