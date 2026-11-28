@@ -1,0 +1,600 @@
+{"k": 0, "seed": 9102000, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 1, "seed": 9102001, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 2, "seed": 9102002, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 3, "seed": 9102003, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 4, "seed": 9102004, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 5, "seed": 9102005, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 6, "seed": 9102006, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 7, "seed": 9102007, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 8, "seed": 9102008, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 9, "seed": 9102009, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 10, "seed": 9102010, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 11, "seed": 9102011, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 12, "seed": 9102012, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 13, "seed": 9102013, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 14, "seed": 9102014, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 15, "seed": 9102015, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 16, "seed": 9102016, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 17, "seed": 9102017, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 18, "seed": 9102018, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 19, "seed": 9102019, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 20, "seed": 9102020, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 21, "seed": 9102021, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 22, "seed": 9102022, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 23, "seed": 9102023, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 24, "seed": 9102024, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 25, "seed": 9102025, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 26, "seed": 9102026, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 27, "seed": 9102027, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 28, "seed": 9102028, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 29, "seed": 9102029, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 30, "seed": 9102030, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 31, "seed": 9102031, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 32, "seed": 9102032, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 33, "seed": 9102033, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 34, "seed": 9102034, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 35, "seed": 9102035, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 36, "seed": 9102036, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 37, "seed": 9102037, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 38, "seed": 9102038, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 39, "seed": 9102039, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 40, "seed": 9102040, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 41, "seed": 9102041, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 42, "seed": 9102042, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 43, "seed": 9102043, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 44, "seed": 9102044, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 45, "seed": 9102045, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 46, "seed": 9102046, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 47, "seed": 9102047, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 48, "seed": 9102048, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 49, "seed": 9102049, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 50, "seed": 9102050, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 51, "seed": 9102051, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 52, "seed": 9102052, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 53, "seed": 9102053, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 54, "seed": 9102054, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 55, "seed": 9102055, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 56, "seed": 9102056, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 57, "seed": 9102057, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 58, "seed": 9102058, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 59, "seed": 9102059, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 60, "seed": 9102060, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 61, "seed": 9102061, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 62, "seed": 9102062, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 63, "seed": 9102063, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 64, "seed": 9102064, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 65, "seed": 9102065, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 66, "seed": 9102066, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 67, "seed": 9102067, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 68, "seed": 9102068, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 69, "seed": 9102069, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 70, "seed": 9102070, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 71, "seed": 9102071, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 72, "seed": 9102072, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 73, "seed": 9102073, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 74, "seed": 9102074, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 75, "seed": 9102075, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 76, "seed": 9102076, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 77, "seed": 9102077, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 78, "seed": 9102078, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 79, "seed": 9102079, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 80, "seed": 9102080, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 81, "seed": 9102081, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 82, "seed": 9102082, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 83, "seed": 9102083, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 84, "seed": 9102084, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 85, "seed": 9102085, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 86, "seed": 9102086, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 87, "seed": 9102087, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 88, "seed": 9102088, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 89, "seed": 9102089, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 90, "seed": 9102090, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 91, "seed": 9102091, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 92, "seed": 9102092, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 93, "seed": 9102093, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 94, "seed": 9102094, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 95, "seed": 9102095, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 96, "seed": 9102096, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 97, "seed": 9102097, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 98, "seed": 9102098, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 99, "seed": 9102099, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 100, "seed": 9102100, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 101, "seed": 9102101, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 102, "seed": 9102102, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 103, "seed": 9102103, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 104, "seed": 9102104, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 105, "seed": 9102105, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 106, "seed": 9102106, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 107, "seed": 9102107, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 108, "seed": 9102108, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 109, "seed": 9102109, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 110, "seed": 9102110, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 111, "seed": 9102111, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 112, "seed": 9102112, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 113, "seed": 9102113, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 114, "seed": 9102114, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 115, "seed": 9102115, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 116, "seed": 9102116, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 117, "seed": 9102117, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 118, "seed": 9102118, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 119, "seed": 9102119, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 120, "seed": 9102120, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 121, "seed": 9102121, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 122, "seed": 9102122, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 123, "seed": 9102123, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 124, "seed": 9102124, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 125, "seed": 9102125, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 126, "seed": 9102126, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 127, "seed": 9102127, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 128, "seed": 9102128, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 129, "seed": 9102129, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 130, "seed": 9102130, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 131, "seed": 9102131, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 132, "seed": 9102132, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 133, "seed": 9102133, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 134, "seed": 9102134, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 135, "seed": 9102135, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 136, "seed": 9102136, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 137, "seed": 9102137, "family": "binary", "board": [0, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 138, "seed": 9102138, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 139, "seed": 9102139, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 140, "seed": 9102140, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 141, "seed": 9102141, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 142, "seed": 9102142, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 143, "seed": 9102143, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 144, "seed": 9102144, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 145, "seed": 9102145, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 146, "seed": 9102146, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 147, "seed": 9102147, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 148, "seed": 9102148, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 149, "seed": 9102149, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 150, "seed": 9102150, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 151, "seed": 9102151, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 152, "seed": 9102152, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 153, "seed": 9102153, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 154, "seed": 9102154, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 155, "seed": 9102155, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 156, "seed": 9102156, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 157, "seed": 9102157, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 158, "seed": 9102158, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 159, "seed": 9102159, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 160, "seed": 9102160, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 161, "seed": 9102161, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 162, "seed": 9102162, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 163, "seed": 9102163, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 164, "seed": 9102164, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 165, "seed": 9102165, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 166, "seed": 9102166, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 167, "seed": 9102167, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 168, "seed": 9102168, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 169, "seed": 9102169, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 170, "seed": 9102170, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 171, "seed": 9102171, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 172, "seed": 9102172, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 173, "seed": 9102173, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 174, "seed": 9102174, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 175, "seed": 9102175, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 176, "seed": 9102176, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 177, "seed": 9102177, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 178, "seed": 9102178, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 179, "seed": 9102179, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 180, "seed": 9102180, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 181, "seed": 9102181, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 182, "seed": 9102182, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 183, "seed": 9102183, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 184, "seed": 9102184, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 185, "seed": 9102185, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 186, "seed": 9102186, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 187, "seed": 9102187, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 188, "seed": 9102188, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 189, "seed": 9102189, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 190, "seed": 9102190, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 191, "seed": 9102191, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 192, "seed": 9102192, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 193, "seed": 9102193, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 194, "seed": 9102194, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 195, "seed": 9102195, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 196, "seed": 9102196, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 197, "seed": 9102197, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 198, "seed": 9102198, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 199, "seed": 9102199, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 200, "seed": 9102200, "family": "ternary", "board": [2, [[2, 2, 2], [2, 1, 0], [2, 1, 1]], [1, 0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 201, "seed": 9102201, "family": "ternary", "board": [1, [[2, 1, 1], [0, 1, 2], [2, 1, 0]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 202, "seed": 9102202, "family": "ternary", "board": [2, [[2, 1, 1], [0, 0, 0], [2, 0, 0]], [0, 1, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 203, "seed": 9102203, "family": "ternary", "board": [0, [[2, 1, 2], [2, 2, 2], [2, 0, 1]], [1, 1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 204, "seed": 9102204, "family": "ternary", "board": [0, [[2, 0, 2], [0, 2, 1], [2, 1, 2]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 205, "seed": 9102205, "family": "ternary", "board": [0, [[2, 1, 0], [2, 0, 2], [1, 0, 0]], [1, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 206, "seed": 9102206, "family": "ternary", "board": [2, [[2, 0, 2], [0, 2, 2], [1, 1, 0]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 207, "seed": 9102207, "family": "ternary", "board": [0, [[2, 1, 1], [2, 0, 0], [0, 0, 2]], [1, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 208, "seed": 9102208, "family": "ternary", "board": [1, [[2, 1, 1], [0, 2, 0], [0, 2, 2]], [0, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 209, "seed": 9102209, "family": "ternary", "board": [2, [[1, 0, 2], [2, 1, 0], [1, 1, 2]], [0, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 210, "seed": 9102210, "family": "ternary", "board": [1, [[2, 1, 2], [0, 1, 2], [0, 1, 1]], [1, 0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 211, "seed": 9102211, "family": "ternary", "board": [1, [[0, 0, 0], [2, 2, 1], [0, 1, 1]], [0, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 212, "seed": 9102212, "family": "ternary", "board": [1, [[1, 2, 1], [1, 2, 0], [2, 1, 2]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 213, "seed": 9102213, "family": "ternary", "board": [0, [[1, 2, 1], [0, 1, 0], [1, 0, 0]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 214, "seed": 9102214, "family": "ternary", "board": [0, [[1, 1, 1], [1, 2, 0], [1, 0, 0]], [0, 1, 1]], "cost": 53, "failed": true, "wrong_words": 276, "survivors": 7, "prior": null, "worlds": null}
+{"k": 215, "seed": 9102215, "family": "ternary", "board": [1, [[1, 1, 0], [2, 0, 0], [1, 0, 1]], [1, 0, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 216, "seed": 9102216, "family": "ternary", "board": [2, [[1, 2, 0], [1, 0, 1], [1, 1, 0]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 217, "seed": 9102217, "family": "ternary", "board": [2, [[1, 1, 0], [2, 0, 1], [0, 2, 0]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 218, "seed": 9102218, "family": "ternary", "board": [0, [[2, 0, 1], [0, 2, 0], [1, 2, 0]], [1, 0, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 219, "seed": 9102219, "family": "ternary", "board": [0, [[1, 2, 2], [2, 2, 0], [0, 1, 1]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 220, "seed": 9102220, "family": "ternary", "board": [0, [[1, 0, 1], [1, 0, 2], [2, 1, 0]], [1, 0, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 221, "seed": 9102221, "family": "ternary", "board": [0, [[0, 0, 2], [0, 2, 0], [0, 2, 1]], [1, 1, 0]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 222, "seed": 9102222, "family": "ternary", "board": [0, [[0, 1, 2], [2, 0, 0], [1, 1, 0]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 223, "seed": 9102223, "family": "ternary", "board": [0, [[2, 0, 0], [1, 2, 2], [0, 1, 1]], [0, 1, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 224, "seed": 9102224, "family": "ternary", "board": [1, [[1, 2, 0], [0, 2, 2], [0, 2, 0]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 225, "seed": 9102225, "family": "ternary", "board": [2, [[2, 2, 2], [2, 1, 0], [2, 0, 1]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 226, "seed": 9102226, "family": "ternary", "board": [1, [[1, 2, 1], [2, 0, 1], [1, 0, 0]], [0, 1, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 227, "seed": 9102227, "family": "ternary", "board": [2, [[1, 1, 1], [2, 2, 0], [1, 0, 0]], [1, 0, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 228, "seed": 9102228, "family": "ternary", "board": [0, [[2, 1, 2], [0, 0, 2], [1, 0, 1]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 229, "seed": 9102229, "family": "ternary", "board": [1, [[0, 1, 1], [2, 2, 2], [2, 0, 2]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 230, "seed": 9102230, "family": "ternary", "board": [2, [[1, 0, 2], [1, 0, 1], [1, 2, 1]], [0, 0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 231, "seed": 9102231, "family": "ternary", "board": [1, [[0, 1, 2], [0, 0, 2], [1, 2, 2]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 232, "seed": 9102232, "family": "ternary", "board": [2, [[1, 0, 2], [0, 1, 2], [1, 0, 1]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 233, "seed": 9102233, "family": "ternary", "board": [0, [[2, 1, 1], [1, 1, 0], [0, 2, 2]], [0, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 234, "seed": 9102234, "family": "ternary", "board": [2, [[2, 1, 2], [2, 2, 1], [1, 1, 0]], [0, 1, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 235, "seed": 9102235, "family": "ternary", "board": [1, [[2, 0, 2], [1, 2, 1], [0, 2, 0]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 236, "seed": 9102236, "family": "ternary", "board": [1, [[2, 2, 1], [1, 2, 0], [0, 1, 0]], [1, 1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 237, "seed": 9102237, "family": "ternary", "board": [2, [[0, 1, 0], [2, 0, 2], [1, 2, 0]], [0, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 238, "seed": 9102238, "family": "ternary", "board": [1, [[2, 2, 0], [2, 2, 0], [0, 2, 1]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 239, "seed": 9102239, "family": "ternary", "board": [0, [[2, 0, 1], [2, 1, 1], [1, 2, 0]], [1, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 240, "seed": 9102240, "family": "ternary", "board": [2, [[0, 0, 1], [2, 0, 2], [1, 2, 2]], [1, 0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 241, "seed": 9102241, "family": "ternary", "board": [1, [[0, 0, 0], [2, 1, 0], [0, 0, 1]], [1, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 242, "seed": 9102242, "family": "ternary", "board": [1, [[0, 1, 0], [2, 2, 0], [1, 0, 0]], [0, 1, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 243, "seed": 9102243, "family": "ternary", "board": [2, [[1, 0, 2], [0, 1, 0], [1, 1, 1]], [0, 1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 244, "seed": 9102244, "family": "ternary", "board": [0, [[1, 2, 0], [2, 2, 1], [1, 1, 2]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 245, "seed": 9102245, "family": "ternary", "board": [0, [[2, 0, 2], [0, 2, 1], [0, 1, 2]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 246, "seed": 9102246, "family": "ternary", "board": [0, [[2, 1, 0], [1, 1, 2], [2, 1, 1]], [1, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 247, "seed": 9102247, "family": "ternary", "board": [0, [[0, 2, 1], [1, 1, 1], [0, 2, 1]], [1, 0, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 248, "seed": 9102248, "family": "ternary", "board": [1, [[2, 2, 2], [1, 0, 2], [1, 1, 2]], [1, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 249, "seed": 9102249, "family": "ternary", "board": [1, [[1, 1, 0], [0, 0, 2], [1, 0, 0]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 250, "seed": 9102250, "family": "ternary", "board": [0, [[2, 1, 2], [1, 1, 2], [1, 1, 0]], [1, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 251, "seed": 9102251, "family": "ternary", "board": [2, [[2, 1, 1], [0, 1, 1], [0, 0, 2]], [0, 1, 0]], "cost": 43, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 252, "seed": 9102252, "family": "ternary", "board": [2, [[0, 2, 1], [1, 2, 1], [2, 0, 2]], [0, 1, 0]], "cost": 22, "failed": true, "wrong_words": 780, "survivors": 595, "prior": null, "worlds": null}
+{"k": 253, "seed": 9102253, "family": "ternary", "board": [1, [[0, 0, 2], [0, 0, 1], [0, 1, 2]], [0, 1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 254, "seed": 9102254, "family": "ternary", "board": [0, [[1, 1, 2], [1, 0, 2], [0, 2, 0]], [1, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 255, "seed": 9102255, "family": "ternary", "board": [0, [[1, 0, 1], [0, 0, 2], [2, 1, 1]], [1, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 256, "seed": 9102256, "family": "ternary", "board": [0, [[0, 1, 1], [2, 1, 2], [1, 1, 0]], [1, 0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 257, "seed": 9102257, "family": "ternary", "board": [2, [[0, 2, 2], [0, 0, 0], [1, 2, 2]], [0, 0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 258, "seed": 9102258, "family": "ternary", "board": [2, [[1, 1, 2], [2, 0, 2], [1, 1, 2]], [0, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 259, "seed": 9102259, "family": "ternary", "board": [1, [[0, 2, 1], [1, 0, 2], [0, 2, 0]], [0, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 260, "seed": 9102260, "family": "ternary", "board": [0, [[0, 1, 2], [0, 2, 0], [2, 1, 1]], [1, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 261, "seed": 9102261, "family": "ternary", "board": [1, [[0, 1, 2], [2, 2, 0], [2, 0, 2]], [1, 1, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 262, "seed": 9102262, "family": "ternary", "board": [0, [[1, 2, 1], [2, 0, 2], [0, 2, 0]], [1, 0, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 263, "seed": 9102263, "family": "ternary", "board": [0, [[0, 0, 2], [2, 0, 0], [2, 1, 1]], [1, 0, 1]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 264, "seed": 9102264, "family": "ternary", "board": [0, [[2, 1, 1], [0, 0, 2], [1, 2, 0]], [1, 0, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 265, "seed": 9102265, "family": "ternary", "board": [0, [[1, 2, 2], [0, 2, 0], [0, 2, 0]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 266, "seed": 9102266, "family": "ternary", "board": [0, [[0, 1, 2], [1, 1, 1], [0, 2, 2]], [0, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 267, "seed": 9102267, "family": "ternary", "board": [2, [[2, 2, 1], [0, 0, 0], [2, 1, 0]], [0, 1, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 268, "seed": 9102268, "family": "ternary", "board": [0, [[1, 1, 0], [0, 1, 2], [2, 1, 0]], [1, 0, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 269, "seed": 9102269, "family": "ternary", "board": [2, [[2, 1, 0], [2, 1, 1], [2, 0, 1]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 270, "seed": 9102270, "family": "ternary", "board": [2, [[2, 2, 1], [0, 1, 1], [0, 1, 1]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 271, "seed": 9102271, "family": "ternary", "board": [2, [[0, 2, 2], [0, 0, 1], [1, 2, 0]], [0, 1, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 272, "seed": 9102272, "family": "ternary", "board": [2, [[0, 0, 1], [2, 0, 1], [2, 1, 0]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 273, "seed": 9102273, "family": "ternary", "board": [2, [[1, 1, 0], [1, 0, 2], [1, 2, 2]], [0, 0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 274, "seed": 9102274, "family": "ternary", "board": [0, [[2, 1, 2], [2, 2, 0], [1, 1, 1]], [0, 1, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 275, "seed": 9102275, "family": "ternary", "board": [0, [[1, 0, 0], [2, 1, 0], [0, 2, 2]], [1, 0, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 276, "seed": 9102276, "family": "ternary", "board": [0, [[2, 0, 0], [0, 2, 2], [0, 0, 1]], [0, 1, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 277, "seed": 9102277, "family": "ternary", "board": [2, [[2, 2, 0], [0, 1, 2], [2, 1, 1]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 278, "seed": 9102278, "family": "ternary", "board": [0, [[1, 1, 1], [0, 2, 2], [1, 2, 0]], [1, 0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 279, "seed": 9102279, "family": "ternary", "board": [0, [[2, 2, 2], [2, 0, 1], [1, 2, 1]], [1, 1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 280, "seed": 9102280, "family": "ternary", "board": [0, [[1, 1, 0], [0, 2, 1], [2, 0, 0]], [1, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 281, "seed": 9102281, "family": "ternary", "board": [0, [[1, 2, 1], [1, 2, 2], [0, 0, 2]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 282, "seed": 9102282, "family": "ternary", "board": [0, [[2, 1, 0], [0, 1, 1], [1, 2, 0]], [0, 1, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 283, "seed": 9102283, "family": "ternary", "board": [1, [[1, 0, 1], [1, 0, 2], [0, 0, 2]], [0, 1, 1]], "cost": 63, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 284, "seed": 9102284, "family": "ternary", "board": [0, [[2, 0, 2], [0, 2, 0], [0, 1, 1]], [0, 1, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 285, "seed": 9102285, "family": "ternary", "board": [2, [[0, 2, 0], [1, 1, 1], [2, 0, 1]], [0, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 286, "seed": 9102286, "family": "ternary", "board": [1, [[1, 1, 1], [2, 2, 1], [0, 1, 1]], [0, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 287, "seed": 9102287, "family": "ternary", "board": [0, [[1, 1, 1], [2, 0, 2], [2, 1, 1]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 288, "seed": 9102288, "family": "ternary", "board": [0, [[0, 1, 1], [2, 2, 0], [1, 0, 0]], [1, 0, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 289, "seed": 9102289, "family": "ternary", "board": [1, [[2, 0, 0], [0, 2, 0], [1, 0, 2]], [1, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 290, "seed": 9102290, "family": "ternary", "board": [0, [[1, 2, 0], [0, 1, 2], [0, 2, 2]], [1, 1, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 291, "seed": 9102291, "family": "ternary", "board": [0, [[0, 0, 1], [2, 2, 2], [2, 1, 2]], [0, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 292, "seed": 9102292, "family": "ternary", "board": [1, [[1, 1, 1], [1, 0, 2], [2, 1, 2]], [0, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 293, "seed": 9102293, "family": "ternary", "board": [1, [[1, 0, 1], [0, 2, 2], [0, 2, 1]], [0, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 294, "seed": 9102294, "family": "ternary", "board": [0, [[2, 1, 1], [2, 0, 0], [2, 1, 1]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 295, "seed": 9102295, "family": "ternary", "board": [2, [[2, 1, 1], [1, 0, 2], [1, 2, 0]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 296, "seed": 9102296, "family": "ternary", "board": [0, [[0, 0, 2], [2, 1, 0], [1, 1, 1]], [1, 1, 0]], "cost": 63, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 297, "seed": 9102297, "family": "ternary", "board": [0, [[1, 0, 0], [2, 1, 0], [0, 0, 2]], [1, 0, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 298, "seed": 9102298, "family": "ternary", "board": [1, [[1, 1, 0], [0, 1, 2], [0, 2, 2]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 299, "seed": 9102299, "family": "ternary", "board": [2, [[1, 1, 1], [2, 1, 1], [0, 1, 1]], [0, 1, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 300, "seed": 9102300, "family": "ternary", "board": [2, [[1, 2, 1], [0, 2, 1], [0, 1, 2]], [0, 1, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 301, "seed": 9102301, "family": "ternary", "board": [0, [[0, 1, 0], [0, 0, 2], [2, 1, 1]], [0, 1, 0]], "cost": 74, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 302, "seed": 9102302, "family": "ternary", "board": [2, [[0, 1, 2], [2, 0, 1], [2, 2, 1]], [0, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 303, "seed": 9102303, "family": "ternary", "board": [0, [[0, 0, 2], [0, 1, 1], [2, 1, 2]], [0, 0, 1]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 304, "seed": 9102304, "family": "ternary", "board": [0, [[2, 1, 0], [1, 0, 1], [2, 1, 1]], [0, 1, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 305, "seed": 9102305, "family": "ternary", "board": [2, [[2, 1, 2], [2, 2, 0], [1, 1, 2]], [1, 0, 1]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 306, "seed": 9102306, "family": "ternary", "board": [0, [[1, 2, 0], [0, 0, 0], [0, 2, 2]], [1, 0, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 307, "seed": 9102307, "family": "ternary", "board": [0, [[1, 0, 0], [1, 0, 2], [0, 0, 0]], [0, 1, 1]], "cost": 60, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 308, "seed": 9102308, "family": "ternary", "board": [2, [[1, 0, 0], [1, 1, 0], [0, 0, 0]], [0, 1, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 309, "seed": 9102309, "family": "ternary", "board": [2, [[1, 0, 0], [0, 0, 1], [2, 1, 2]], [1, 0, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 310, "seed": 9102310, "family": "ternary", "board": [2, [[2, 2, 0], [2, 1, 1], [0, 1, 0]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 311, "seed": 9102311, "family": "ternary", "board": [1, [[1, 1, 0], [2, 1, 1], [0, 1, 2]], [0, 1, 0]], "cost": 50, "failed": true, "wrong_words": 225, "survivors": 7, "prior": null, "worlds": null}
+{"k": 312, "seed": 9102312, "family": "ternary", "board": [2, [[2, 0, 0], [2, 2, 0], [0, 1, 1]], [1, 0, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 313, "seed": 9102313, "family": "ternary", "board": [1, [[0, 0, 0], [2, 0, 1], [2, 1, 0]], [0, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 314, "seed": 9102314, "family": "ternary", "board": [2, [[2, 0, 2], [2, 1, 0], [0, 1, 2]], [1, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 315, "seed": 9102315, "family": "ternary", "board": [0, [[1, 2, 2], [1, 1, 0], [0, 1, 1]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 316, "seed": 9102316, "family": "ternary", "board": [1, [[0, 1, 2], [0, 2, 1], [1, 1, 0]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 317, "seed": 9102317, "family": "ternary", "board": [2, [[0, 2, 1], [2, 2, 1], [0, 2, 0]], [1, 0, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 318, "seed": 9102318, "family": "ternary", "board": [2, [[1, 2, 0], [0, 1, 1], [0, 2, 1]], [1, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 319, "seed": 9102319, "family": "ternary", "board": [0, [[2, 0, 2], [2, 2, 2], [0, 1, 2]], [1, 1, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 320, "seed": 9102320, "family": "ternary", "board": [0, [[0, 1, 2], [2, 2, 0], [1, 2, 0]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 321, "seed": 9102321, "family": "ternary", "board": [1, [[1, 1, 1], [0, 1, 2], [1, 2, 1]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 322, "seed": 9102322, "family": "ternary", "board": [2, [[1, 1, 2], [0, 2, 0], [1, 0, 0]], [1, 0, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 323, "seed": 9102323, "family": "ternary", "board": [0, [[0, 2, 0], [0, 0, 0], [0, 0, 1]], [1, 1, 0]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 324, "seed": 9102324, "family": "ternary", "board": [1, [[1, 1, 2], [0, 1, 1], [1, 2, 0]], [1, 1, 0]], "cost": 22, "failed": true, "wrong_words": 394, "survivors": 595, "prior": null, "worlds": null}
+{"k": 325, "seed": 9102325, "family": "ternary", "board": [2, [[0, 1, 0], [2, 2, 0], [1, 1, 0]], [1, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 326, "seed": 9102326, "family": "ternary", "board": [0, [[0, 1, 1], [0, 2, 1], [1, 1, 2]], [0, 0, 1]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 327, "seed": 9102327, "family": "ternary", "board": [1, [[2, 2, 2], [0, 0, 2], [1, 0, 0]], [0, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 328, "seed": 9102328, "family": "ternary", "board": [0, [[1, 0, 0], [2, 2, 1], [2, 1, 2]], [0, 0, 1]], "cost": 43, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 329, "seed": 9102329, "family": "ternary", "board": [0, [[1, 2, 1], [2, 0, 1], [2, 2, 0]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 330, "seed": 9102330, "family": "ternary", "board": [1, [[0, 0, 0], [0, 2, 0], [2, 0, 1]], [1, 0, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 331, "seed": 9102331, "family": "ternary", "board": [1, [[0, 0, 0], [0, 2, 2], [0, 1, 0]], [0, 1, 1]], "cost": 55, "failed": true, "wrong_words": 192, "survivors": 5, "prior": null, "worlds": null}
+{"k": 332, "seed": 9102332, "family": "ternary", "board": [1, [[1, 0, 1], [2, 0, 1], [2, 0, 2]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 333, "seed": 9102333, "family": "ternary", "board": [2, [[1, 0, 2], [2, 0, 1], [1, 1, 2]], [0, 1, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 334, "seed": 9102334, "family": "ternary", "board": [0, [[1, 2, 0], [2, 1, 1], [2, 0, 1]], [0, 1, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 335, "seed": 9102335, "family": "ternary", "board": [1, [[0, 0, 2], [1, 0, 1], [0, 0, 1]], [1, 1, 0]], "cost": 22, "failed": true, "wrong_words": 613, "survivors": 595, "prior": null, "worlds": null}
+{"k": 336, "seed": 9102336, "family": "ternary", "board": [2, [[2, 0, 2], [1, 2, 0], [0, 0, 1]], [1, 0, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 337, "seed": 9102337, "family": "ternary", "board": [0, [[0, 2, 0], [0, 0, 1], [0, 1, 1]], [0, 0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 338, "seed": 9102338, "family": "ternary", "board": [2, [[1, 0, 2], [1, 2, 2], [0, 1, 2]], [1, 1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 339, "seed": 9102339, "family": "ternary", "board": [0, [[2, 2, 0], [0, 2, 0], [1, 2, 1]], [1, 0, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 340, "seed": 9102340, "family": "ternary", "board": [0, [[1, 2, 1], [2, 2, 0], [0, 2, 2]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 341, "seed": 9102341, "family": "ternary", "board": [0, [[1, 2, 2], [1, 2, 0], [0, 2, 2]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 342, "seed": 9102342, "family": "ternary", "board": [1, [[1, 1, 0], [2, 0, 2], [2, 1, 0]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 343, "seed": 9102343, "family": "ternary", "board": [2, [[2, 2, 0], [0, 1, 0], [1, 1, 1]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 344, "seed": 9102344, "family": "ternary", "board": [0, [[2, 2, 0], [1, 2, 0], [1, 2, 1]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 345, "seed": 9102345, "family": "ternary", "board": [1, [[1, 0, 0], [1, 2, 0], [0, 2, 2]], [0, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 346, "seed": 9102346, "family": "ternary", "board": [1, [[2, 2, 0], [1, 2, 1], [0, 2, 1]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 347, "seed": 9102347, "family": "ternary", "board": [1, [[1, 0, 0], [0, 0, 2], [2, 0, 0]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 348, "seed": 9102348, "family": "ternary", "board": [1, [[0, 2, 2], [1, 2, 0], [1, 1, 0]], [0, 0, 1]], "cost": 60, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 349, "seed": 9102349, "family": "ternary", "board": [2, [[1, 1, 1], [1, 2, 0], [2, 0, 2]], [0, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 350, "seed": 9102350, "family": "ternary", "board": [1, [[1, 1, 1], [0, 1, 2], [2, 1, 2]], [1, 0, 1]], "cost": 52, "failed": true, "wrong_words": 502, "survivors": 5, "prior": null, "worlds": null}
+{"k": 351, "seed": 9102351, "family": "ternary", "board": [0, [[2, 1, 1], [0, 2, 0], [1, 2, 1]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 352, "seed": 9102352, "family": "ternary", "board": [0, [[0, 0, 1], [1, 2, 2], [2, 1, 1]], [1, 0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 353, "seed": 9102353, "family": "ternary", "board": [2, [[1, 1, 2], [1, 1, 0], [0, 2, 2]], [0, 1, 1]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 354, "seed": 9102354, "family": "ternary", "board": [0, [[0, 1, 2], [2, 1, 1], [2, 1, 1]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 355, "seed": 9102355, "family": "ternary", "board": [2, [[0, 0, 1], [2, 0, 0], [0, 2, 1]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 356, "seed": 9102356, "family": "ternary", "board": [2, [[1, 0, 0], [1, 2, 0], [0, 0, 1]], [0, 0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 357, "seed": 9102357, "family": "ternary", "board": [1, [[1, 0, 2], [2, 0, 1], [2, 2, 0]], [1, 1, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 358, "seed": 9102358, "family": "ternary", "board": [2, [[0, 1, 1], [1, 0, 0], [0, 1, 2]], [0, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 359, "seed": 9102359, "family": "ternary", "board": [2, [[1, 2, 1], [0, 1, 0], [1, 0, 0]], [0, 1, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 360, "seed": 9102360, "family": "ternary", "board": [0, [[0, 1, 0], [1, 0, 2], [1, 2, 2]], [1, 0, 1]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 361, "seed": 9102361, "family": "ternary", "board": [1, [[2, 0, 2], [1, 0, 2], [1, 0, 2]], [0, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 362, "seed": 9102362, "family": "ternary", "board": [1, [[0, 1, 2], [2, 2, 1], [2, 1, 0]], [0, 0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 363, "seed": 9102363, "family": "ternary", "board": [1, [[1, 1, 2], [1, 2, 2], [2, 2, 0]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 364, "seed": 9102364, "family": "ternary", "board": [2, [[2, 0, 2], [2, 2, 2], [1, 2, 0]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 365, "seed": 9102365, "family": "ternary", "board": [0, [[0, 2, 1], [1, 0, 0], [2, 1, 1]], [1, 0, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 366, "seed": 9102366, "family": "ternary", "board": [0, [[1, 0, 0], [2, 2, 0], [0, 0, 2]], [0, 1, 1]], "cost": 43, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 367, "seed": 9102367, "family": "ternary", "board": [1, [[1, 2, 1], [2, 2, 0], [2, 0, 1]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 368, "seed": 9102368, "family": "ternary", "board": [2, [[1, 2, 0], [0, 1, 0], [1, 1, 2]], [1, 0, 1]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 369, "seed": 9102369, "family": "ternary", "board": [2, [[2, 1, 2], [2, 0, 2], [0, 0, 1]], [0, 1, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 370, "seed": 9102370, "family": "ternary", "board": [2, [[1, 0, 1], [1, 2, 0], [1, 2, 0]], [1, 0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 371, "seed": 9102371, "family": "ternary", "board": [2, [[2, 2, 2], [2, 2, 1], [2, 0, 1]], [0, 0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 372, "seed": 9102372, "family": "ternary", "board": [1, [[2, 0, 2], [2, 0, 1], [0, 1, 2]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 373, "seed": 9102373, "family": "ternary", "board": [0, [[1, 2, 2], [1, 0, 0], [2, 2, 2]], [0, 1, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 374, "seed": 9102374, "family": "ternary", "board": [2, [[2, 2, 0], [0, 0, 0], [2, 0, 1]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 375, "seed": 9102375, "family": "ternary", "board": [2, [[2, 0, 0], [2, 1, 2], [0, 1, 2]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 376, "seed": 9102376, "family": "ternary", "board": [1, [[2, 2, 0], [1, 0, 0], [1, 2, 0]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 377, "seed": 9102377, "family": "ternary", "board": [1, [[1, 1, 1], [0, 1, 2], [0, 1, 0]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 378, "seed": 9102378, "family": "ternary", "board": [2, [[0, 1, 2], [1, 0, 1], [2, 2, 0]], [0, 1, 0]], "cost": 22, "failed": true, "wrong_words": 941, "survivors": 595, "prior": null, "worlds": null}
+{"k": 379, "seed": 9102379, "family": "ternary", "board": [1, [[1, 1, 2], [2, 1, 0], [1, 1, 1]], [1, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 380, "seed": 9102380, "family": "ternary", "board": [1, [[0, 1, 0], [1, 1, 2], [1, 2, 0]], [1, 0, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 381, "seed": 9102381, "family": "ternary", "board": [1, [[2, 2, 0], [2, 1, 1], [0, 0, 2]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 382, "seed": 9102382, "family": "ternary", "board": [0, [[1, 0, 2], [0, 2, 2], [0, 2, 1]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 383, "seed": 9102383, "family": "ternary", "board": [2, [[2, 1, 2], [0, 0, 2], [1, 1, 1]], [0, 1, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 384, "seed": 9102384, "family": "ternary", "board": [1, [[2, 0, 1], [2, 1, 1], [0, 2, 2]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 385, "seed": 9102385, "family": "ternary", "board": [2, [[1, 0, 0], [2, 1, 2], [0, 1, 0]], [0, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 386, "seed": 9102386, "family": "ternary", "board": [1, [[0, 1, 2], [2, 2, 0], [1, 1, 2]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 387, "seed": 9102387, "family": "ternary", "board": [1, [[0, 1, 1], [2, 2, 0], [2, 0, 1]], [1, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 388, "seed": 9102388, "family": "ternary", "board": [1, [[1, 1, 1], [0, 2, 2], [0, 2, 0]], [1, 0, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 389, "seed": 9102389, "family": "ternary", "board": [1, [[0, 1, 2], [1, 0, 2], [1, 1, 2]], [0, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 390, "seed": 9102390, "family": "ternary", "board": [1, [[1, 2, 1], [0, 1, 2], [1, 1, 2]], [1, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 391, "seed": 9102391, "family": "ternary", "board": [2, [[2, 0, 1], [1, 2, 0], [0, 2, 2]], [1, 0, 0]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 392, "seed": 9102392, "family": "ternary", "board": [1, [[1, 0, 2], [0, 1, 1], [2, 2, 2]], [0, 1, 0]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 393, "seed": 9102393, "family": "ternary", "board": [1, [[1, 2, 2], [2, 1, 0], [1, 1, 2]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 394, "seed": 9102394, "family": "ternary", "board": [1, [[1, 1, 0], [2, 0, 2], [0, 1, 2]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 395, "seed": 9102395, "family": "ternary", "board": [0, [[0, 2, 1], [0, 0, 2], [0, 1, 0]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 396, "seed": 9102396, "family": "ternary", "board": [1, [[2, 0, 0], [0, 1, 1], [2, 1, 1]], [0, 1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 397, "seed": 9102397, "family": "ternary", "board": [1, [[0, 1, 0], [0, 1, 2], [2, 1, 1]], [1, 0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 398, "seed": 9102398, "family": "ternary", "board": [2, [[0, 2, 2], [0, 1, 1], [0, 1, 1]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 399, "seed": 9102399, "family": "ternary", "board": [0, [[0, 2, 1], [0, 0, 2], [1, 0, 0]], [0, 1, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null, "worlds": null}
+{"k": 400, "seed": 9102400, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 401, "seed": 9102401, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 402, "seed": 9102402, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 403, "seed": 9102403, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 404, "seed": 9102404, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 405, "seed": 9102405, "family": "binary", "board": [0, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 406, "seed": 9102406, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 407, "seed": 9102407, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 408, "seed": 9102408, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 409, "seed": 9102409, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 410, "seed": 9102410, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 411, "seed": 9102411, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 412, "seed": 9102412, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 413, "seed": 9102413, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 414, "seed": 9102414, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 415, "seed": 9102415, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 416, "seed": 9102416, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 417, "seed": 9102417, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 418, "seed": 9102418, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 419, "seed": 9102419, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 420, "seed": 9102420, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 421, "seed": 9102421, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 422, "seed": 9102422, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 423, "seed": 9102423, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 424, "seed": 9102424, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 425, "seed": 9102425, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 426, "seed": 9102426, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 427, "seed": 9102427, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 428, "seed": 9102428, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 429, "seed": 9102429, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 430, "seed": 9102430, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 431, "seed": 9102431, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 432, "seed": 9102432, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 433, "seed": 9102433, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 434, "seed": 9102434, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 435, "seed": 9102435, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 436, "seed": 9102436, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 437, "seed": 9102437, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 438, "seed": 9102438, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 439, "seed": 9102439, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 440, "seed": 9102440, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 441, "seed": 9102441, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 442, "seed": 9102442, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 443, "seed": 9102443, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 444, "seed": 9102444, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 445, "seed": 9102445, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 446, "seed": 9102446, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 447, "seed": 9102447, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 448, "seed": 9102448, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 449, "seed": 9102449, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 450, "seed": 9102450, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 451, "seed": 9102451, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 452, "seed": 9102452, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 453, "seed": 9102453, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 454, "seed": 9102454, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 455, "seed": 9102455, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 456, "seed": 9102456, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 457, "seed": 9102457, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 458, "seed": 9102458, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 459, "seed": 9102459, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 460, "seed": 9102460, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 461, "seed": 9102461, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 462, "seed": 9102462, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 463, "seed": 9102463, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 464, "seed": 9102464, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 1]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 465, "seed": 9102465, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 466, "seed": 9102466, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 467, "seed": 9102467, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 468, "seed": 9102468, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 469, "seed": 9102469, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 470, "seed": 9102470, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 471, "seed": 9102471, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 472, "seed": 9102472, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 473, "seed": 9102473, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 474, "seed": 9102474, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 475, "seed": 9102475, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 476, "seed": 9102476, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 477, "seed": 9102477, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 478, "seed": 9102478, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 479, "seed": 9102479, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 480, "seed": 9102480, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 481, "seed": 9102481, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 482, "seed": 9102482, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 483, "seed": 9102483, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 484, "seed": 9102484, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 485, "seed": 9102485, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 486, "seed": 9102486, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 487, "seed": 9102487, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 488, "seed": 9102488, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 489, "seed": 9102489, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 490, "seed": 9102490, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 491, "seed": 9102491, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 492, "seed": 9102492, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 493, "seed": 9102493, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 494, "seed": 9102494, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 495, "seed": 9102495, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 496, "seed": 9102496, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 497, "seed": 9102497, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 498, "seed": 9102498, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 499, "seed": 9102499, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 500, "seed": 9102500, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 501, "seed": 9102501, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 502, "seed": 9102502, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 503, "seed": 9102503, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 504, "seed": 9102504, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 505, "seed": 9102505, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 506, "seed": 9102506, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 507, "seed": 9102507, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 508, "seed": 9102508, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 509, "seed": 9102509, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 510, "seed": 9102510, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 511, "seed": 9102511, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 512, "seed": 9102512, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 513, "seed": 9102513, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 514, "seed": 9102514, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 515, "seed": 9102515, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 516, "seed": 9102516, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 517, "seed": 9102517, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 518, "seed": 9102518, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 519, "seed": 9102519, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 520, "seed": 9102520, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 521, "seed": 9102521, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 522, "seed": 9102522, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 523, "seed": 9102523, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 524, "seed": 9102524, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 525, "seed": 9102525, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 526, "seed": 9102526, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 527, "seed": 9102527, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 528, "seed": 9102528, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 529, "seed": 9102529, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 530, "seed": 9102530, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 531, "seed": 9102531, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 532, "seed": 9102532, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 533, "seed": 9102533, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 534, "seed": 9102534, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 535, "seed": 9102535, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 536, "seed": 9102536, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 537, "seed": 9102537, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 538, "seed": 9102538, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 539, "seed": 9102539, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 540, "seed": 9102540, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 541, "seed": 9102541, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 542, "seed": 9102542, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 543, "seed": 9102543, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 544, "seed": 9102544, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 545, "seed": 9102545, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 546, "seed": 9102546, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 547, "seed": 9102547, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 548, "seed": 9102548, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 549, "seed": 9102549, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 550, "seed": 9102550, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 551, "seed": 9102551, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 552, "seed": 9102552, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 553, "seed": 9102553, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 554, "seed": 9102554, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 555, "seed": 9102555, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 556, "seed": 9102556, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 557, "seed": 9102557, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 558, "seed": 9102558, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 559, "seed": 9102559, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 560, "seed": 9102560, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 561, "seed": 9102561, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 562, "seed": 9102562, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 563, "seed": 9102563, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 564, "seed": 9102564, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 565, "seed": 9102565, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 566, "seed": 9102566, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 567, "seed": 9102567, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 568, "seed": 9102568, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 569, "seed": 9102569, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 570, "seed": 9102570, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 571, "seed": 9102571, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 572, "seed": 9102572, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 573, "seed": 9102573, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 574, "seed": 9102574, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 575, "seed": 9102575, "family": "binary", "board": [0, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 576, "seed": 9102576, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 577, "seed": 9102577, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 578, "seed": 9102578, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 579, "seed": 9102579, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 580, "seed": 9102580, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 581, "seed": 9102581, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 582, "seed": 9102582, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 583, "seed": 9102583, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 584, "seed": 9102584, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 585, "seed": 9102585, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 586, "seed": 9102586, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 587, "seed": 9102587, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 588, "seed": 9102588, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 589, "seed": 9102589, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 590, "seed": 9102590, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 591, "seed": 9102591, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 592, "seed": 9102592, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null, "worlds": null}
+{"k": 593, "seed": 9102593, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null, "worlds": null}
+{"k": 594, "seed": 9102594, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 595, "seed": 9102595, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 596, "seed": 9102596, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 597, "seed": 9102597, "family": "binary", "board": [0, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null, "worlds": null}
+{"k": 598, "seed": 9102598, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}
+{"k": 599, "seed": 9102599, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null, "worlds": null}

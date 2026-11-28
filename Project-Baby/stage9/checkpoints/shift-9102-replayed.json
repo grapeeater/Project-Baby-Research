@@ -1,0 +1,28 @@
+{
+  "source_commit": "3291d94",
+  "source_lifetime": 9102,
+  "lifetime_type": "shift",
+  "boards_replayed": 600,
+  "reconstruction": "fresh deterministic replay of recorded lifetime",
+  "historical_failures": 0,
+  "learned_prior": [
+    0.0027657961055015316,
+    0.9905456943617891,
+    0.0066885095327094005
+  ],
+  "remembered_worlds": [
+    [
+      1.0,
+      381.596118639294,
+      2.4038813607060145
+    ],
+    [
+      1.0,
+      1.0,
+      192.0
+    ]
+  ],
+  "pickle_bytes": 21633,
+  "sha256": "a8059122edbb8407453c54a5f783f836fb4ec555b774fc87d19f9ae83ccd5112",
+  "restoration_check": "passed"
+}
