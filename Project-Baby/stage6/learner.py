@@ -201,8 +201,6 @@ class Learner:
         counts_prior = prior[sizes[self.alive]]
         # A bit of description cost for each additional state. Inside each
         # size class every distinct reachable minimal machine is equiprobable.
-        if self.method == "adaptive":
-            return counts_prior
         return np.ldexp(counts_prior, -sizes[self.alive].astype(int))
 
     def _bits(self, word):
@@ -214,8 +212,6 @@ class Learner:
         self.verify()
         candidates = sorted((tuple(w) for w in menu if len(w) + 1 <= remaining_cost
                              and tuple(w) not in self.obs), key=lambda w: (len(w), w))
-        if self.method == "adaptive" and len(self.alive):
-            return self._choose_adaptive(candidates)
         weights = self._weights()
         total = float(weights.sum())
         confidence = float(weights.max() / total)
@@ -226,6 +222,9 @@ class Learner:
         if confidence >= .99:
             self.last["mode"] = "risk_threshold"
             return None
+        if self.method == "adaptive" and len(self.alive):
+            weights = np.ones(len(self.alive))
+            total = float(weights.sum())
         if len(self.alive) > 1 and len(self.alive) <= 160 and candidates:
             readings, lookup = bank()[3:5]
             if all(word in lookup for word in candidates):

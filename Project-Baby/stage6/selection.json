@@ -1,0 +1,15 @@
+{
+  "selected": "consistent",
+  "development_candidate_costs": {
+    "cost_tree": {
+      "binary": 53.2222222222,
+      "ternary": 47.8888888889
+    },
+    "uniform": {
+      "binary": 54.0,
+      "ternary": 49.4444444444
+    }
+  },
+  "accuracy_and_goals": "all correct for both candidates in development",
+  "selection_before_formal": true
+}
