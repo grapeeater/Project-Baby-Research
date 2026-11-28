@@ -1,0 +1,17 @@
+{
+  "candidate": "hybrid",
+  "three_state_mean_actions": {
+    "predictive": 47.88888889,
+    "stage5": 50.33333333,
+    "hybrid": 47.88888889,
+    "conventional": 49.11111111
+  },
+  "two_state_mean_actions": {
+    "predictive": 63.44444444,
+    "stage5": 50.77777778,
+    "hybrid": 50.33333333,
+    "conventional": 62.55555556
+  },
+  "decision": "equal observed accuracy and goals, lowest cost on both families",
+  "formal_data_opened": false
+}
