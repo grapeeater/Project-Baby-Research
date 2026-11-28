@@ -1,5 +1,7 @@
 # Project Baby
 
+**Newborn Stage II** adds self-directed investigation. The desktop launcher opens the updated viewer with both stages available. [Read the Stage II findings](stage2/OWNER_REPORT.md) · [Watch a recorded investigation](Watch%20One%20Investigation.cmd) · [Reproduce Stage II](stage2/README.md)
+
 Baby is a local CPU experiment in learning when to pay for information before an irreversible action. The live viewer steps through actual decisions, observations, paid exploratory mistakes and revisions. The frozen study compares the same learned laws under three planners and a small independently trained GRU world model.
 
 ## Open the viewer
