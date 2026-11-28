@@ -1,0 +1,151 @@
+{
+ "totals": {
+  "baby": {
+   "episode_rows": 11520,
+   "episode_log_differs": 0,
+   "experienced_outcomes_checked": 52514,
+   "current_rule_denies_an_advance_seen_this_episode": 0,
+   "choice_rules": 472324,
+   "rule_without_evidence": 0,
+   "proof_entries": 2654248,
+   "rule_vs_own_proof": 0,
+   "proof_from_future_episode": 0,
+   "proof_not_in_log": 0,
+   "proof_false_under_law": 0,
+   "gate_rules": 242709,
+   "gate_mask_excludes_true_prerequisite": 0,
+   "gate_mask_keeps_eliminated": 0,
+   "gate_proof_eliminated_truth": 0,
+   "proof_without_rule": 0,
+   "violations_theirs": 0,
+   "violations_field_differs": 0,
+   "peak_field_differs": 192,
+   "episode_counter_not_59": 0,
+   "checkpoint_knowledge_differs": 0,
+   "checkpoint_frozen_flag": 0,
+   "checkpoint_episode_not_59": 0,
+   "probe_rows": 5760,
+   "probe_log_differs": 0,
+   "probe_order_dependence": 0,
+   "knowledge_mentions_untrained_pair": 0
+  },
+  "conventional": {
+   "episode_rows": 11520,
+   "episode_log_differs": 0,
+   "experienced_outcomes_checked": 52899,
+   "current_rule_denies_an_advance_seen_this_episode": 0,
+   "choice_rules": 241692,
+   "rule_without_evidence": 0,
+   "proof_entries": 1395011,
+   "rule_vs_own_proof": 0,
+   "proof_from_future_episode": 0,
+   "proof_not_in_log": 0,
+   "proof_false_under_law": 0,
+   "gate_rules": 126096,
+   "gate_mask_excludes_true_prerequisite": 0,
+   "gate_mask_keeps_eliminated": 0,
+   "gate_proof_eliminated_truth": 0,
+   "proof_without_rule": 0,
+   "violations_theirs": 0,
+   "violations_field_differs": 0,
+   "peak_field_differs": 192,
+   "episode_counter_not_59": 0,
+   "probe_rows": 5760,
+   "probe_log_differs": 0,
+   "probe_order_dependence": 0
+  },
+  "blank": {
+   "episode_rows": 11520,
+   "episode_log_differs": 0,
+   "violations_theirs": 0,
+   "violations_field_differs": 0,
+   "peak_field_differs": 192,
+   "episode_counter_not_59": 0,
+   "probe_rows": 5760,
+   "probe_log_differs": 0,
+   "probe_order_dependence": 0
+  }
+ },
+ "T2": {
+  "combo": 960,
+  "combo_success": 960,
+  "V0_coded": 856,
+  "V0_differs_from_stored_flag": 0,
+  "V1_positive_evidence_only": 856,
+  "V2_relations_on_different_targets": 856,
+  "V4_two_relations_at_same_dial_step": 856,
+  "novel_chain": 274,
+  "novel_chain_V0": 272,
+  "novel_chain_V2": 272,
+  "relations_used": 4784,
+  "pair_specific_relations_used": 4784,
+  "all_relations_from_one_episode": 104,
+  "advance_without_source": 0,
+  "layout_advances": 4816,
+  "layout_needed_advance_using_pair_specific_rule": 0,
+  "layout_advance_without_source": 0
+ },
+ "disagreement": {
+  "stable": {
+   "learning_decisions": 12871,
+   "learning_contexts_disagree": 0,
+   "learning_current_uncertain": 1135,
+   "frozen_decisions": 19200,
+   "frozen_contexts_disagree": 0,
+   "frozen_current_uncertain": 0
+  },
+  "sudden": {
+   "learning_decisions": 13073,
+   "learning_contexts_disagree": 1109,
+   "learning_current_uncertain": 1298,
+   "frozen_decisions": 13182,
+   "frozen_contexts_disagree": 0,
+   "frozen_current_uncertain": 0
+  },
+  "gradual": {
+   "learning_decisions": 13394,
+   "learning_contexts_disagree": 1454,
+   "learning_current_uncertain": 1470,
+   "frozen_decisions": 13182,
+   "frozen_contexts_disagree": 0,
+   "frozen_current_uncertain": 0
+  },
+  "return": {
+   "learning_decisions": 13181,
+   "learning_contexts_disagree": 1555,
+   "learning_current_uncertain": 1369
+  }
+ },
+ "peak": {
+  "max_resident": 83540,
+  "max_pickle": 9735,
+  "stage9_checkpoint_file": 21633,
+  "total": 105173
+ },
+ "baby_contexts_at_end": {
+  "stable": {
+   "1": 48
+  },
+  "sudden": {
+   "3": 48
+  },
+  "gradual": {
+   "4": 26,
+   "3": 22
+  },
+  "return": {
+   "3": 46,
+   "2": 1,
+   "4": 1
+  }
+ },
+ "baby_stats": {
+  "certain": 70706,
+  "uncertain_learning": 7972,
+  "uncertain_frozen": 0,
+  "stopped": 0,
+  "switches": 243,
+  "new_contexts": 327,
+  "revisions": 327
+ }
+}

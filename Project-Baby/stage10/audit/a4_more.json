@@ -1,0 +1,100 @@
+{
+ "peak_bytes_not_reproduced_single_process": [
+  [
+   "bench",
+   "stable",
+   20002,
+   "conventional",
+   48988,
+   48860
+  ],
+  [
+   "bench",
+   "stable",
+   20003,
+   "blank",
+   15717,
+   15557
+  ],
+  [
+   "bench",
+   "stable",
+   20006,
+   "conventional",
+   50160,
+   50032
+  ],
+  [
+   "bench",
+   "stable",
+   20010,
+   "conventional",
+   51032,
+   50904
+  ],
+  [
+   "bench",
+   "stable",
+   20013,
+   "baby",
+   52864,
+   52736
+  ],
+  [
+   "bench",
+   "stable",
+   20017,
+   "baby",
+   51560,
+   51432
+  ],
+  [
+   "bench",
+   "stable",
+   20022,
+   "conventional",
+   51764,
+   51636
+  ]
+ ],
+ "mutant_overwrites_rule_keeps_old_evidence": {
+  "bench/stable/20001": 0,
+  "bench/stable/20002": 0,
+  "bench/stable/20003": 0,
+  "bench/sudden/20001": 90,
+  "bench/sudden/20002": 330,
+  "bench/sudden/20003": 180,
+  "yard/stable/20001": 0,
+  "yard/stable/20002": 0,
+  "yard/stable/20003": 0,
+  "yard/sudden/20001": 319,
+  "yard/sudden/20002": 390,
+  "yard/sudden/20003": 240
+ },
+ "mutant_ignores_failed_predictions": {
+  "bench/sudden/20001": {
+   "violations": 0,
+   "success_50_59": 10
+  },
+  "bench/sudden/20002": {
+   "violations": 0,
+   "success_50_59": 10
+  },
+  "bench/sudden/20003": {
+   "violations": 0,
+   "success_50_59": 10
+  },
+  "yard/sudden/20001": {
+   "violations": 0,
+   "success_50_59": 10
+  },
+  "yard/sudden/20002": {
+   "violations": 0,
+   "success_50_59": 10
+  },
+  "yard/sudden/20003": {
+   "violations": 0,
+   "success_50_59": 10
+  }
+ }
+}

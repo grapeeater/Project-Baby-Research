@@ -1,0 +1,307 @@
+{
+ "B_laws": {
+  "bench_final_laws_AB_distinct": 48,
+  "bench_final_laws_also_in_development": 0,
+  "yard_final_laws_AB_distinct": 48,
+  "yard_final_laws_also_in_development": 0,
+  "all_final_distinct_across_families": 96,
+  "any_final_in_any_development": 0,
+  "final_worlds_whose_prerequisite_structure_appeared_in_development": 19,
+  "final_worlds_with_a_choice_table_seen_in_development": 42,
+  "distinct_prerequisite_structures_among_48_final_worlds": 27,
+  "same_axis_decides_changed_choice_and_gate": 20,
+  "one_axis_decides_both_steps_and_gate": 13,
+  "heldout_pair_in_training_scene": 0,
+  "heldout_pair_in_combo_probe": 0,
+  "heldout_pair_in_unaffected_probe": 0
+ },
+ "AC_rerun": {
+  "rows": 51840,
+  "row_count_differs": 0,
+  "row_differs": 0,
+  "peak_bytes_differs": 5,
+  "violations_differs": 0,
+  "stats_differs": 0,
+  "contexts_differs": 0,
+  "actions_differs": 0,
+  "checkpoint_bytes_differ": 0,
+  "provenance_differs": 0
+ },
+ "G_development": {
+  "baby/bench/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/gradual/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/return/40-59": [
+   0.9958333333333332,
+   0.9874999999999999,
+   1.0
+  ],
+  "baby/yard/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/gradual/50-59": [
+   0.9916666666666667,
+   0.975,
+   1.0
+  ],
+  "baby/yard/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/return/40-59": [
+   0.9874999999999999,
+   0.9749999999999998,
+   1.0
+  ],
+  "conventional/bench/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/gradual/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/return/40-59": [
+   0.9708333333333332,
+   0.958333333333333,
+   0.9833333333333334
+  ],
+  "conventional/yard/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/gradual/50-59": [
+   0.9916666666666667,
+   0.975,
+   1.0
+  ],
+  "conventional/yard/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/return/40-59": [
+   0.9083333333333333,
+   0.9,
+   0.9208333333333334
+  ],
+  "blank/bench/combo": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/layout": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/sudden/50-59": [
+   0.13333333333333333,
+   0.06666666666666667,
+   0.19999999999999998
+  ],
+  "blank/bench/sudden/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/gradual/50-59": [
+   0.13333333333333333,
+   0.06666666666666667,
+   0.19999999999999998
+  ],
+  "blank/bench/gradual/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/return/40-59": [
+   0.14583333333333334,
+   0.08333333333333333,
+   0.20833333333333337
+  ],
+  "blank/yard/combo": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/layout": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/sudden/50-59": [
+   0.06666666666666667,
+   0.016666666666666666,
+   0.12500000000000003
+  ],
+  "blank/yard/sudden/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/gradual/50-59": [
+   0.06666666666666667,
+   0.016666666666666666,
+   0.12500000000000003
+  ],
+  "blank/yard/gradual/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/return/40-59": [
+   0.075,
+   0.029166666666666664,
+   0.12083333333333333
+  ],
+  "T2_share": 0.9041666666666667,
+  "violations": 0
+ },
+ "D_verify_tamper": {
+  "rows": 360,
+  "untampered_rejected": 0,
+  "flipped_success_caught": 360,
+  "flipped_solved_caught": 360,
+  "inflated_shortest_caught": 360,
+  "flipped_last_outcome_caught": 360,
+  "rows_with_log": 360,
+  "failed_rows": 58,
+  "deleted_failures_claim_success_caught_by_check_row": 9
+ },
+ "E_T6_can_fail": {
+  "direct_tamper": {
+   "checkpoints": 48,
+   "clean_checkpoint_flagged": 0,
+   "rule_flips_tried": 144,
+   "rule_flips_flagged": 144,
+   "gate_flips_tried": 144,
+   "gate_flips_flagged": 144
+  },
+  "sloppy_learner_violations_per_sudden_lifetime": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "restored_learner_violations": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "F_ablation": {
+  "intact/bench/combo/n": 480,
+  "intact/bench/combo/success": 480,
+  "intact/bench/layout/n": 480,
+  "intact/bench/layout/success": 480,
+  "no_prerequisite_knowledge/bench/combo/n": 480,
+  "no_prerequisite_knowledge/bench/combo/success": 0,
+  "no_prerequisite_knowledge/bench/layout/n": 480,
+  "no_prerequisite_knowledge/bench/layout/success": 0,
+  "no_choice_knowledge/bench/combo/n": 480,
+  "no_choice_knowledge/bench/combo/success": 7,
+  "no_choice_knowledge/bench/layout/n": 480,
+  "no_choice_knowledge/bench/layout/success": 0,
+  "intact/yard/combo/n": 480,
+  "intact/yard/combo/success": 480,
+  "intact/yard/layout/n": 480,
+  "intact/yard/layout/success": 480,
+  "no_prerequisite_knowledge/yard/combo/n": 480,
+  "no_prerequisite_knowledge/yard/combo/success": 0,
+  "no_prerequisite_knowledge/yard/layout/n": 480,
+  "no_prerequisite_knowledge/yard/layout/success": 0,
+  "no_choice_knowledge/yard/combo/n": 480,
+  "no_choice_knowledge/yard/combo/success": 7,
+  "no_choice_knowledge/yard/layout/n": 480,
+  "no_choice_knowledge/yard/layout/success": 0
+ }
+}

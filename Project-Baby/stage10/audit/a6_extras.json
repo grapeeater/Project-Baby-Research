@@ -1,0 +1,25 @@
+{
+ "unaffected_after_probes_exact_scene_seen_in_training": [
+  460,
+  1920
+ ],
+ "baby/bench/gradual/20-39_success": 0.9229166666666667,
+ "baby/bench/stable/all60_success": 0.9319444444444445,
+ "baby/yard/gradual/20-39_success": 0.8770833333333333,
+ "baby/yard/stable/all60_success": 0.9319444444444445,
+ "conventional/bench/gradual/20-39_success": 0.85625,
+ "conventional/bench/stable/all60_success": 0.9319444444444445,
+ "conventional/yard/gradual/20-39_success": 0.7479166666666667,
+ "conventional/yard/stable/all60_success": 0.9319444444444445,
+ "blank/bench/gradual/20-39_success": 0.14791666666666667,
+ "blank/bench/stable/all60_success": 0.1388888888888889,
+ "blank/yard/gradual/20-39_success": 0.058333333333333334,
+ "blank/yard/stable/all60_success": 0.05555555555555555,
+ "train_goal_blocked_at_start_share": 0.6611111111111111,
+ "max_targets_sharing_a_prerequisite_marking_value_in_any_scene": 1,
+ "stage9_checkpoint": {
+  "file_bytes": 21633,
+  "resident_bytes": 111817,
+  "type": "Lifetime"
+ }
+}

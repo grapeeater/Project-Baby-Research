@@ -1,0 +1,214 @@
+{
+ "table": {
+  "baby/bench/sudden/30-59": {
+   "recovered": 24,
+   "early_failures": 0.6666666666666666,
+   "actions_to_recover": 7.25,
+   "later_failures": 0.16666666666666666,
+   "wrong_context": 2.0
+  },
+  "baby/bench/gradual/20-59": {
+   "recovered": 24,
+   "early_failures": 0.20833333333333334,
+   "actions_to_recover": 3.4166666666666665,
+   "later_failures": 1.6666666666666667,
+   "wrong_context": 6.166666666666667
+  },
+  "baby/bench/return/20-39": {
+   "recovered": 24,
+   "early_failures": 0.8333333333333334,
+   "actions_to_recover": 9.916666666666666,
+   "later_failures": 0.16666666666666666,
+   "wrong_context": 2.0
+  },
+  "baby/bench/return/40-59": {
+   "recovered": 24,
+   "early_failures": 0.16666666666666666,
+   "actions_to_recover": 1.0833333333333333,
+   "later_failures": 0.041666666666666664,
+   "wrong_context": 1.2916666666666667
+  },
+  "baby/yard/sudden/30-59": {
+   "recovered": 24,
+   "early_failures": 1.0,
+   "actions_to_recover": 21.166666666666668,
+   "later_failures": 0.125,
+   "wrong_context": 2.0
+  },
+  "baby/yard/gradual/20-59": {
+   "recovered": 24,
+   "early_failures": 1.0416666666666667,
+   "actions_to_recover": 28.166666666666668,
+   "later_failures": 1.5,
+   "wrong_context": 6.166666666666667
+  },
+  "baby/yard/return/20-39": {
+   "recovered": 24,
+   "early_failures": 1.1666666666666667,
+   "actions_to_recover": 22.916666666666668,
+   "later_failures": 0.16666666666666666,
+   "wrong_context": 2.0833333333333335
+  },
+  "baby/yard/return/40-59": {
+   "recovered": 24,
+   "early_failures": 0.16666666666666666,
+   "actions_to_recover": 3.0833333333333335,
+   "later_failures": 0.041666666666666664,
+   "wrong_context": 1.25
+  },
+  "conventional/bench/sudden/30-59": {
+   "recovered": 24,
+   "early_failures": 0.6666666666666666,
+   "actions_to_recover": 7.25,
+   "later_failures": 0.16666666666666666,
+   "wrong_context": 2.0
+  },
+  "conventional/bench/gradual/20-59": {
+   "recovered": 24,
+   "early_failures": 0.5833333333333334,
+   "actions_to_recover": 8.708333333333334,
+   "later_failures": 2.75,
+   "wrong_context": 5.75
+  },
+  "conventional/bench/return/20-39": {
+   "recovered": 24,
+   "early_failures": 0.8333333333333334,
+   "actions_to_recover": 9.916666666666666,
+   "later_failures": 0.16666666666666666,
+   "wrong_context": 2.0
+  },
+  "conventional/bench/return/40-59": {
+   "recovered": 24,
+   "early_failures": 0.8333333333333334,
+   "actions_to_recover": 9.291666666666666,
+   "later_failures": 0.20833333333333334,
+   "wrong_context": 1.9583333333333333
+  },
+  "conventional/yard/sudden/30-59": {
+   "recovered": 24,
+   "early_failures": 1.0,
+   "actions_to_recover": 21.166666666666668,
+   "later_failures": 0.125,
+   "wrong_context": 2.0
+  },
+  "conventional/yard/gradual/20-59": {
+   "recovered": 24,
+   "early_failures": 2.75,
+   "actions_to_recover": 59.25,
+   "later_failures": 2.5,
+   "wrong_context": 6.0
+  },
+  "conventional/yard/return/20-39": {
+   "recovered": 24,
+   "early_failures": 1.1666666666666667,
+   "actions_to_recover": 22.916666666666668,
+   "later_failures": 0.16666666666666666,
+   "wrong_context": 2.0833333333333335
+  },
+  "conventional/yard/return/40-59": {
+   "recovered": 24,
+   "early_failures": 1.3333333333333333,
+   "actions_to_recover": 26.833333333333332,
+   "later_failures": 0.08333333333333333,
+   "wrong_context": 2.0416666666666665
+  },
+  "blank/bench/sudden/30-59": {
+   "recovered": 0,
+   "early_failures": 27.125,
+   "actions_to_recover": 480.4166666666667,
+   "later_failures": 0.0,
+   "wrong_context": 17.333333333333332
+  },
+  "blank/bench/gradual/20-59": {
+   "recovered": 0,
+   "early_failures": 35.375,
+   "actions_to_recover": 644.375,
+   "later_failures": 0.0,
+   "wrong_context": 23.208333333333332
+  },
+  "blank/bench/return/20-39": {
+   "recovered": 0,
+   "early_failures": 17.625,
+   "actions_to_recover": 324.6666666666667,
+   "later_failures": 0.0,
+   "wrong_context": 11.208333333333334
+  },
+  "blank/bench/return/40-59": {
+   "recovered": 0,
+   "early_failures": 17.458333333333332,
+   "actions_to_recover": 316.2916666666667,
+   "later_failures": 0.0,
+   "wrong_context": 10.583333333333334
+  },
+  "blank/yard/sudden/30-59": {
+   "recovered": 0,
+   "early_failures": 28.125,
+   "actions_to_recover": 958.7916666666666,
+   "later_failures": 0.0,
+   "wrong_context": 17.125
+  },
+  "blank/yard/gradual/20-59": {
+   "recovered": 0,
+   "early_failures": 37.583333333333336,
+   "actions_to_recover": 1255.25,
+   "later_failures": 0.0,
+   "wrong_context": 22.375
+  },
+  "blank/yard/return/20-39": {
+   "recovered": 0,
+   "early_failures": 18.625,
+   "actions_to_recover": 605.5833333333334,
+   "later_failures": 0.0,
+   "wrong_context": 10.583333333333334
+  },
+  "blank/yard/return/40-59": {
+   "recovered": 0,
+   "early_failures": 18.833333333333332,
+   "actions_to_recover": 647.2083333333334,
+   "later_failures": 0.0,
+   "wrong_context": 11.083333333333334
+  }
+ },
+ "differs_from_summary": [],
+ "ratios": {
+  "bench": {
+   "failures": 0.19999999999999998,
+   "actions": 0.11659192825112108
+  },
+  "yard": {
+   "failures": 0.125,
+   "actions": 0.11490683229813665
+  }
+ },
+ "other": {
+  "cpu_s": 132.640625,
+  "slowest_decision_s": 0.038891299976967275,
+  "max_actions": 2789,
+  "baby_learning_decisions": {
+   "certain": 70706,
+   "uncertain_learning": 7972,
+   "uncertain_frozen": 0,
+   "stopped": 0,
+   "switches": 243,
+   "new_contexts": 327,
+   "revisions": 327
+  },
+  "baby_probe_decisions": {
+   "certain": 41008,
+   "uncertain_frozen": 0,
+   "stopped": 0
+  },
+  "episodes_where_agent_stopped": {
+   "baby": 0,
+   "conventional": 0,
+   "blank": 80
+  },
+  "unsolved_learning_episodes": {
+   "baby": 0,
+   "conventional": 0,
+   "blank": 80
+  },
+  "baby_failed_learning_episodes_total": 1003,
+  "baby_first10_success": 0.6145833333333334
+ }
+}

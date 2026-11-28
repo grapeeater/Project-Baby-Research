@@ -1,6 +1,6 @@
 # Project Baby, Stage X: Toddler gate results
 
-**All seven gates passed. No promotion is declared here.** Read "What this does not show" before
+**All seven gates passed. No promotion is declared here.** (Later approved by the owner; see the corrections at the end.) Read "What this does not show" before
 deciding what the pass is worth: the worlds are small, the learner was given the form of the rules,
 and the conventional comparator also does nearly everything.
 
@@ -83,3 +83,25 @@ eighth to a fifth of the conventional learner's failures and about a ninth of it
 
 `results/summary.json`, one compressed record per lifetime and arm, final checkpoints for every
 `baby` lifetime in `results/checkpoints/`, and `results/verify.json`.
+
+## Corrections after the independent audit (2026-11-28)
+
+Added after the owner approved Toddler promotion. The text above is unchanged; where it differs from
+this section, this section is right. No gate or number in the gate table changes.
+[Full audit](audit/AUDIT.md) · [Promotion record](PROMOTION.md)
+
+1. **"Held out: ... layouts" is wrong, and `combo` was mostly not new.** The generator never excluded
+   scenes seen in training. 364 of 960 `combo` probes repeat a training scene of that lifetime
+   exactly, and 686 have a needed chain already solved in training. Baby solved all 274 new chains.
+   No layouts were held out separately from marking pairs.
+2. **Disagreement between contexts was not reported.** In 4,118 learning decisions two retained
+   contexts were each certain and named different choices (sudden 1,109; gradual 1,454; return
+   1,555). She acted on the current context every time and never stopped or sought evidence.
+3. **The T6 check** compares rules with their own evidence; contradicted rules are deleted with their
+   evidence, so zero violations is expected by design. The auditor's checks against logs and hidden
+   laws also found none.
+4. **Probe sets are narrow:** 5-6 distinct `layout` scenes per world (three of four held-out pairs
+   tested), 5-9 `unaffected` scenes per world.
+5. **Missing figures:** Baby missed the tight budget on 1,003 of 11,520 learning episodes. During
+   gradual mixing (episodes 20-39) she succeeded on 92.3% (bench) and 87.7% (yard). A stricter memory
+   count is about 195,000 bytes.

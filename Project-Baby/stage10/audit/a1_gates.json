@@ -1,0 +1,761 @@
+{
+ "replay": {
+  "rows": 51840,
+  "actions": 564870,
+  "problems": {
+   "outcome_disagrees": 0,
+   "actions_after_goal": 0,
+   "shortest_differs": 0,
+   "success_flag_differs": 0,
+   "solved_flag_differs": 0,
+   "actions_field_differs": 0,
+   "over_budget": 0,
+   "actions_total_differs": 0,
+   "over_12000": 0
+  },
+  "max_actions_per_lifetime": 2789
+ },
+ "arms_identical": {
+  "row_count_differs": 0,
+  "task_differs_between_arms": 0,
+  "rows_compared": 17280
+ },
+ "schedule": {
+  "lifetimes_with_exactly_two_laws": 48,
+  "change_swaps_two_values_at_one_step": 48,
+  "schedule_violations": 0,
+  "gradual_B_in_20_39": 491
+ },
+ "gradual_share_B_by_episode_20_39": [
+  0.0625,
+  0.125,
+  0.20833333333333334,
+  0.1875,
+  0.20833333333333334,
+  0.20833333333333334,
+  0.4375,
+  0.3333333333333333,
+  0.375,
+  0.4791666666666667,
+  0.5833333333333334,
+  0.5625,
+  0.625,
+  0.7291666666666666,
+  0.7916666666666666,
+  0.8125,
+  0.7916666666666666,
+  0.8541666666666666,
+  0.875,
+  0.9791666666666666
+ ],
+ "gradual_first_changed_episode": {
+  "min": 20,
+  "max": 29,
+  "mean": 24.125
+ },
+ "categories_mean_low_high": {
+  "baby/bench/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/sudden/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/gradual/50-59": [
+   0.9958333333333332,
+   0.9874999999999999,
+   1.0
+  ],
+  "baby/bench/gradual/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/bench/return/40-59": [
+   0.9895833333333334,
+   0.9791666666666666,
+   0.9979166666666667
+  ],
+  "baby/bench/stable/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/sudden/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/gradual/50-59": [
+   0.9958333333333332,
+   0.9874999999999999,
+   1.0
+  ],
+  "baby/yard/gradual/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baby/yard/return/40-59": [
+   0.9895833333333334,
+   0.9791666666666666,
+   0.9979166666666667
+  ],
+  "baby/yard/stable/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/sudden/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/gradual/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/gradual/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/bench/return/40-59": [
+   0.9479166666666666,
+   0.9333333333333332,
+   0.9625
+  ],
+  "conventional/bench/stable/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/combo": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/layout": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/sudden/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/sudden/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/sudden/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/gradual/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/gradual/unaffected_before": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/gradual/unaffected_after": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "conventional/yard/return/40-59": [
+   0.9291666666666666,
+   0.9145833333333333,
+   0.94375
+  ],
+  "conventional/yard/stable/50-59": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "blank/bench/combo": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/layout": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/sudden/50-59": [
+   0.07500000000000001,
+   0.04583333333333334,
+   0.10416666666666667
+  ],
+  "blank/bench/sudden/unaffected_before": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/sudden/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/gradual/50-59": [
+   0.07500000000000001,
+   0.04583333333333334,
+   0.10416666666666667
+  ],
+  "blank/bench/gradual/unaffected_before": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/gradual/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/bench/return/40-59": [
+   0.12708333333333333,
+   0.08541666666666665,
+   0.1729166666666667
+  ],
+  "blank/bench/stable/50-59": [
+   0.13333333333333333,
+   0.08333333333333333,
+   0.1875
+  ],
+  "blank/yard/combo": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/layout": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/sudden/50-59": [
+   0.07916666666666668,
+   0.0375,
+   0.13749999999999998
+  ],
+  "blank/yard/sudden/unaffected_before": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/sudden/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/gradual/50-59": [
+   0.07916666666666668,
+   0.0375,
+   0.13749999999999998
+  ],
+  "blank/yard/gradual/unaffected_before": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/gradual/unaffected_after": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blank/yard/return/40-59": [
+   0.05833333333333333,
+   0.027083333333333334,
+   0.09791666666666667
+  ],
+  "blank/yard/stable/50-59": [
+   0.07083333333333335,
+   0.029166666666666664,
+   0.12916666666666668
+  ]
+ },
+ "gates": {
+  "baby": {
+   "T1": {
+    "pooled": 1.0,
+    "lows": {
+     "bench/combo": 1.0,
+     "bench/layout": 1.0,
+     "yard/combo": 1.0,
+     "yard/layout": 1.0
+    },
+    "means": {
+     "bench/combo": 1.0,
+     "bench/layout": 1.0,
+     "yard/combo": 1.0,
+     "yard/layout": 1.0
+    },
+    "pooled_counts": [
+     1920,
+     1920
+    ],
+    "passed": true
+   },
+   "T3": {
+    "values": {
+     "bench/sudden": 1.0,
+     "bench/gradual": 0.9958333333333332,
+     "yard/sudden": 1.0,
+     "yard/gradual": 0.9958333333333332
+    },
+    "passed": true
+   },
+   "T4": {
+    "values": {
+     "bench/sudden/unaffected_after": 1.0,
+     "bench/gradual/unaffected_after": 1.0,
+     "bench/return/40-59": 0.9895833333333334,
+     "yard/sudden/unaffected_after": 1.0,
+     "yard/gradual/unaffected_after": 1.0,
+     "yard/return/40-59": 0.9895833333333334
+    },
+    "passed": true
+   }
+  },
+  "conventional": {
+   "T1": {
+    "pooled": 1.0,
+    "lows": {
+     "bench/combo": 1.0,
+     "bench/layout": 1.0,
+     "yard/combo": 1.0,
+     "yard/layout": 1.0
+    },
+    "means": {
+     "bench/combo": 1.0,
+     "bench/layout": 1.0,
+     "yard/combo": 1.0,
+     "yard/layout": 1.0
+    },
+    "pooled_counts": [
+     1920,
+     1920
+    ],
+    "passed": true
+   },
+   "T3": {
+    "values": {
+     "bench/sudden": 1.0,
+     "bench/gradual": 1.0,
+     "yard/sudden": 1.0,
+     "yard/gradual": 1.0
+    },
+    "passed": true
+   },
+   "T4": {
+    "values": {
+     "bench/sudden/unaffected_after": 1.0,
+     "bench/gradual/unaffected_after": 1.0,
+     "bench/return/40-59": 0.9479166666666666,
+     "yard/sudden/unaffected_after": 1.0,
+     "yard/gradual/unaffected_after": 1.0,
+     "yard/return/40-59": 0.9291666666666666
+    },
+    "passed": true
+   }
+  },
+  "blank": {
+   "T1": {
+    "pooled": 0.0,
+    "lows": {
+     "bench/combo": 0.0,
+     "bench/layout": 0.0,
+     "yard/combo": 0.0,
+     "yard/layout": 0.0
+    },
+    "means": {
+     "bench/combo": 0.0,
+     "bench/layout": 0.0,
+     "yard/combo": 0.0,
+     "yard/layout": 0.0
+    },
+    "pooled_counts": [
+     0,
+     1920
+    ],
+    "passed": false
+   },
+   "T3": {
+    "values": {
+     "bench/sudden": 0.07500000000000001,
+     "bench/gradual": 0.07500000000000001,
+     "yard/sudden": 0.07916666666666668,
+     "yard/gradual": 0.07916666666666668
+    },
+    "passed": false
+   },
+   "T4": {
+    "values": {
+     "bench/sudden/unaffected_after": 0.0,
+     "bench/gradual/unaffected_after": 0.0,
+     "bench/return/40-59": 0.12708333333333333,
+     "yard/sudden/unaffected_after": 0.0,
+     "yard/gradual/unaffected_after": 0.0,
+     "yard/return/40-59": 0.05833333333333333
+    },
+    "passed": false
+   }
+  },
+  "T5": {
+   "blank": {
+    "bench/combo": 0.0,
+    "bench/layout": 0.0,
+    "yard/combo": 0.0,
+    "yard/layout": 0.0,
+    "bench/sudden/unaffected_after": 0.0,
+    "bench/gradual/unaffected_after": 0.0,
+    "bench/return/40-59": 0.12708333333333333,
+    "yard/sudden/unaffected_after": 0.0,
+    "yard/gradual/unaffected_after": 0.0,
+    "yard/return/40-59": 0.05833333333333333
+   },
+   "passed": true,
+   "blank_max_single_lifetime": {
+    "bench/return/40-59": 0.45,
+    "yard/return/40-59": 0.4
+   }
+  },
+  "T2_stored_flag": {
+   "successful": 960,
+   "share": 0.8916666666666667
+  },
+  "T6_stored": {
+   "violations": 0,
+   "violations_all_arms": 0
+  },
+  "memory_stored_peak": 83247
+ },
+ "baby_failures_in_gated_windows": [
+  [
+   "bench",
+   "gradual",
+   20011,
+   58,
+   9,
+   6,
+   true
+  ],
+  [
+   "bench",
+   "return",
+   20005,
+   40,
+   5,
+   2,
+   true
+  ],
+  [
+   "bench",
+   "return",
+   20012,
+   41,
+   5,
+   2,
+   true
+  ],
+  [
+   "bench",
+   "return",
+   20014,
+   41,
+   5,
+   2,
+   true
+  ],
+  [
+   "bench",
+   "return",
+   20014,
+   47,
+   9,
+   6,
+   true
+  ],
+  [
+   "bench",
+   "return",
+   20020,
+   40,
+   5,
+   2,
+   true
+  ],
+  [
+   "yard",
+   "gradual",
+   20012,
+   54,
+   18,
+   12,
+   true
+  ],
+  [
+   "yard",
+   "return",
+   20004,
+   41,
+   18,
+   12,
+   true
+  ],
+  [
+   "yard",
+   "return",
+   20014,
+   45,
+   18,
+   12,
+   true
+  ],
+  [
+   "yard",
+   "return",
+   20018,
+   40,
+   12,
+   8,
+   true
+  ],
+  [
+   "yard",
+   "return",
+   20024,
+   41,
+   14,
+   8,
+   true
+  ],
+  [
+   "yard",
+   "return",
+   20024,
+   43,
+   8,
+   4,
+   true
+  ]
+ ],
+ "structure": {
+  "worlds": 48,
+  "train_pairs_distinct_total": 576,
+  "layout_needed_target_seen_in_training": 0,
+  "layout_distractor_targets": 960,
+  "layout_distractor_seen_in_training": 960,
+  "heldout_pairs_used_distinct": 144,
+  "layout_depth_2": 472,
+  "layout_n_targets_3": 472,
+  "layout_depth_3": 488,
+  "layout_n_targets_4": 488,
+  "layout_distinct_scenes": 282,
+  "combo_depth_3": 472,
+  "combo_n_targets_4": 472,
+  "combo_depth_2": 488,
+  "combo_n_targets_3": 488,
+  "combo_distinct_scenes": 858,
+  "train_depth_3": 952,
+  "train_depth_1": 976,
+  "train_depth_2": 952,
+  "combo_total": 960,
+  "combo_exact_scene_seen_in_training": 364,
+  "combo_needed_chain_seen_in_training": 686,
+  "combo_novel_chain_success": 274,
+  "combo_novel_chain_total": 274,
+  "combo_all_pairs_seen_in_training": 960,
+  "unaffected_before_after_same_tasks": 96,
+  "unaffected_before_under_A": 96,
+  "unaffected_after_under_B": 96,
+  "unaffected_probe_rows": 1920,
+  "unaffected_has_changed_value": 0,
+  "unaffected_any_right_choice_differs": 0,
+  "unaffected_depth_2": 1366,
+  "unaffected_pairs_all_seen_in_training": 1920,
+  "baby/sudden/50-59/needs_changed_rule/n": 315,
+  "baby/sudden/50-59/needs_changed_rule/success": 315,
+  "baby/sudden/50-59/untouched/n": 165,
+  "baby/sudden/50-59/untouched/success": 165,
+  "conventional/sudden/50-59/needs_changed_rule/n": 315,
+  "conventional/sudden/50-59/needs_changed_rule/success": 315,
+  "conventional/sudden/50-59/untouched/n": 165,
+  "conventional/sudden/50-59/untouched/success": 165,
+  "blank/sudden/50-59/needs_changed_rule/n": 315,
+  "blank/sudden/50-59/needs_changed_rule/success": 12,
+  "blank/sudden/50-59/untouched/n": 165,
+  "blank/sudden/50-59/untouched/success": 25,
+  "baby/gradual/50-59/needs_changed_rule/n": 315,
+  "baby/gradual/50-59/needs_changed_rule/success": 313,
+  "baby/gradual/50-59/untouched/n": 165,
+  "baby/gradual/50-59/untouched/success": 165,
+  "conventional/gradual/50-59/needs_changed_rule/n": 315,
+  "conventional/gradual/50-59/needs_changed_rule/success": 315,
+  "conventional/gradual/50-59/untouched/n": 165,
+  "conventional/gradual/50-59/untouched/success": 165,
+  "blank/gradual/50-59/needs_changed_rule/n": 315,
+  "blank/gradual/50-59/needs_changed_rule/success": 12,
+  "blank/gradual/50-59/untouched/n": 165,
+  "blank/gradual/50-59/untouched/success": 25,
+  "baby/return/40-59/untouched/n": 338,
+  "baby/return/40-59/untouched/success": 337,
+  "baby/return/40-59/needs_changed_rule/n": 622,
+  "baby/return/40-59/needs_changed_rule/success": 613,
+  "conventional/return/40-59/untouched/n": 338,
+  "conventional/return/40-59/untouched/success": 334,
+  "conventional/return/40-59/needs_changed_rule/n": 622,
+  "conventional/return/40-59/needs_changed_rule/success": 567,
+  "blank/return/40-59/untouched/n": 338,
+  "blank/return/40-59/untouched/success": 44,
+  "blank/return/40-59/needs_changed_rule/n": 622,
+  "blank/return/40-59/needs_changed_rule/success": 45,
+  "baby/sudden/30-49/needs_changed_rule/n": 599,
+  "baby/sudden/30-49/needs_changed_rule/success": 552,
+  "baby/sudden/30-49/untouched/n": 361,
+  "baby/sudden/30-49/untouched/success": 361,
+  "conventional/sudden/30-49/needs_changed_rule/n": 599,
+  "conventional/sudden/30-49/needs_changed_rule/success": 552,
+  "conventional/sudden/30-49/untouched/n": 361,
+  "conventional/sudden/30-49/untouched/success": 361,
+  "blank/sudden/30-49/needs_changed_rule/n": 599,
+  "blank/sudden/30-49/needs_changed_rule/success": 30,
+  "blank/sudden/30-49/untouched/n": 361,
+  "blank/sudden/30-49/untouched/success": 47,
+  "baby/return/20-39/untouched/n": 366,
+  "baby/return/20-39/untouched/success": 363,
+  "baby/return/20-39/needs_changed_rule/n": 594,
+  "baby/return/20-39/needs_changed_rule/success": 541,
+  "conventional/return/20-39/untouched/n": 366,
+  "conventional/return/20-39/untouched/success": 363,
+  "conventional/return/20-39/needs_changed_rule/n": 594,
+  "conventional/return/20-39/needs_changed_rule/success": 541,
+  "blank/return/20-39/untouched/n": 366,
+  "blank/return/20-39/untouched/success": 63,
+  "blank/return/20-39/needs_changed_rule/n": 594,
+  "blank/return/20-39/needs_changed_rule/success": 27,
+  "unaffected_depth_3": 554
+ },
+ "structure_detail": {
+  "heldout_used_per_world": {
+   "min": 3,
+   "max": 3,
+   "mean": 3.0
+  },
+  "layout_distinct_per_world": {
+   "min": 5,
+   "max": 6,
+   "mean": 5.875
+  },
+  "combo_distinct_per_world": {
+   "min": 15,
+   "max": 20,
+   "mean": 17.875
+  },
+  "unaffected_distinct_per_world_sudden": {
+   "min": 5,
+   "max": 9,
+   "mean": 7.0625
+  },
+  "unaffected_distinct_per_world_gradual": {
+   "min": 5,
+   "max": 9,
+   "mean": 7.0625
+  }
+ },
+ "blank_return_40_59_by_depth": {
+  "bench/depth2/n": 175,
+  "bench/depth2/success": 0,
+  "bench/depth1/n": 153,
+  "bench/depth1/success": 61,
+  "bench/depth3/n": 152,
+  "bench/depth3/success": 0,
+  "yard/depth2/n": 146,
+  "yard/depth2/success": 0,
+  "yard/depth1/n": 153,
+  "yard/depth1/success": 28,
+  "yard/depth3/n": 181,
+  "yard/depth3/success": 0
+ }
+}
