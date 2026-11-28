@@ -1,0 +1,65 @@
+{
+  "state": "verified",
+  "development": false,
+  "completed_workers": 96,
+  "total_workers": 96,
+  "reason": {
+    "beliefs": {
+      "j": 0.44729498835776227,
+      "n": 0.7468616253306637
+    },
+    "evidence": {
+      "route_only": 0,
+      "single_1": 0,
+      "single_2": 0,
+      "single_5": 0,
+      "cross_surprise": 0,
+      "cross_close": 0,
+      "stage2_two_job": 87
+    },
+    "probe_fee": 0.144,
+    "expected_benefit": 0.0,
+    "net_benefit": -0.144,
+    "criterion": "buy when expected two-job benefit exceeds sample fee",
+    "selected": null,
+    "strategy": "stage2_two_job",
+    "horizon": 2,
+    "context": {},
+    "selection_probability": 1.0,
+    "estimates": {}
+  },
+  "seed": 7213,
+  "method": "stage2_baby",
+  "domain": "parcel",
+  "condition": "retention_stream",
+  "job": 63,
+  "strategy": "stage2_two_job",
+  "horizon": 2,
+  "probes": [],
+  "outcomes": [],
+  "success": true,
+  "fee": 0.0,
+  "net": 0.7240000000000001,
+  "learning": {
+    "updated": false,
+    "strategy": "stage2_two_job",
+    "jobs": 8,
+    "block_return": 0.7800000000000001,
+    "blocks_for_strategy": 88,
+    "prediction_before": null,
+    "prediction_after": null
+  },
+  "changes": [
+    {
+      "badge": "n",
+      "before": 0.7468616253306637,
+      "after": 0.748769246571487,
+      "passed": true,
+      "revisions": [
+        "n: observed pass; estimated reliability 0.747 to 0.749 (n=350)"
+      ]
+    }
+  ],
+  "route": "n",
+  "second_reason": null
+}

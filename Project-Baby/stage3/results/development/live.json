@@ -1,0 +1,71 @@
+{
+  "state": "verified",
+  "development": true,
+  "completed_workers": 8,
+  "total_workers": 8,
+  "reason": {
+    "selected": null,
+    "criterion": "route without paid information",
+    "expected_benefit": null,
+    "net_benefit": null,
+    "beliefs": {
+      "n": 0.7122495822670962,
+      "e": 0.3363413437323333
+    },
+    "evidence": {
+      "route_only": 1,
+      "single_1": 1,
+      "single_2": 6,
+      "single_5": 3,
+      "cross_surprise": 5,
+      "cross_close": 7
+    },
+    "strategy": "route_only",
+    "horizon": 1,
+    "context": {
+      "constant": 1.0,
+      "relative_price": 0.014999999999999998,
+      "uncertainty": 0.5276895959236578,
+      "route_gap": 0.33323165091004353,
+      "recent_error": 0.4382993977332701,
+      "batch_cue": -1.0
+    },
+    "selection_probability": 0.024999999999999998,
+    "estimates": {},
+    "probe_fee": 0.288
+  },
+  "seed": 151,
+  "method": "transfer_reset",
+  "domain": "parcel",
+  "condition": "retention_stream",
+  "job": 63,
+  "strategy": "route_only",
+  "horizon": 1,
+  "probes": [],
+  "outcomes": [],
+  "success": true,
+  "fee": 0.0,
+  "net": 1.56,
+  "learning": {
+    "updated": true,
+    "strategy": "route_only",
+    "jobs": 8,
+    "block_return": 0.6168750000000001,
+    "blocks_for_strategy": 2,
+    "prediction_before": 0.5053449485309369,
+    "prediction_after": 0.5775547330160533
+  },
+  "changes": [
+    {
+      "badge": "n",
+      "before": 0.7122495822670962,
+      "after": 0.7379132601417495,
+      "passed": true,
+      "revisions": [
+        "n: observed pass; estimated reliability 0.712 to 0.738 (n=373)"
+      ]
+    }
+  ],
+  "route": "n",
+  "second_reason": null
+}

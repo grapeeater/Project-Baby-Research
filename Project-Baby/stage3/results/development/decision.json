@@ -1,0 +1,20 @@
+{
+  "advance": false,
+  "recommendation": "newborn",
+  "development_only": true,
+  "performance_gate": false,
+  "evidence_verified": true,
+  "checks": {
+    "parcel learned policy advantage": false,
+    "parcel material net advantage": false,
+    "parcel realized success noninferiority": true,
+    "parcel familiar-task retention": true,
+    "stream learned policy advantage": true,
+    "stream material net advantage": false,
+    "stream realized success noninferiority": true,
+    "stream familiar-task retention": true,
+    "early strategy transfer": true,
+    "source plus deployment return": false,
+    "budget ceilings": true
+  }
+}

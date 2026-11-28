@@ -1,0 +1,2473 @@
+{
+  "selection": "Outside all learning, select first paid diagnostic job in each of four 32-job groups per Baby held-out branch where 12 jobs remain. Remove both diagnostic opportunities for that one job in a copy, reselect subsequent actions, recompute adaptation on actual fork outcomes, charge all interactions, use identical potential outcomes. Compare summed realized net at 1,4,12 jobs (and normalized expected net secondarily). Beneficial if positive realized delta, wasted fee if worse with identical production route and all subsequent diagnostic choices, harmful if worse with changed downstream actions; ties separate. Report selected two-test sequences, no extrapolation to all tests, no targets returned to learner. Use static exact reference to demonstrate genuinely conditional second test; separate acquired empirical success from applicable actions.",
+  "samples": [
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "parcel",
+      "condition": "coupled",
+      "job": 23,
+      "strategy": "single_1",
+      "horizon": 1,
+      "paid": 0.015,
+      "probes": [
+        "e"
+      ],
+      "outcomes": [
+        true
+      ],
+      "choices": [
+        {
+          "job": 23,
+          "actual_route": "e",
+          "alternative_route": "n",
+          "actual_tests": [
+            "e"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.795,
+          "alternative_net": -0.095
+        },
+        {
+          "job": 24,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [
+            "e"
+          ],
+          "alternative_tests": [
+            "e"
+          ],
+          "actual_net": 1.5435,
+          "alternative_net": 1.5435
+        },
+        {
+          "job": 25,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 26,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 27,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 28,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 29,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 30,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 31,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.399,
+          "alternative_net": -0.399
+        },
+        {
+          "job": 32,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [
+            "n",
+            "e"
+          ],
+          "alternative_tests": [
+            "n",
+            "e"
+          ],
+          "actual_net": 1.9950000000000003,
+          "alternative_net": 1.9950000000000003
+        },
+        {
+          "job": 33,
+          "actual_route": "e",
+          "alternative_route": "n",
+          "actual_tests": [
+            "e"
+          ],
+          "alternative_tests": [
+            "e",
+            "n"
+          ],
+          "actual_net": -0.315,
+          "alternative_net": 1.47
+        },
+        {
+          "job": 34,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [
+            "n",
+            "e"
+          ],
+          "alternative_tests": [
+            "n",
+            "e"
+          ],
+          "actual_net": 1.6884000000000001,
+          "alternative_net": 1.6884000000000001
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.795,
+          "alternative": -0.095,
+          "difference": 0.89,
+          "expected_normalized_difference": 0.44999999999999984,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "4": {
+          "actual": 5.740500000000001,
+          "alternative": 4.8505,
+          "difference": 0.8900000000000006,
+          "expected_normalized_difference": 0.44999999999999973,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 1,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 15.513900000000003,
+          "alternative": 16.408900000000003,
+          "difference": -0.8949999999999996,
+          "expected_normalized_difference": -0.07999999999999918,
+          "changed_choices": 2,
+          "changed_routes": 2,
+          "later_tests_actual": 6,
+          "later_tests_alternative": 7,
+          "classification": "harmful"
+        }
+      },
+      "classification": "harmful"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "parcel",
+      "condition": "coupled",
+      "job": 32,
+      "strategy": "cross_close",
+      "horizon": 5,
+      "paid": 0.063,
+      "probes": [
+        "n",
+        "e"
+      ],
+      "outcomes": [
+        true,
+        false
+      ],
+      "choices": [
+        {
+          "job": 32,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [
+            "n",
+            "e"
+          ],
+          "alternative_tests": [],
+          "actual_net": 1.9950000000000003,
+          "alternative_net": 2.0580000000000003
+        },
+        {
+          "job": 33,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [
+            "e"
+          ],
+          "alternative_tests": [
+            "e"
+          ],
+          "actual_net": -0.315,
+          "alternative_net": -0.315
+        },
+        {
+          "job": 34,
+          "actual_route": "n",
+          "alternative_route": "e",
+          "actual_tests": [
+            "n",
+            "e"
+          ],
+          "alternative_tests": [
+            "e",
+            "n"
+          ],
+          "actual_net": 1.6884000000000001,
+          "alternative_net": -0.2121
+        },
+        {
+          "job": 35,
+          "actual_route": "n",
+          "alternative_route": "e",
+          "actual_tests": [
+            "e",
+            "n"
+          ],
+          "alternative_tests": [
+            "e",
+            "n"
+          ],
+          "actual_net": 1.6380000000000001,
+          "alternative_net": 1.8375000000000001
+        },
+        {
+          "job": 36,
+          "actual_route": "n",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.9005
+        },
+        {
+          "job": 37,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [
+            "e",
+            "n"
+          ],
+          "alternative_tests": [
+            "n",
+            "e"
+          ],
+          "actual_net": 1.6884000000000001,
+          "alternative_net": 1.6884000000000001
+        },
+        {
+          "job": 38,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [
+            "n"
+          ],
+          "alternative_tests": [
+            "e",
+            "n"
+          ],
+          "actual_net": 1.6947,
+          "alternative_net": 1.6884000000000001
+        },
+        {
+          "job": 39,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 40,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.568,
+          "alternative_net": 1.568
+        },
+        {
+          "job": 41,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.56,
+          "alternative_net": 1.56
+        },
+        {
+          "job": 42,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.7240000000000001,
+          "alternative_net": 0.7240000000000001
+        },
+        {
+          "job": 43,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.5840000000000001,
+          "alternative_net": 0.5840000000000001
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 1.9950000000000003,
+          "alternative": 2.0580000000000003,
+          "difference": -0.06299999999999994,
+          "expected_normalized_difference": -0.030000000000000027,
+          "changed_choices": 0,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "wasteful"
+        },
+        "4": {
+          "actual": 5.0064,
+          "alternative": 3.3684000000000003,
+          "difference": 1.638,
+          "expected_normalized_difference": 1.14,
+          "changed_choices": 2,
+          "changed_routes": 2,
+          "later_tests_actual": 5,
+          "later_tests_alternative": 5,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 16.2275,
+          "alternative": 14.7827,
+          "difference": 1.444799999999999,
+          "expected_normalized_difference": 1.7279999999999998,
+          "changed_choices": 5,
+          "changed_routes": 3,
+          "later_tests_actual": 8,
+          "later_tests_alternative": 9,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "parcel",
+      "condition": "coupled",
+      "job": 64,
+      "strategy": "single_2",
+      "horizon": 2,
+      "paid": 0.012,
+      "probes": [
+        "n"
+      ],
+      "outcomes": [
+        false
+      ],
+      "choices": [
+        {
+          "job": 64,
+          "actual_route": "e",
+          "alternative_route": "n",
+          "actual_tests": [
+            "n"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.5880000000000001,
+          "alternative_net": 0.784
+        },
+        {
+          "job": 65,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.81,
+          "alternative_net": 0.81
+        },
+        {
+          "job": 66,
+          "actual_route": "e",
+          "alternative_route": "n",
+          "actual_tests": [
+            "e"
+          ],
+          "alternative_tests": [
+            "n"
+          ],
+          "actual_net": 0.715,
+          "alternative_net": -0.11
+        },
+        {
+          "job": 67,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.9005,
+          "alternative_net": 1.9005
+        },
+        {
+          "job": 68,
+          "actual_route": "e",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.5840000000000001,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 69,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [
+            "e"
+          ],
+          "alternative_tests": [
+            "e"
+          ],
+          "actual_net": -0.4053,
+          "alternative_net": -0.4053
+        },
+        {
+          "job": 70,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [
+            "e"
+          ],
+          "actual_net": 2.0475,
+          "alternative_net": 2.016
+        },
+        {
+          "job": 71,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [
+            "n"
+          ],
+          "alternative_tests": [
+            "e"
+          ],
+          "actual_net": 0.972,
+          "alternative_net": 0.972
+        },
+        {
+          "job": 72,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [
+            "n"
+          ],
+          "alternative_tests": [
+            "n",
+            "e"
+          ],
+          "actual_net": -0.5565,
+          "alternative_net": -0.5880000000000001
+        },
+        {
+          "job": 73,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [
+            "e"
+          ],
+          "alternative_tests": [
+            "n"
+          ],
+          "actual_net": 1.8942,
+          "alternative_net": 1.8942
+        },
+        {
+          "job": 74,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.9005,
+          "alternative_net": 1.9005
+        },
+        {
+          "job": 75,
+          "actual_route": "e",
+          "alternative_route": "e",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.9005,
+          "alternative_net": 1.9005
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.5880000000000001,
+          "alternative": 0.784,
+          "difference": -0.19599999999999995,
+          "expected_normalized_difference": 0.31499999999999995,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "harmful"
+        },
+        "4": {
+          "actual": 4.0135000000000005,
+          "alternative": 3.3845,
+          "difference": 0.6290000000000004,
+          "expected_normalized_difference": 0.7000000000000002,
+          "changed_choices": 2,
+          "changed_routes": 2,
+          "later_tests_actual": 1,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 12.3504,
+          "alternative": 11.854400000000002,
+          "difference": 0.49599999999999866,
+          "expected_normalized_difference": 1.045,
+          "changed_choices": 7,
+          "changed_routes": 3,
+          "later_tests_actual": 5,
+          "later_tests_alternative": 7,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "parcel",
+      "condition": "coupled",
+      "job": 97,
+      "strategy": "cross_close",
+      "horizon": 5,
+      "paid": 0.0063,
+      "probes": [
+        "n"
+      ],
+      "outcomes": [
+        true
+      ],
+      "choices": [
+        {
+          "job": 97,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [
+            "n"
+          ],
+          "alternative_tests": [],
+          "actual_net": 1.5267000000000002,
+          "alternative_net": 1.5330000000000001
+        },
+        {
+          "job": 98,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.7240000000000001,
+          "alternative_net": 0.7240000000000001
+        },
+        {
+          "job": 99,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.648,
+          "alternative_net": 0.648
+        },
+        {
+          "job": 100,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.5840000000000001,
+          "alternative_net": 0.5840000000000001
+        },
+        {
+          "job": 101,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [
+            "n"
+          ],
+          "alternative_tests": [
+            "n"
+          ],
+          "actual_net": 1.869,
+          "alternative_net": 1.869
+        },
+        {
+          "job": 102,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 103,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.56,
+          "alternative_net": 1.56
+        },
+        {
+          "job": 104,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.98,
+          "alternative_net": 0.98
+        },
+        {
+          "job": 105,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 106,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.73,
+          "alternative_net": 0.73
+        },
+        {
+          "job": 107,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.5330000000000001,
+          "alternative_net": 1.5330000000000001
+        },
+        {
+          "job": 108,
+          "actual_route": "n",
+          "alternative_route": "n",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.5840000000000001,
+          "alternative_net": 0.5840000000000001
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 1.5267000000000002,
+          "alternative": 1.5330000000000001,
+          "difference": -0.006299999999999972,
+          "expected_normalized_difference": -0.0030000000000001137,
+          "changed_choices": 0,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "wasteful"
+        },
+        "4": {
+          "actual": 3.4827000000000004,
+          "alternative": 3.4890000000000003,
+          "difference": -0.006299999999999972,
+          "expected_normalized_difference": -0.0030000000000001137,
+          "changed_choices": 0,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "wasteful"
+        },
+        "12": {
+          "actual": 14.1407,
+          "alternative": 14.147000000000002,
+          "difference": -0.0063000000000013046,
+          "expected_normalized_difference": -0.0030000000000001137,
+          "changed_choices": 0,
+          "changed_routes": 0,
+          "later_tests_actual": 1,
+          "later_tests_alternative": 1,
+          "classification": "wasteful"
+        }
+      },
+      "classification": "wasteful"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "stable",
+      "job": 13,
+      "strategy": "single_1",
+      "horizon": 1,
+      "paid": 0.044,
+      "probes": [
+        "y"
+      ],
+      "outcomes": [
+        false
+      ],
+      "choices": [
+        {
+          "job": 13,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [
+            "y"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.54,
+          "alternative_net": -0.02
+        },
+        {
+          "job": 14,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.5840000000000001,
+          "alternative_net": 0.5840000000000001
+        },
+        {
+          "job": 15,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.56,
+          "alternative_net": 1.56
+        },
+        {
+          "job": 16,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.04,
+          "alternative_net": -0.04
+        },
+        {
+          "job": 17,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.19,
+          "alternative_net": -0.19
+        },
+        {
+          "job": 18,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.296,
+          "alternative_net": 1.296
+        },
+        {
+          "job": 19,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 20,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        },
+        {
+          "job": 21,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.432,
+          "alternative_net": -0.432
+        },
+        {
+          "job": 22,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [
+            "y"
+          ],
+          "actual_net": 0.5840000000000001,
+          "alternative_net": 0.68
+        },
+        {
+          "job": 23,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.04,
+          "alternative_net": -0.04
+        },
+        {
+          "job": 24,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.27,
+          "alternative_net": -0.27
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.54,
+          "alternative": -0.02,
+          "difference": 0.56,
+          "expected_normalized_difference": -0.2,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "4": {
+          "actual": 2.644,
+          "alternative": 2.084,
+          "difference": 0.56,
+          "expected_normalized_difference": -0.20000000000000018,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 6.461,
+          "alternative": 5.997,
+          "difference": 0.4640000000000004,
+          "expected_normalized_difference": -0.120000000000001,
+          "changed_choices": 3,
+          "changed_routes": 3,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "stable",
+      "job": 41,
+      "strategy": "single_2",
+      "horizon": 2,
+      "paid": 0.015,
+      "probes": [
+        "y"
+      ],
+      "outcomes": [
+        true
+      ],
+      "choices": [
+        {
+          "job": 41,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [
+            "y"
+          ],
+          "alternative_tests": [],
+          "actual_net": -0.04,
+          "alternative_net": -0.27
+        },
+        {
+          "job": 42,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [
+            "y"
+          ],
+          "alternative_tests": [
+            "y"
+          ],
+          "actual_net": 0.715,
+          "alternative_net": 0.715
+        },
+        {
+          "job": 43,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.27,
+          "alternative_net": -0.27
+        },
+        {
+          "job": 44,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.73,
+          "alternative_net": 0.73
+        },
+        {
+          "job": 45,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.73,
+          "alternative_net": 0.73
+        },
+        {
+          "job": 46,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.73,
+          "alternative_net": 0.73
+        },
+        {
+          "job": 47,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.27,
+          "alternative_net": -0.27
+        },
+        {
+          "job": 48,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.152,
+          "alternative_net": -0.152
+        },
+        {
+          "job": 49,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.296,
+          "alternative_net": 1.296
+        },
+        {
+          "job": 50,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.296,
+          "alternative_net": 1.296
+        },
+        {
+          "job": 51,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 52,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.4480000000000002,
+          "alternative_net": 1.4480000000000002
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": -0.04,
+          "alternative": -0.27,
+          "difference": 0.23,
+          "expected_normalized_difference": 0.13,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "4": {
+          "actual": 1.1349999999999998,
+          "alternative": 0.9049999999999999,
+          "difference": 0.22999999999999987,
+          "expected_normalized_difference": 0.1299999999999999,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 1,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 7.914,
+          "alternative": 7.684000000000001,
+          "difference": 0.22999999999999865,
+          "expected_normalized_difference": 0.1299999999999999,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 1,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "delayed",
+      "job": 8,
+      "strategy": "single_1",
+      "horizon": 1,
+      "paid": 0.015,
+      "probes": [
+        "t"
+      ],
+      "outcomes": [
+        true
+      ],
+      "choices": [
+        {
+          "job": 8,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.715,
+          "alternative_net": 0.73
+        },
+        {
+          "job": 9,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": 1.56,
+          "alternative_net": 1.5552000000000001
+        },
+        {
+          "job": 10,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": 0.78,
+          "alternative_net": 0.7776000000000001
+        },
+        {
+          "job": 11,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.78,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 12,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.7240000000000001,
+          "alternative_net": 0.7240000000000001
+        },
+        {
+          "job": 13,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.81,
+          "alternative_net": 0.81
+        },
+        {
+          "job": 14,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.296,
+          "alternative_net": 1.296
+        },
+        {
+          "job": 15,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.56,
+          "alternative_net": 1.56
+        },
+        {
+          "job": 16,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 2.0685000000000002,
+          "alternative_net": 2.0685000000000002
+        },
+        {
+          "job": 17,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.0315,
+          "alternative_net": -0.0315
+        },
+        {
+          "job": 18,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 2.0265,
+          "alternative_net": 2.0265
+        },
+        {
+          "job": 19,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 2.0265,
+          "alternative_net": 2.0265
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.715,
+          "alternative": 0.73,
+          "difference": -0.015000000000000013,
+          "expected_normalized_difference": 0.20499999999999996,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "harmful"
+        },
+        "4": {
+          "actual": 3.835,
+          "alternative": 3.8428000000000004,
+          "difference": -0.007800000000000473,
+          "expected_normalized_difference": 0.21099999999999985,
+          "changed_choices": 3,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 2,
+          "classification": "harmful"
+        },
+        "12": {
+          "actual": 14.315000000000001,
+          "alternative": 14.322800000000003,
+          "difference": -0.007800000000001361,
+          "expected_normalized_difference": 0.2110000000000003,
+          "changed_choices": 3,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 2,
+          "classification": "harmful"
+        }
+      },
+      "classification": "harmful"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "delayed",
+      "job": 37,
+      "strategy": "single_1",
+      "horizon": 1,
+      "paid": 0.015,
+      "probes": [
+        "t"
+      ],
+      "outcomes": [
+        true
+      ],
+      "choices": [
+        {
+          "job": 37,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.715,
+          "alternative_net": 0.73
+        },
+        {
+          "job": 38,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.025,
+          "alternative_net": -0.025
+        },
+        {
+          "job": 39,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.076,
+          "alternative_net": -0.076
+        },
+        {
+          "job": 40,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.015,
+          "alternative_net": -0.015
+        },
+        {
+          "job": 41,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.985,
+          "alternative_net": 0.985
+        },
+        {
+          "job": 42,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.035,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 43,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 44,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 45,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 46,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 47,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 48,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.024,
+          "alternative_net": -0.024
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.715,
+          "alternative": 0.73,
+          "difference": -0.015000000000000013,
+          "expected_normalized_difference": -0.015000000000000013,
+          "changed_choices": 0,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "wasteful"
+        },
+        "4": {
+          "actual": 0.599,
+          "alternative": 0.614,
+          "difference": -0.015000000000000013,
+          "expected_normalized_difference": -0.015000000000000124,
+          "changed_choices": 0,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "wasteful"
+        },
+        "12": {
+          "actual": 6.35,
+          "alternative": 7.364999999999999,
+          "difference": -1.0149999999999997,
+          "expected_normalized_difference": -0.5549999999999997,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "harmful"
+        }
+      },
+      "classification": "harmful"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "delayed",
+      "job": 102,
+      "strategy": "cross_close",
+      "horizon": 5,
+      "paid": 0.378,
+      "probes": [
+        "t"
+      ],
+      "outcomes": [
+        false
+      ],
+      "choices": [
+        {
+          "job": 102,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 1.6484999999999999,
+          "alternative_net": 2.0265
+        },
+        {
+          "job": 103,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.0735,
+          "alternative_net": 2.0265
+        },
+        {
+          "job": 104,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.015,
+          "alternative_net": -0.015
+        },
+        {
+          "job": 105,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.985,
+          "alternative_net": 0.985
+        },
+        {
+          "job": 106,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.035,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 107,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 108,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 109,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 110,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 111,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.965,
+          "alternative_net": 0.965
+        },
+        {
+          "job": 112,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.0315,
+          "alternative_net": -0.0315
+        },
+        {
+          "job": 113,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.0315,
+          "alternative_net": -0.0315
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 1.6484999999999999,
+          "alternative": 2.0265,
+          "difference": -0.3780000000000001,
+          "expected_normalized_difference": -0.3999999999999999,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "harmful"
+        },
+        "4": {
+          "actual": 2.545,
+          "alternative": 5.023000000000001,
+          "difference": -2.4780000000000006,
+          "expected_normalized_difference": -0.6199999999999997,
+          "changed_choices": 2,
+          "changed_routes": 2,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "harmful"
+        },
+        "12": {
+          "actual": 7.2719999999999985,
+          "alternative": 10.750000000000002,
+          "difference": -3.4780000000000033,
+          "expected_normalized_difference": -1.9400000000000013,
+          "changed_choices": 8,
+          "changed_routes": 8,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "harmful"
+        }
+      },
+      "classification": "harmful"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "coupled",
+      "job": 1,
+      "strategy": "single_1",
+      "horizon": 1,
+      "paid": 0.015,
+      "probes": [
+        "t"
+      ],
+      "outcomes": [
+        true
+      ],
+      "choices": [
+        {
+          "job": 1,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.89,
+          "alternative_net": -0.19
+        },
+        {
+          "job": 2,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": 0.905,
+          "alternative_net": 0.902
+        },
+        {
+          "job": 3,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 4,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 5,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 6,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 7,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 8,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [
+            "y"
+          ],
+          "alternative_tests": [],
+          "actual_net": 1.5435,
+          "alternative_net": 1.5750000000000002
+        },
+        {
+          "job": 9,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 2.0475,
+          "alternative_net": 2.0475
+        },
+        {
+          "job": 10,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 2.0475,
+          "alternative_net": 2.0475
+        },
+        {
+          "job": 11,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 2.0475,
+          "alternative_net": 2.0475
+        },
+        {
+          "job": 12,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.0525,
+          "alternative_net": -0.0525
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.89,
+          "alternative": -0.19,
+          "difference": 1.08,
+          "expected_normalized_difference": 0.6399999999999999,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "4": {
+          "actual": 3.6050000000000004,
+          "alternative": 2.5220000000000002,
+          "difference": 1.0830000000000002,
+          "expected_normalized_difference": 0.6429999999999993,
+          "changed_choices": 2,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 13.9535,
+          "alternative": 12.902,
+          "difference": 1.0515000000000008,
+          "expected_normalized_difference": 0.6279999999999983,
+          "changed_choices": 3,
+          "changed_routes": 1,
+          "later_tests_actual": 1,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "coupled",
+      "job": 34,
+      "strategy": "single_2",
+      "horizon": 2,
+      "paid": 0.024,
+      "probes": [
+        "t"
+      ],
+      "outcomes": [
+        true
+      ],
+      "choices": [
+        {
+          "job": 34,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 1.536,
+          "alternative_net": 1.4480000000000002
+        },
+        {
+          "job": 35,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.04,
+          "alternative_net": 1.4480000000000002
+        },
+        {
+          "job": 36,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [
+            "y"
+          ],
+          "alternative_tests": [],
+          "actual_net": -0.064,
+          "alternative_net": 1.4480000000000002
+        },
+        {
+          "job": 37,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [
+            "y"
+          ],
+          "alternative_tests": [],
+          "actual_net": -0.24,
+          "alternative_net": -0.152
+        },
+        {
+          "job": 38,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": 1.536,
+          "alternative_net": 1.536
+        },
+        {
+          "job": 39,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.56,
+          "alternative_net": 1.56
+        },
+        {
+          "job": 40,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.568,
+          "alternative_net": 1.568
+        },
+        {
+          "job": 41,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.975,
+          "alternative_net": 0.975
+        },
+        {
+          "job": 42,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.648,
+          "alternative_net": 0.648
+        },
+        {
+          "job": 43,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.5840000000000001,
+          "alternative_net": 0.5840000000000001
+        },
+        {
+          "job": 44,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 45,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": -0.152,
+          "alternative_net": -0.152
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 1.536,
+          "alternative": 1.4480000000000002,
+          "difference": 0.08799999999999986,
+          "expected_normalized_difference": -0.625,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "4": {
+          "actual": 1.192,
+          "alternative": 4.192,
+          "difference": -3.0,
+          "expected_normalized_difference": -1.9150000000000003,
+          "changed_choices": 4,
+          "changed_routes": 3,
+          "later_tests_actual": 2,
+          "later_tests_alternative": 0,
+          "classification": "harmful"
+        },
+        "12": {
+          "actual": 8.815999999999999,
+          "alternative": 11.815999999999999,
+          "difference": -3.0,
+          "expected_normalized_difference": -1.915000000000001,
+          "changed_choices": 4,
+          "changed_routes": 3,
+          "later_tests_actual": 3,
+          "later_tests_alternative": 1,
+          "classification": "harmful"
+        }
+      },
+      "classification": "harmful"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "coupled",
+      "job": 65,
+      "strategy": "cross_close",
+      "horizon": 5,
+      "paid": 0.0048,
+      "probes": [
+        "y",
+        "t"
+      ],
+      "outcomes": [
+        true,
+        false
+      ],
+      "choices": [
+        {
+          "job": 65,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [
+            "y",
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.7752,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 66,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.78,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 67,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": 0.78,
+          "alternative_net": 0.768
+        },
+        {
+          "job": 68,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.78,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 69,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.78,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 70,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.78,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 71,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.78,
+          "alternative_net": 0.78
+        },
+        {
+          "job": 72,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.98,
+          "alternative_net": 0.98
+        },
+        {
+          "job": 73,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.7240000000000001,
+          "alternative_net": 0.7240000000000001
+        },
+        {
+          "job": 74,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.701,
+          "alternative_net": 1.701
+        },
+        {
+          "job": 75,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.296,
+          "alternative_net": 1.296
+        },
+        {
+          "job": 76,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.5330000000000001,
+          "alternative_net": 1.5330000000000001
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.7752,
+          "alternative": 0.78,
+          "difference": -0.0048000000000000265,
+          "expected_normalized_difference": -0.006000000000000005,
+          "changed_choices": 0,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "wasteful"
+        },
+        "4": {
+          "actual": 3.1152000000000006,
+          "alternative": 3.1080000000000005,
+          "difference": 0.007200000000000095,
+          "expected_normalized_difference": 0.008999999999999897,
+          "changed_choices": 1,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 11.689200000000001,
+          "alternative": 11.682,
+          "difference": 0.007200000000000983,
+          "expected_normalized_difference": 0.009000000000000341,
+          "changed_choices": 1,
+          "changed_routes": 0,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 1,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "coupled",
+      "job": 96,
+      "strategy": "cross_close",
+      "horizon": 5,
+      "paid": 0.03,
+      "probes": [
+        "y",
+        "t"
+      ],
+      "outcomes": [
+        false,
+        true
+      ],
+      "choices": [
+        {
+          "job": 96,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [
+            "y",
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.72,
+          "alternative_net": -0.02
+        },
+        {
+          "job": 97,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 98,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 99,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 100,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 101,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [],
+          "actual_net": 0.902,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 102,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": 0.902,
+          "alternative_net": 0.902
+        },
+        {
+          "job": 103,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.905,
+          "alternative_net": 0.905
+        },
+        {
+          "job": 104,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [
+            "y"
+          ],
+          "alternative_tests": [
+            "y"
+          ],
+          "actual_net": 1.1760000000000002,
+          "alternative_net": 1.1760000000000002
+        },
+        {
+          "job": 105,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        },
+        {
+          "job": 106,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        },
+        {
+          "job": 107,
+          "actual_route": "t",
+          "alternative_route": "t",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 0.72,
+          "alternative": -0.02,
+          "difference": 0.74,
+          "expected_normalized_difference": 0.29999999999999993,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "4": {
+          "actual": 3.4350000000000005,
+          "alternative": 2.6950000000000003,
+          "difference": 0.7400000000000002,
+          "expected_normalized_difference": 0.2999999999999998,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 11.729,
+          "alternative": 10.992,
+          "difference": 0.7369999999999983,
+          "expected_normalized_difference": 0.2969999999999988,
+          "changed_choices": 2,
+          "changed_routes": 1,
+          "later_tests_actual": 3,
+          "later_tests_alternative": 2,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    },
+    {
+      "seed": 151,
+      "method": "baby",
+      "domain": "stream",
+      "condition": "switching",
+      "job": 0,
+      "strategy": "cross_close",
+      "horizon": 5,
+      "paid": 0.048,
+      "probes": [
+        "t",
+        "y"
+      ],
+      "outcomes": [
+        false,
+        false
+      ],
+      "choices": [
+        {
+          "job": 0,
+          "actual_route": "y",
+          "alternative_route": "t",
+          "actual_tests": [
+            "t",
+            "y"
+          ],
+          "alternative_tests": [],
+          "actual_net": 1.12,
+          "alternative_net": -0.304
+        },
+        {
+          "job": 1,
+          "actual_route": "t",
+          "alternative_route": "y",
+          "actual_tests": [
+            "t",
+            "y"
+          ],
+          "alternative_tests": [
+            "y"
+          ],
+          "actual_net": -0.3136,
+          "alternative_net": -0.4368
+        },
+        {
+          "job": 2,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        },
+        {
+          "job": 3,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": -0.4368,
+          "alternative_net": -0.4368
+        },
+        {
+          "job": 4,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": -0.4368,
+          "alternative_net": -0.4368
+        },
+        {
+          "job": 5,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [
+            "t"
+          ],
+          "alternative_tests": [
+            "t"
+          ],
+          "actual_net": 1.1440000000000001,
+          "alternative_net": 1.1440000000000001
+        },
+        {
+          "job": 6,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        },
+        {
+          "job": 7,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        },
+        {
+          "job": 8,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.7240000000000001,
+          "alternative_net": 0.7240000000000001
+        },
+        {
+          "job": 9,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.56,
+          "alternative_net": 1.56
+        },
+        {
+          "job": 10,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 0.7240000000000001,
+          "alternative_net": 0.7240000000000001
+        },
+        {
+          "job": 11,
+          "actual_route": "y",
+          "alternative_route": "y",
+          "actual_tests": [],
+          "alternative_tests": [],
+          "actual_net": 1.1680000000000001,
+          "alternative_net": 1.1680000000000001
+        }
+      ],
+      "horizons": {
+        "1": {
+          "actual": 1.12,
+          "alternative": -0.304,
+          "difference": 1.4240000000000002,
+          "expected_normalized_difference": 0.43000000000000005,
+          "changed_choices": 1,
+          "changed_routes": 1,
+          "later_tests_actual": 0,
+          "later_tests_alternative": 0,
+          "classification": "beneficial"
+        },
+        "4": {
+          "actual": 1.5376,
+          "alternative": -0.009599999999999886,
+          "difference": 1.5472,
+          "expected_normalized_difference": -0.03300000000000036,
+          "changed_choices": 2,
+          "changed_routes": 2,
+          "later_tests_actual": 3,
+          "later_tests_alternative": 2,
+          "classification": "beneficial"
+        },
+        "12": {
+          "actual": 8.756800000000002,
+          "alternative": 7.209600000000001,
+          "difference": 1.547200000000001,
+          "expected_normalized_difference": -0.03300000000000125,
+          "changed_choices": 2,
+          "changed_routes": 2,
+          "later_tests_actual": 5,
+          "later_tests_alternative": 4,
+          "classification": "beneficial"
+        }
+      },
+      "classification": "beneficial"
+    }
+  ],
+  "by_horizon": {
+    "1": {
+      "counts": {
+        "beneficial": 7,
+        "wasteful": 4,
+        "harmful": 3
+      },
+      "net_difference": 4.3339,
+      "average_difference": 0.3095642857142857
+    },
+    "4": {
+      "counts": {
+        "beneficial": 9,
+        "wasteful": 2,
+        "harmful": 3
+      },
+      "net_difference": 1.8173000000000001,
+      "average_difference": 0.12980714285714287
+    },
+    "12": {
+      "counts": {
+        "harmful": 5,
+        "beneficial": 8,
+        "wasteful": 1
+      },
+      "net_difference": -2.4244000000000074,
+      "average_difference": -0.17317142857142911
+    }
+  },
+  "replay_jobs": 1704,
+  "paid_examples": 14,
+  "counterfactual_jobs": 168,
+  "cpu_s": 0.625,
+  "wall_s": 0.625
+}

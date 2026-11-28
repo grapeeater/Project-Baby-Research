@@ -35,3 +35,11 @@ Use a fresh destination each time. The final command runs a bounded worker for e
 A step in a trace records the two offered routes, prices and hint, the chosen strategy and its supporting evidence, any paid outcomes, the production result, each belief revision and any strategy update. Private scoring fields such as the true reader reliabilities live in the separate ledger. The viewer opens JSON and compressed JSON Lines. Binary checkpoints serve the local worker and verifier.
 
 The memory ceiling is 16,000,000 bytes of learned state. The worker measures reachable active state each job, including owned NumPy buffers and the inherited skill. It streams checkpoints to disk at branch boundaries and measures a separate bound including a serialized copy and replay workspace. The full operating-system working set has a separate 512,000,000-byte ceiling. Physical action costs are in simulated credits. CPU and elapsed time are reported separately.
+
+## Results figure
+
+The [owner figure](figures/stage3-results.png) uses the audited summary and the full selected intervention sample. To regenerate it from the Project-Baby folder with the local document runtime, run the following.
+
+```powershell
+& "$env:USERPROFILE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" stage3/figures/plot.py stage3/results/official stage3/figures/stage3-results.png
+```

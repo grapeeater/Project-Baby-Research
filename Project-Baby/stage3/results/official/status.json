@@ -1,0 +1,6 @@
+{
+  "state": "complete",
+  "jobs_per_worker": 1728,
+  "workers": 96,
+  "wall_s": 261.375
+}

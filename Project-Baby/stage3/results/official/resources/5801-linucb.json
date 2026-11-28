@@ -1,0 +1,18 @@
+{
+  "seed": 5801,
+  "method": "linucb",
+  "jobs": 1728,
+  "behavior_digest": "0a41d6dece14fa0fdaa6848b24999c76321b45bffe64e65632a4a6570c54bb22",
+  "source_digest": "8d2c8311cacd2ad679c328fff77e62f19601368416a6edbd704528a37845d109",
+  "opportunity_digest": "6b13d5c2330d967d28fb6d529fd3b4ba54a563ad620a8c18001959cf3f5a9dab",
+  "peak_learned_bytes": 22594,
+  "parked_peak_bytes": 54531,
+  "checkpoint_bytes": 183277,
+  "process_peak_bytes": 35414016,
+  "replay_peak_bytes": 16473,
+  "replay_jobs": 12,
+  "decision_ns": 426441600,
+  "learn_ns": 65699400,
+  "wall_s": 1.297000000020489,
+  "cpu_s": 1.203125
+}

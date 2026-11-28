@@ -1,0 +1,18 @@
+{
+  "seed": 7213,
+  "method": "stage2_adaptive",
+  "jobs": 1728,
+  "behavior_digest": "8e307da8172006243e4cdc6864cf872b70142096892adf6734357a822441d220",
+  "source_digest": "6c4809ae9b16eaed195a08c635159f2d58e1157007e4b88cb18db24184c49c36",
+  "opportunity_digest": "0525b4763a43f6a9de10626af5a3a33bb4aa7790b95a9754c028f9f6dff1f0d9",
+  "peak_learned_bytes": 15383,
+  "parked_peak_bytes": 39689,
+  "checkpoint_bytes": 146797,
+  "process_peak_bytes": 35119104,
+  "replay_peak_bytes": 12012,
+  "replay_jobs": 12,
+  "decision_ns": 228731400,
+  "learn_ns": 33534400,
+  "wall_s": 1.297000000020489,
+  "cpu_s": 0.75
+}
