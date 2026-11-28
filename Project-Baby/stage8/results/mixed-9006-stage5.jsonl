@@ -1,0 +1,600 @@
+{"k": 0, "seed": 9006000, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 1, "seed": 9006001, "family": "ternary", "board": [0, [[0, 2, 1], [1, 1, 0], [1, 0, 0]], [1, 1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 2, "seed": 9006002, "family": "ternary", "board": [1, [[2, 1, 2], [1, 0, 1], [0, 1, 2]], [1, 0, 0]], "cost": 63, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 3, "seed": 9006003, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 4, "seed": 9006004, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 5, "seed": 9006005, "family": "ternary", "board": [0, [[2, 2, 0], [1, 2, 0], [2, 1, 0]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 6, "seed": 9006006, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 7, "seed": 9006007, "family": "ternary", "board": [2, [[1, 1, 0], [0, 0, 0], [2, 0, 0]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 8, "seed": 9006008, "family": "ternary", "board": [2, [[0, 2, 2], [0, 0, 2], [0, 1, 0]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 9, "seed": 9006009, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 10, "seed": 9006010, "family": "ternary", "board": [1, [[0, 2, 1], [0, 1, 2], [0, 2, 0]], [0, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 11, "seed": 9006011, "family": "ternary", "board": [2, [[0, 2, 2], [2, 2, 2], [0, 1, 1]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 12, "seed": 9006012, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 13, "seed": 9006013, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 14, "seed": 9006014, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 15, "seed": 9006015, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 16, "seed": 9006016, "family": "ternary", "board": [0, [[2, 1, 1], [1, 2, 0], [0, 2, 0]], [1, 0, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 17, "seed": 9006017, "family": "ternary", "board": [0, [[0, 2, 1], [1, 1, 0], [2, 1, 1]], [0, 1, 0]], "cost": 46, "failed": true, "wrong_words": 1002, "survivors": 7, "prior": null}
+{"k": 18, "seed": 9006018, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 19, "seed": 9006019, "family": "ternary", "board": [2, [[2, 1, 2], [1, 1, 2], [1, 0, 1]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 20, "seed": 9006020, "family": "ternary", "board": [0, [[2, 1, 1], [1, 0, 1], [0, 2, 1]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 21, "seed": 9006021, "family": "ternary", "board": [0, [[1, 0, 1], [0, 2, 1], [1, 0, 1]], [0, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 22, "seed": 9006022, "family": "ternary", "board": [2, [[2, 1, 2], [2, 0, 2], [2, 1, 1]], [1, 0, 1]], "cost": 62, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 23, "seed": 9006023, "family": "ternary", "board": [1, [[1, 0, 2], [0, 0, 0], [0, 2, 0]], [1, 0, 0]], "cost": 45, "failed": true, "wrong_words": 729, "survivors": 6, "prior": null}
+{"k": 24, "seed": 9006024, "family": "ternary", "board": [1, [[2, 1, 1], [1, 1, 0], [0, 2, 2]], [0, 1, 0]], "cost": 60, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 25, "seed": 9006025, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 26, "seed": 9006026, "family": "ternary", "board": [2, [[0, 0, 1], [0, 1, 1], [1, 2, 2]], [1, 0, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 27, "seed": 9006027, "family": "ternary", "board": [2, [[2, 2, 0], [0, 1, 2], [2, 1, 1]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 28, "seed": 9006028, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 29, "seed": 9006029, "family": "ternary", "board": [0, [[1, 0, 2], [0, 1, 2], [0, 0, 2]], [0, 1, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 30, "seed": 9006030, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 31, "seed": 9006031, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 32, "seed": 9006032, "family": "ternary", "board": [2, [[1, 0, 0], [0, 0, 2], [0, 0, 2]], [0, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 33, "seed": 9006033, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 34, "seed": 9006034, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 35, "seed": 9006035, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 36, "seed": 9006036, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 37, "seed": 9006037, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 38, "seed": 9006038, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 39, "seed": 9006039, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 40, "seed": 9006040, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 41, "seed": 9006041, "family": "ternary", "board": [1, [[2, 2, 2], [0, 0, 0], [2, 1, 1]], [0, 1, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 42, "seed": 9006042, "family": "ternary", "board": [2, [[1, 0, 0], [2, 1, 2], [1, 2, 0]], [1, 1, 0]], "cost": 42, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 43, "seed": 9006043, "family": "ternary", "board": [1, [[0, 2, 1], [1, 0, 2], [0, 2, 2]], [0, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 44, "seed": 9006044, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 45, "seed": 9006045, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 46, "seed": 9006046, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 47, "seed": 9006047, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 48, "seed": 9006048, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 49, "seed": 9006049, "family": "ternary", "board": [2, [[1, 0, 0], [2, 2, 0], [1, 1, 2]], [0, 1, 0]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 50, "seed": 9006050, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 51, "seed": 9006051, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 52, "seed": 9006052, "family": "ternary", "board": [2, [[2, 1, 1], [1, 0, 1], [1, 2, 0]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 53, "seed": 9006053, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 54, "seed": 9006054, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 55, "seed": 9006055, "family": "ternary", "board": [1, [[0, 2, 0], [0, 0, 1], [1, 1, 0]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 56, "seed": 9006056, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 57, "seed": 9006057, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 58, "seed": 9006058, "family": "ternary", "board": [1, [[2, 1, 2], [2, 1, 2], [0, 2, 0]], [1, 0, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 59, "seed": 9006059, "family": "ternary", "board": [0, [[2, 1, 1], [2, 2, 1], [0, 0, 0]], [1, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 60, "seed": 9006060, "family": "ternary", "board": [0, [[1, 2, 1], [1, 2, 2], [1, 0, 2]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 61, "seed": 9006061, "family": "ternary", "board": [2, [[2, 0, 1], [1, 1, 0], [2, 1, 0]], [1, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 62, "seed": 9006062, "family": "binary", "board": [1, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 63, "seed": 9006063, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 64, "seed": 9006064, "family": "ternary", "board": [1, [[1, 0, 0], [0, 2, 1], [1, 2, 0]], [1, 0, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 65, "seed": 9006065, "family": "ternary", "board": [0, [[2, 1, 1], [0, 2, 0], [2, 2, 2]], [0, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 66, "seed": 9006066, "family": "ternary", "board": [0, [[1, 2, 2], [0, 0, 2], [0, 2, 1]], [1, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 67, "seed": 9006067, "family": "ternary", "board": [1, [[2, 1, 0], [2, 0, 2], [2, 0, 0]], [1, 0, 1]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 68, "seed": 9006068, "family": "ternary", "board": [2, [[1, 1, 1], [0, 1, 0], [2, 2, 1]], [0, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 69, "seed": 9006069, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 70, "seed": 9006070, "family": "ternary", "board": [1, [[1, 0, 0], [2, 2, 1], [2, 2, 0]], [1, 0, 1]], "cost": 63, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 71, "seed": 9006071, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 72, "seed": 9006072, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 73, "seed": 9006073, "family": "ternary", "board": [1, [[1, 2, 0], [0, 1, 2], [0, 1, 0]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 74, "seed": 9006074, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 75, "seed": 9006075, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 76, "seed": 9006076, "family": "ternary", "board": [0, [[1, 1, 2], [0, 1, 2], [2, 1, 2]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 77, "seed": 9006077, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 78, "seed": 9006078, "family": "ternary", "board": [1, [[0, 2, 2], [2, 0, 2], [2, 2, 2]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 79, "seed": 9006079, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 80, "seed": 9006080, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 81, "seed": 9006081, "family": "ternary", "board": [2, [[2, 0, 1], [2, 0, 1], [2, 0, 0]], [0, 1, 0]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 82, "seed": 9006082, "family": "ternary", "board": [2, [[1, 1, 1], [1, 0, 1], [1, 1, 2]], [1, 0, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 83, "seed": 9006083, "family": "ternary", "board": [1, [[2, 2, 0], [2, 1, 0], [1, 0, 0]], [1, 1, 0]], "cost": 60, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 84, "seed": 9006084, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 85, "seed": 9006085, "family": "ternary", "board": [2, [[0, 0, 1], [2, 0, 0], [0, 2, 2]], [1, 0, 1]], "cost": 22, "failed": true, "wrong_words": 613, "survivors": 595, "prior": null}
+{"k": 86, "seed": 9006086, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 87, "seed": 9006087, "family": "ternary", "board": [2, [[1, 0, 0], [2, 1, 1], [0, 0, 2]], [0, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 88, "seed": 9006088, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 89, "seed": 9006089, "family": "ternary", "board": [0, [[1, 0, 2], [1, 2, 1], [1, 1, 0]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 90, "seed": 9006090, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 91, "seed": 9006091, "family": "ternary", "board": [2, [[1, 2, 0], [1, 2, 0], [0, 1, 2]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 92, "seed": 9006092, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 93, "seed": 9006093, "family": "ternary", "board": [1, [[0, 2, 1], [1, 2, 2], [2, 0, 1]], [0, 0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 94, "seed": 9006094, "family": "ternary", "board": [1, [[2, 2, 0], [0, 0, 1], [1, 0, 2]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 95, "seed": 9006095, "family": "ternary", "board": [0, [[1, 0, 0], [2, 0, 1], [0, 0, 0]], [1, 1, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 96, "seed": 9006096, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 97, "seed": 9006097, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 98, "seed": 9006098, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 99, "seed": 9006099, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 100, "seed": 9006100, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 101, "seed": 9006101, "family": "ternary", "board": [2, [[1, 0, 2], [0, 2, 2], [1, 0, 1]], [0, 0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 102, "seed": 9006102, "family": "ternary", "board": [2, [[0, 2, 2], [0, 1, 2], [0, 1, 1]], [0, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 103, "seed": 9006103, "family": "ternary", "board": [1, [[1, 1, 0], [0, 2, 1], [1, 2, 2]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 104, "seed": 9006104, "family": "ternary", "board": [0, [[0, 0, 1], [2, 1, 0], [1, 2, 0]], [0, 1, 0]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 105, "seed": 9006105, "family": "ternary", "board": [1, [[0, 0, 0], [0, 1, 2], [0, 0, 0]], [1, 0, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 106, "seed": 9006106, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 107, "seed": 9006107, "family": "ternary", "board": [1, [[2, 0, 2], [1, 0, 0], [1, 2, 1]], [1, 0, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 108, "seed": 9006108, "family": "ternary", "board": [0, [[2, 0, 1], [1, 2, 1], [2, 1, 0]], [1, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 109, "seed": 9006109, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 110, "seed": 9006110, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 111, "seed": 9006111, "family": "ternary", "board": [1, [[1, 1, 0], [1, 0, 2], [2, 1, 2]], [0, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 112, "seed": 9006112, "family": "ternary", "board": [2, [[2, 1, 0], [2, 0, 0], [1, 1, 2]], [0, 1, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 113, "seed": 9006113, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 114, "seed": 9006114, "family": "ternary", "board": [0, [[1, 2, 0], [1, 1, 1], [1, 1, 2]], [0, 1, 0]], "cost": 55, "failed": true, "wrong_words": 203, "survivors": 5, "prior": null}
+{"k": 115, "seed": 9006115, "family": "ternary", "board": [1, [[0, 1, 0], [2, 2, 2], [1, 0, 1]], [0, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 116, "seed": 9006116, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 117, "seed": 9006117, "family": "ternary", "board": [0, [[1, 1, 1], [2, 0, 0], [1, 2, 1]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 118, "seed": 9006118, "family": "ternary", "board": [1, [[2, 0, 2], [1, 2, 2], [2, 0, 0]], [0, 0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 119, "seed": 9006119, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 120, "seed": 9006120, "family": "ternary", "board": [0, [[1, 1, 1], [2, 2, 0], [1, 1, 1]], [0, 1, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 121, "seed": 9006121, "family": "ternary", "board": [1, [[0, 0, 2], [0, 2, 2], [0, 0, 2]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 122, "seed": 9006122, "family": "ternary", "board": [1, [[2, 1, 1], [0, 0, 0], [0, 0, 2]], [0, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 123, "seed": 9006123, "family": "ternary", "board": [1, [[2, 1, 1], [0, 1, 2], [2, 1, 0]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 124, "seed": 9006124, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 125, "seed": 9006125, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 126, "seed": 9006126, "family": "ternary", "board": [0, [[1, 1, 2], [1, 1, 1], [2, 1, 2]], [0, 1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 127, "seed": 9006127, "family": "ternary", "board": [0, [[2, 0, 0], [1, 0, 1], [1, 1, 0]], [0, 0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 128, "seed": 9006128, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 129, "seed": 9006129, "family": "ternary", "board": [2, [[0, 2, 2], [2, 1, 2], [1, 0, 0]], [0, 1, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 130, "seed": 9006130, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 131, "seed": 9006131, "family": "ternary", "board": [0, [[0, 1, 0], [2, 2, 1], [0, 0, 1]], [0, 0, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 132, "seed": 9006132, "family": "ternary", "board": [0, [[0, 2, 1], [0, 0, 2], [1, 1, 2]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 133, "seed": 9006133, "family": "ternary", "board": [2, [[0, 1, 1], [0, 0, 2], [1, 1, 0]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 134, "seed": 9006134, "family": "ternary", "board": [1, [[1, 2, 1], [1, 2, 2], [0, 2, 0]], [0, 1, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 135, "seed": 9006135, "family": "ternary", "board": [2, [[0, 2, 2], [0, 2, 0], [2, 1, 1]], [1, 1, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 136, "seed": 9006136, "family": "ternary", "board": [0, [[1, 2, 1], [2, 2, 1], [1, 2, 1]], [1, 1, 0]], "cost": 43, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 137, "seed": 9006137, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 138, "seed": 9006138, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 139, "seed": 9006139, "family": "ternary", "board": [1, [[0, 1, 0], [2, 0, 1], [2, 1, 0]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 140, "seed": 9006140, "family": "ternary", "board": [0, [[0, 1, 1], [2, 2, 0], [1, 0, 2]], [1, 1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 141, "seed": 9006141, "family": "ternary", "board": [1, [[0, 2, 0], [2, 0, 1], [1, 2, 1]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 142, "seed": 9006142, "family": "ternary", "board": [2, [[0, 2, 0], [1, 2, 2], [1, 1, 0]], [0, 0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 143, "seed": 9006143, "family": "ternary", "board": [0, [[1, 1, 2], [0, 1, 2], [2, 1, 0]], [0, 1, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 144, "seed": 9006144, "family": "ternary", "board": [2, [[1, 0, 2], [0, 0, 0], [2, 0, 0]], [0, 0, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 145, "seed": 9006145, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 146, "seed": 9006146, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 147, "seed": 9006147, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 148, "seed": 9006148, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 149, "seed": 9006149, "family": "ternary", "board": [2, [[2, 1, 0], [2, 2, 1], [1, 1, 0]], [1, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 150, "seed": 9006150, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 151, "seed": 9006151, "family": "ternary", "board": [1, [[2, 0, 1], [0, 2, 1], [2, 1, 1]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 152, "seed": 9006152, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 153, "seed": 9006153, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 154, "seed": 9006154, "family": "ternary", "board": [0, [[2, 2, 1], [0, 1, 0], [1, 2, 0]], [1, 0, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 155, "seed": 9006155, "family": "ternary", "board": [2, [[2, 1, 1], [1, 0, 0], [1, 0, 2]], [0, 1, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 156, "seed": 9006156, "family": "ternary", "board": [0, [[2, 1, 0], [2, 2, 0], [0, 2, 0]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 157, "seed": 9006157, "family": "ternary", "board": [1, [[0, 1, 1], [1, 2, 2], [0, 1, 0]], [0, 1, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 158, "seed": 9006158, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 159, "seed": 9006159, "family": "ternary", "board": [1, [[0, 0, 2], [0, 1, 2], [1, 1, 1]], [0, 1, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 160, "seed": 9006160, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 161, "seed": 9006161, "family": "ternary", "board": [0, [[1, 1, 1], [1, 0, 2], [0, 0, 1]], [0, 1, 1]], "cost": 48, "failed": true, "wrong_words": 276, "survivors": 7, "prior": null}
+{"k": 162, "seed": 9006162, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 163, "seed": 9006163, "family": "ternary", "board": [2, [[2, 2, 1], [0, 1, 0], [1, 0, 0]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 164, "seed": 9006164, "family": "ternary", "board": [2, [[1, 1, 0], [2, 1, 2], [0, 1, 0]], [0, 1, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 165, "seed": 9006165, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 166, "seed": 9006166, "family": "ternary", "board": [2, [[1, 0, 2], [0, 1, 1], [0, 2, 1]], [1, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 167, "seed": 9006167, "family": "ternary", "board": [0, [[2, 0, 2], [1, 0, 0], [1, 0, 1]], [0, 0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 168, "seed": 9006168, "family": "binary", "board": [1, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 169, "seed": 9006169, "family": "ternary", "board": [1, [[1, 1, 2], [0, 1, 2], [1, 2, 2]], [0, 1, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 170, "seed": 9006170, "family": "ternary", "board": [0, [[0, 1, 0], [2, 1, 2], [0, 2, 0]], [1, 1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 171, "seed": 9006171, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 172, "seed": 9006172, "family": "ternary", "board": [2, [[0, 1, 1], [2, 0, 2], [2, 2, 0]], [1, 1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 173, "seed": 9006173, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 174, "seed": 9006174, "family": "ternary", "board": [2, [[1, 1, 2], [2, 1, 1], [0, 2, 1]], [1, 0, 1]], "cost": 36, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 175, "seed": 9006175, "family": "ternary", "board": [1, [[2, 0, 0], [0, 0, 1], [0, 1, 1]], [1, 1, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 176, "seed": 9006176, "family": "ternary", "board": [2, [[2, 0, 2], [0, 1, 1], [0, 0, 1]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 177, "seed": 9006177, "family": "ternary", "board": [0, [[1, 0, 1], [2, 2, 0], [1, 0, 0]], [0, 1, 0]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 178, "seed": 9006178, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 179, "seed": 9006179, "family": "ternary", "board": [1, [[1, 1, 1], [0, 2, 0], [1, 2, 0]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 180, "seed": 9006180, "family": "ternary", "board": [1, [[0, 0, 0], [0, 2, 0], [2, 1, 2]], [0, 1, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 181, "seed": 9006181, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 182, "seed": 9006182, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 183, "seed": 9006183, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 184, "seed": 9006184, "family": "binary", "board": [1, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 185, "seed": 9006185, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 186, "seed": 9006186, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 187, "seed": 9006187, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 188, "seed": 9006188, "family": "ternary", "board": [2, [[2, 2, 1], [1, 1, 2], [2, 2, 0]], [0, 1, 1]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 189, "seed": 9006189, "family": "ternary", "board": [1, [[1, 1, 2], [1, 2, 2], [1, 1, 0]], [0, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 190, "seed": 9006190, "family": "ternary", "board": [2, [[1, 0, 0], [2, 1, 0], [2, 2, 1]], [0, 1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 191, "seed": 9006191, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 192, "seed": 9006192, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 193, "seed": 9006193, "family": "ternary", "board": [1, [[0, 1, 2], [1, 2, 2], [1, 2, 0]], [1, 0, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 194, "seed": 9006194, "family": "ternary", "board": [0, [[2, 1, 1], [2, 2, 0], [0, 1, 0]], [1, 0, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 195, "seed": 9006195, "family": "ternary", "board": [1, [[1, 0, 0], [1, 2, 0], [1, 2, 1]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 196, "seed": 9006196, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 197, "seed": 9006197, "family": "ternary", "board": [2, [[0, 1, 2], [1, 2, 1], [2, 0, 0]], [0, 1, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 198, "seed": 9006198, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 199, "seed": 9006199, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 200, "seed": 9006200, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 201, "seed": 9006201, "family": "ternary", "board": [2, [[2, 1, 0], [1, 0, 0], [0, 0, 1]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 202, "seed": 9006202, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 203, "seed": 9006203, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 204, "seed": 9006204, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 205, "seed": 9006205, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 206, "seed": 9006206, "family": "ternary", "board": [2, [[2, 1, 1], [0, 1, 2], [1, 1, 2]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 207, "seed": 9006207, "family": "ternary", "board": [0, [[1, 1, 2], [0, 2, 0], [0, 1, 0]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 208, "seed": 9006208, "family": "ternary", "board": [1, [[0, 1, 1], [2, 0, 2], [2, 2, 1]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 209, "seed": 9006209, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 210, "seed": 9006210, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 211, "seed": 9006211, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 212, "seed": 9006212, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 213, "seed": 9006213, "family": "ternary", "board": [1, [[2, 1, 0], [1, 0, 1], [1, 1, 0]], [1, 0, 1]], "cost": 49, "failed": true, "wrong_words": 520, "survivors": 8, "prior": null}
+{"k": 214, "seed": 9006214, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 215, "seed": 9006215, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 216, "seed": 9006216, "family": "ternary", "board": [1, [[2, 0, 0], [1, 0, 1], [0, 0, 0]], [1, 0, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 217, "seed": 9006217, "family": "ternary", "board": [1, [[1, 2, 1], [2, 1, 1], [1, 1, 0]], [1, 0, 0]], "cost": 22, "failed": true, "wrong_words": 263, "survivors": 595, "prior": null}
+{"k": 218, "seed": 9006218, "family": "ternary", "board": [2, [[2, 2, 1], [2, 1, 2], [1, 0, 1]], [0, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 219, "seed": 9006219, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 220, "seed": 9006220, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 221, "seed": 9006221, "family": "ternary", "board": [1, [[1, 2, 2], [1, 1, 2], [1, 0, 2]], [0, 0, 1]], "cost": 62, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 222, "seed": 9006222, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 223, "seed": 9006223, "family": "ternary", "board": [1, [[2, 1, 0], [1, 0, 1], [1, 2, 0]], [0, 0, 1]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 224, "seed": 9006224, "family": "ternary", "board": [1, [[1, 2, 2], [0, 1, 1], [1, 1, 2]], [1, 0, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 225, "seed": 9006225, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 226, "seed": 9006226, "family": "ternary", "board": [2, [[1, 1, 0], [0, 2, 2], [1, 2, 0]], [0, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 227, "seed": 9006227, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 228, "seed": 9006228, "family": "ternary", "board": [0, [[1, 1, 2], [2, 0, 0], [2, 2, 1]], [0, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 229, "seed": 9006229, "family": "ternary", "board": [1, [[1, 2, 1], [0, 1, 0], [0, 2, 2]], [1, 0, 0]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 230, "seed": 9006230, "family": "ternary", "board": [1, [[1, 2, 2], [1, 0, 2], [2, 1, 2]], [0, 1, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 231, "seed": 9006231, "family": "ternary", "board": [0, [[1, 0, 0], [0, 2, 2], [1, 2, 2]], [0, 0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 232, "seed": 9006232, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 233, "seed": 9006233, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 234, "seed": 9006234, "family": "ternary", "board": [1, [[1, 2, 0], [1, 1, 2], [0, 2, 0]], [0, 0, 1]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 235, "seed": 9006235, "family": "ternary", "board": [1, [[0, 1, 0], [2, 1, 2], [1, 1, 0]], [0, 1, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 236, "seed": 9006236, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 237, "seed": 9006237, "family": "ternary", "board": [0, [[2, 1, 2], [2, 0, 2], [0, 0, 1]], [0, 1, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 238, "seed": 9006238, "family": "ternary", "board": [1, [[0, 1, 1], [2, 2, 0], [0, 1, 1]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 239, "seed": 9006239, "family": "ternary", "board": [2, [[0, 1, 2], [2, 0, 0], [2, 1, 0]], [0, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 240, "seed": 9006240, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 241, "seed": 9006241, "family": "ternary", "board": [2, [[1, 1, 0], [1, 0, 0], [0, 2, 1]], [0, 1, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 242, "seed": 9006242, "family": "ternary", "board": [1, [[0, 2, 2], [1, 0, 1], [0, 2, 2]], [1, 0, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 243, "seed": 9006243, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 244, "seed": 9006244, "family": "ternary", "board": [1, [[1, 2, 2], [2, 0, 1], [2, 2, 0]], [0, 0, 1]], "cost": 36, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 245, "seed": 9006245, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 246, "seed": 9006246, "family": "ternary", "board": [1, [[2, 2, 1], [1, 2, 1], [1, 0, 0]], [1, 1, 0]], "cost": 70, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 247, "seed": 9006247, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 248, "seed": 9006248, "family": "ternary", "board": [1, [[1, 2, 0], [2, 1, 2], [0, 2, 2]], [0, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 249, "seed": 9006249, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 250, "seed": 9006250, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 251, "seed": 9006251, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 252, "seed": 9006252, "family": "ternary", "board": [0, [[1, 0, 1], [0, 2, 1], [2, 2, 0]], [1, 0, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 253, "seed": 9006253, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 254, "seed": 9006254, "family": "binary", "board": [1, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 255, "seed": 9006255, "family": "ternary", "board": [2, [[2, 2, 0], [1, 0, 0], [1, 0, 0]], [0, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 256, "seed": 9006256, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 257, "seed": 9006257, "family": "ternary", "board": [1, [[0, 2, 0], [2, 0, 1], [1, 1, 2]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 258, "seed": 9006258, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 259, "seed": 9006259, "family": "ternary", "board": [0, [[0, 1, 2], [0, 2, 0], [2, 1, 1]], [1, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 260, "seed": 9006260, "family": "ternary", "board": [0, [[1, 1, 2], [2, 0, 2], [1, 1, 1]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 261, "seed": 9006261, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 262, "seed": 9006262, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 263, "seed": 9006263, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 264, "seed": 9006264, "family": "ternary", "board": [0, [[2, 2, 2], [1, 1, 1], [1, 0, 0]], [1, 0, 1]], "cost": 42, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 265, "seed": 9006265, "family": "ternary", "board": [1, [[2, 1, 0], [1, 2, 2], [0, 1, 2]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 266, "seed": 9006266, "family": "ternary", "board": [1, [[1, 2, 2], [1, 0, 2], [0, 0, 1]], [0, 1, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 267, "seed": 9006267, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 268, "seed": 9006268, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 269, "seed": 9006269, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 270, "seed": 9006270, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 271, "seed": 9006271, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 272, "seed": 9006272, "family": "ternary", "board": [1, [[1, 2, 2], [2, 2, 0], [2, 0, 1]], [1, 1, 0]], "cost": 37, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 273, "seed": 9006273, "family": "ternary", "board": [0, [[1, 2, 1], [1, 2, 2], [0, 1, 0]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 274, "seed": 9006274, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 275, "seed": 9006275, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 276, "seed": 9006276, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 277, "seed": 9006277, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 278, "seed": 9006278, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 279, "seed": 9006279, "family": "ternary", "board": [1, [[1, 0, 1], [2, 1, 2], [0, 1, 1]], [0, 1, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 280, "seed": 9006280, "family": "ternary", "board": [2, [[0, 0, 1], [0, 0, 2], [0, 1, 0]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 281, "seed": 9006281, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 282, "seed": 9006282, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 283, "seed": 9006283, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 284, "seed": 9006284, "family": "ternary", "board": [2, [[0, 1, 0], [1, 0, 1], [0, 2, 0]], [0, 1, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 285, "seed": 9006285, "family": "ternary", "board": [1, [[1, 2, 2], [0, 2, 2], [1, 1, 2]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 286, "seed": 9006286, "family": "ternary", "board": [2, [[0, 1, 2], [0, 2, 1], [2, 1, 1]], [1, 1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 287, "seed": 9006287, "family": "ternary", "board": [1, [[1, 1, 2], [1, 1, 0], [1, 2, 0]], [0, 1, 0]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 288, "seed": 9006288, "family": "ternary", "board": [1, [[2, 1, 0], [1, 1, 0], [0, 2, 1]], [1, 0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 289, "seed": 9006289, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 290, "seed": 9006290, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 291, "seed": 9006291, "family": "binary", "board": [1, [[1, 0, 1], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 292, "seed": 9006292, "family": "ternary", "board": [1, [[2, 0, 1], [0, 0, 2], [0, 0, 0]], [1, 0, 0]], "cost": 46, "failed": true, "wrong_words": 394, "survivors": 8, "prior": null}
+{"k": 293, "seed": 9006293, "family": "ternary", "board": [1, [[0, 1, 2], [0, 1, 0], [2, 1, 0]], [0, 0, 1]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 294, "seed": 9006294, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 295, "seed": 9006295, "family": "ternary", "board": [0, [[0, 1, 0], [0, 0, 2], [0, 1, 1]], [1, 0, 1]], "cost": 74, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 296, "seed": 9006296, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 297, "seed": 9006297, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 298, "seed": 9006298, "family": "ternary", "board": [2, [[1, 2, 1], [1, 0, 2], [2, 0, 2]], [0, 0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 299, "seed": 9006299, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 300, "seed": 9006300, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 301, "seed": 9006301, "family": "ternary", "board": [1, [[1, 2, 1], [0, 1, 1], [1, 1, 1]], [1, 1, 0]], "cost": 60, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 302, "seed": 9006302, "family": "ternary", "board": [1, [[1, 0, 2], [2, 1, 2], [1, 1, 0]], [1, 1, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 303, "seed": 9006303, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 304, "seed": 9006304, "family": "ternary", "board": [1, [[2, 0, 0], [0, 2, 0], [0, 0, 1]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 305, "seed": 9006305, "family": "ternary", "board": [0, [[1, 2, 1], [1, 0, 1], [1, 2, 2]], [0, 1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 306, "seed": 9006306, "family": "ternary", "board": [1, [[1, 0, 2], [0, 0, 1], [0, 1, 1]], [0, 1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 307, "seed": 9006307, "family": "ternary", "board": [1, [[2, 2, 0], [0, 1, 0], [2, 1, 0]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 308, "seed": 9006308, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 309, "seed": 9006309, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 310, "seed": 9006310, "family": "ternary", "board": [2, [[1, 0, 0], [1, 2, 2], [1, 1, 0]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 311, "seed": 9006311, "family": "ternary", "board": [0, [[0, 2, 0], [0, 1, 1], [0, 1, 2]], [1, 1, 0]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 312, "seed": 9006312, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 313, "seed": 9006313, "family": "ternary", "board": [1, [[2, 2, 1], [0, 0, 2], [0, 2, 0]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 314, "seed": 9006314, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 315, "seed": 9006315, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 316, "seed": 9006316, "family": "ternary", "board": [2, [[1, 0, 0], [2, 0, 0], [2, 0, 2]], [0, 0, 1]], "cost": 64, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 317, "seed": 9006317, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 318, "seed": 9006318, "family": "ternary", "board": [2, [[2, 1, 1], [1, 2, 2], [1, 0, 1]], [0, 1, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 319, "seed": 9006319, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 320, "seed": 9006320, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 321, "seed": 9006321, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 322, "seed": 9006322, "family": "ternary", "board": [1, [[1, 1, 0], [2, 2, 0], [2, 1, 1]], [0, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 323, "seed": 9006323, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 324, "seed": 9006324, "family": "ternary", "board": [1, [[2, 1, 2], [2, 2, 1], [2, 2, 0]], [0, 1, 1]], "cost": 22, "failed": true, "wrong_words": 702, "survivors": 595, "prior": null}
+{"k": 325, "seed": 9006325, "family": "ternary", "board": [1, [[1, 0, 0], [1, 2, 0], [1, 1, 0]], [0, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 326, "seed": 9006326, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 327, "seed": 9006327, "family": "binary", "board": [1, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 328, "seed": 9006328, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 329, "seed": 9006329, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 330, "seed": 9006330, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 331, "seed": 9006331, "family": "ternary", "board": [0, [[0, 1, 2], [2, 2, 2], [1, 0, 0]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 332, "seed": 9006332, "family": "ternary", "board": [2, [[1, 2, 0], [2, 2, 1], [1, 0, 1]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 333, "seed": 9006333, "family": "ternary", "board": [1, [[1, 1, 1], [0, 0, 2], [0, 1, 1]], [0, 1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 334, "seed": 9006334, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 335, "seed": 9006335, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 336, "seed": 9006336, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 337, "seed": 9006337, "family": "ternary", "board": [0, [[1, 2, 2], [0, 1, 1], [2, 2, 0]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 338, "seed": 9006338, "family": "ternary", "board": [1, [[0, 2, 1], [1, 1, 0], [1, 2, 2]], [0, 1, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 339, "seed": 9006339, "family": "ternary", "board": [2, [[2, 1, 0], [1, 2, 0], [0, 0, 2]], [0, 0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 340, "seed": 9006340, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 341, "seed": 9006341, "family": "ternary", "board": [2, [[1, 1, 2], [0, 0, 2], [2, 1, 1]], [1, 0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 342, "seed": 9006342, "family": "ternary", "board": [1, [[2, 0, 0], [0, 1, 0], [2, 2, 2]], [1, 1, 0]], "cost": 42, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 343, "seed": 9006343, "family": "ternary", "board": [1, [[2, 1, 0], [0, 2, 0], [1, 2, 0]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 344, "seed": 9006344, "family": "ternary", "board": [2, [[1, 0, 1], [0, 1, 1], [2, 0, 1]], [1, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 345, "seed": 9006345, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 346, "seed": 9006346, "family": "ternary", "board": [0, [[2, 1, 2], [1, 1, 2], [2, 2, 1]], [1, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 347, "seed": 9006347, "family": "ternary", "board": [0, [[2, 2, 1], [1, 2, 1], [2, 2, 0]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 348, "seed": 9006348, "family": "ternary", "board": [1, [[0, 1, 1], [0, 2, 1], [2, 2, 2]], [0, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 349, "seed": 9006349, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 350, "seed": 9006350, "family": "ternary", "board": [2, [[2, 1, 1], [1, 0, 2], [1, 1, 0]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 351, "seed": 9006351, "family": "ternary", "board": [0, [[1, 1, 1], [2, 1, 0], [2, 2, 0]], [0, 1, 0]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 352, "seed": 9006352, "family": "ternary", "board": [1, [[1, 0, 2], [2, 1, 2], [1, 1, 0]], [1, 1, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 353, "seed": 9006353, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 354, "seed": 9006354, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 355, "seed": 9006355, "family": "ternary", "board": [0, [[1, 1, 2], [0, 2, 0], [0, 0, 0]], [0, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 356, "seed": 9006356, "family": "ternary", "board": [0, [[0, 0, 2], [2, 2, 2], [0, 1, 0]], [0, 0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 357, "seed": 9006357, "family": "ternary", "board": [1, [[2, 2, 1], [1, 2, 2], [1, 1, 0]], [0, 1, 1]], "cost": 60, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 358, "seed": 9006358, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 359, "seed": 9006359, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 360, "seed": 9006360, "family": "binary", "board": [1, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 361, "seed": 9006361, "family": "ternary", "board": [1, [[2, 0, 2], [2, 2, 1], [0, 2, 0]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 362, "seed": 9006362, "family": "ternary", "board": [2, [[1, 0, 0], [2, 1, 2], [2, 2, 0]], [0, 1, 0]], "cost": 22, "failed": true, "wrong_words": 639, "survivors": 595, "prior": null}
+{"k": 363, "seed": 9006363, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 1]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 364, "seed": 9006364, "family": "ternary", "board": [0, [[1, 1, 2], [2, 1, 0], [2, 2, 0]], [0, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 365, "seed": 9006365, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 366, "seed": 9006366, "family": "ternary", "board": [1, [[1, 2, 0], [0, 1, 2], [0, 0, 0]], [1, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 367, "seed": 9006367, "family": "ternary", "board": [0, [[0, 2, 0], [2, 0, 1], [1, 1, 0]], [0, 1, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 368, "seed": 9006368, "family": "ternary", "board": [0, [[0, 2, 1], [2, 2, 0], [1, 0, 2]], [1, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 369, "seed": 9006369, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 370, "seed": 9006370, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 371, "seed": 9006371, "family": "ternary", "board": [1, [[2, 2, 1], [2, 0, 0], [1, 1, 2]], [0, 0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 372, "seed": 9006372, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 373, "seed": 9006373, "family": "ternary", "board": [0, [[1, 2, 2], [1, 1, 0], [0, 2, 1]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 374, "seed": 9006374, "family": "ternary", "board": [1, [[2, 2, 0], [1, 0, 0], [1, 2, 2]], [1, 1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 375, "seed": 9006375, "family": "ternary", "board": [0, [[2, 1, 2], [1, 2, 0], [0, 0, 0]], [1, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 376, "seed": 9006376, "family": "ternary", "board": [0, [[0, 1, 0], [0, 0, 2], [2, 1, 1]], [0, 0, 1]], "cost": 22, "failed": true, "wrong_words": 445, "survivors": 595, "prior": null}
+{"k": 377, "seed": 9006377, "family": "ternary", "board": [0, [[1, 2, 1], [0, 1, 0], [1, 1, 1]], [0, 1, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 378, "seed": 9006378, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 379, "seed": 9006379, "family": "ternary", "board": [0, [[0, 2, 2], [2, 1, 1], [2, 1, 0]], [0, 1, 1]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 380, "seed": 9006380, "family": "ternary", "board": [2, [[2, 0, 0], [0, 1, 0], [1, 2, 2]], [1, 1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 381, "seed": 9006381, "family": "ternary", "board": [0, [[2, 2, 0], [0, 0, 0], [2, 2, 1]], [0, 1, 0]], "cost": 22, "failed": true, "wrong_words": 578, "survivors": 595, "prior": null}
+{"k": 382, "seed": 9006382, "family": "ternary", "board": [0, [[2, 1, 2], [0, 2, 1], [1, 2, 1]], [1, 0, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 383, "seed": 9006383, "family": "ternary", "board": [0, [[1, 2, 0], [1, 2, 2], [0, 0, 0]], [1, 1, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 384, "seed": 9006384, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 385, "seed": 9006385, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 386, "seed": 9006386, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 387, "seed": 9006387, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 388, "seed": 9006388, "family": "ternary", "board": [0, [[1, 0, 0], [0, 2, 0], [0, 1, 2]], [0, 1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 389, "seed": 9006389, "family": "ternary", "board": [0, [[0, 0, 2], [0, 0, 0], [1, 1, 2]], [0, 1, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 390, "seed": 9006390, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 391, "seed": 9006391, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 392, "seed": 9006392, "family": "ternary", "board": [0, [[2, 1, 1], [2, 0, 2], [2, 2, 1]], [0, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 393, "seed": 9006393, "family": "ternary", "board": [1, [[0, 1, 0], [2, 1, 0], [2, 2, 2]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 394, "seed": 9006394, "family": "ternary", "board": [2, [[0, 1, 1], [1, 2, 0], [1, 0, 0]], [1, 0, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 395, "seed": 9006395, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 396, "seed": 9006396, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 397, "seed": 9006397, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 398, "seed": 9006398, "family": "ternary", "board": [2, [[2, 1, 2], [2, 1, 1], [2, 0, 1]], [1, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 399, "seed": 9006399, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 400, "seed": 9006400, "family": "ternary", "board": [2, [[0, 2, 0], [1, 1, 0], [1, 0, 2]], [0, 1, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 401, "seed": 9006401, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 402, "seed": 9006402, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 403, "seed": 9006403, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 404, "seed": 9006404, "family": "binary", "board": [1, [[1, 1, 0], [0, 0, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 405, "seed": 9006405, "family": "ternary", "board": [1, [[1, 2, 0], [0, 0, 0], [1, 0, 0]], [0, 0, 1]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 406, "seed": 9006406, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 407, "seed": 9006407, "family": "ternary", "board": [0, [[1, 2, 2], [0, 0, 0], [1, 1, 2]], [1, 0, 0]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 408, "seed": 9006408, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 409, "seed": 9006409, "family": "ternary", "board": [2, [[2, 0, 2], [1, 2, 2], [0, 1, 2]], [0, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 410, "seed": 9006410, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 411, "seed": 9006411, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 412, "seed": 9006412, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 413, "seed": 9006413, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 414, "seed": 9006414, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 415, "seed": 9006415, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 416, "seed": 9006416, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 417, "seed": 9006417, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 418, "seed": 9006418, "family": "ternary", "board": [1, [[0, 1, 1], [2, 0, 1], [2, 2, 0]], [1, 0, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 419, "seed": 9006419, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 420, "seed": 9006420, "family": "ternary", "board": [2, [[0, 2, 0], [1, 0, 0], [1, 2, 1]], [0, 0, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 421, "seed": 9006421, "family": "ternary", "board": [1, [[2, 1, 1], [1, 2, 2], [0, 1, 1]], [0, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 422, "seed": 9006422, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 423, "seed": 9006423, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 424, "seed": 9006424, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 425, "seed": 9006425, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 426, "seed": 9006426, "family": "binary", "board": [0, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 427, "seed": 9006427, "family": "ternary", "board": [1, [[0, 2, 1], [0, 1, 1], [0, 2, 2]], [0, 1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 428, "seed": 9006428, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 429, "seed": 9006429, "family": "ternary", "board": [2, [[0, 0, 0], [2, 1, 2], [0, 1, 2]], [1, 1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 430, "seed": 9006430, "family": "ternary", "board": [2, [[2, 0, 1], [0, 0, 2], [1, 1, 2]], [0, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 431, "seed": 9006431, "family": "ternary", "board": [2, [[0, 2, 2], [2, 1, 0], [1, 2, 0]], [1, 1, 0]], "cost": 37, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 432, "seed": 9006432, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 433, "seed": 9006433, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 434, "seed": 9006434, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 435, "seed": 9006435, "family": "ternary", "board": [2, [[1, 2, 0], [1, 2, 2], [2, 0, 0]], [1, 0, 1]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 436, "seed": 9006436, "family": "ternary", "board": [2, [[0, 1, 1], [0, 0, 1], [0, 1, 1]], [0, 1, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 437, "seed": 9006437, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 438, "seed": 9006438, "family": "ternary", "board": [0, [[2, 2, 0], [1, 1, 0], [0, 1, 2]], [1, 0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 439, "seed": 9006439, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 440, "seed": 9006440, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 441, "seed": 9006441, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 442, "seed": 9006442, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 443, "seed": 9006443, "family": "ternary", "board": [0, [[0, 0, 2], [2, 0, 1], [2, 1, 2]], [1, 1, 0]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 444, "seed": 9006444, "family": "ternary", "board": [1, [[2, 2, 0], [2, 2, 1], [2, 1, 0]], [0, 1, 1]], "cost": 22, "failed": true, "wrong_words": 788, "survivors": 595, "prior": null}
+{"k": 445, "seed": 9006445, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 446, "seed": 9006446, "family": "binary", "board": [1, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 447, "seed": 9006447, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 448, "seed": 9006448, "family": "ternary", "board": [2, [[0, 2, 2], [1, 2, 2], [0, 1, 0]], [1, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 449, "seed": 9006449, "family": "ternary", "board": [1, [[1, 0, 2], [2, 1, 1], [0, 2, 2]], [1, 1, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 450, "seed": 9006450, "family": "ternary", "board": [0, [[2, 2, 1], [1, 0, 1], [1, 0, 1]], [0, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 451, "seed": 9006451, "family": "binary", "board": [0, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 452, "seed": 9006452, "family": "binary", "board": [1, [[1, 0, 1], [0, 1, 1]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 453, "seed": 9006453, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [1, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 454, "seed": 9006454, "family": "binary", "board": [0, [[1, 0, 1], [0, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 455, "seed": 9006455, "family": "ternary", "board": [0, [[2, 2, 1], [0, 2, 0], [1, 0, 2]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 456, "seed": 9006456, "family": "ternary", "board": [0, [[1, 2, 0], [0, 2, 1], [1, 0, 1]], [0, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 457, "seed": 9006457, "family": "binary", "board": [0, [[1, 0, 1], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 458, "seed": 9006458, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 459, "seed": 9006459, "family": "ternary", "board": [0, [[2, 0, 2], [2, 2, 2], [1, 0, 1]], [0, 0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 460, "seed": 9006460, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 461, "seed": 9006461, "family": "ternary", "board": [0, [[1, 0, 0], [0, 1, 2], [2, 1, 1]], [0, 0, 1]], "cost": 22, "failed": true, "wrong_words": 613, "survivors": 595, "prior": null}
+{"k": 462, "seed": 9006462, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 463, "seed": 9006463, "family": "ternary", "board": [1, [[2, 1, 0], [1, 0, 0], [2, 1, 2]], [0, 0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 464, "seed": 9006464, "family": "ternary", "board": [2, [[0, 2, 1], [1, 0, 1], [2, 2, 1]], [1, 0, 0]], "cost": 22, "failed": true, "wrong_words": 780, "survivors": 595, "prior": null}
+{"k": 465, "seed": 9006465, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 466, "seed": 9006466, "family": "ternary", "board": [0, [[1, 2, 2], [2, 0, 0], [1, 1, 1]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 467, "seed": 9006467, "family": "ternary", "board": [1, [[2, 1, 0], [1, 0, 2], [1, 1, 2]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 468, "seed": 9006468, "family": "ternary", "board": [0, [[2, 0, 0], [0, 0, 2], [1, 0, 2]], [0, 1, 0]], "cost": 57, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 469, "seed": 9006469, "family": "ternary", "board": [2, [[2, 0, 0], [2, 0, 2], [1, 0, 1]], [0, 0, 1]], "cost": 43, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 470, "seed": 9006470, "family": "ternary", "board": [0, [[0, 2, 2], [1, 2, 1], [2, 2, 1]], [0, 1, 0]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 471, "seed": 9006471, "family": "ternary", "board": [0, [[0, 2, 1], [1, 2, 2], [1, 0, 1]], [1, 0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 472, "seed": 9006472, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 473, "seed": 9006473, "family": "binary", "board": [0, [[1, 0, 1], [0, 1, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 474, "seed": 9006474, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 475, "seed": 9006475, "family": "ternary", "board": [0, [[2, 1, 1], [1, 0, 2], [0, 0, 0]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 476, "seed": 9006476, "family": "ternary", "board": [2, [[1, 2, 1], [1, 2, 0], [1, 1, 2]], [0, 1, 1]], "cost": 22, "failed": true, "wrong_words": 526, "survivors": 595, "prior": null}
+{"k": 477, "seed": 9006477, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 478, "seed": 9006478, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 479, "seed": 9006479, "family": "ternary", "board": [0, [[0, 2, 2], [0, 0, 2], [2, 1, 1]], [0, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 480, "seed": 9006480, "family": "binary", "board": [0, [[0, 0, 1], [1, 0, 0]], [0, 1]], "cost": 50, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 481, "seed": 9006481, "family": "ternary", "board": [2, [[0, 1, 1], [1, 1, 1], [1, 1, 0]], [0, 1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 482, "seed": 9006482, "family": "ternary", "board": [0, [[2, 0, 0], [0, 2, 0], [0, 1, 2]], [1, 1, 0]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 483, "seed": 9006483, "family": "ternary", "board": [2, [[1, 2, 0], [2, 0, 1], [1, 0, 0]], [0, 1, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 484, "seed": 9006484, "family": "ternary", "board": [2, [[2, 2, 0], [2, 0, 0], [2, 1, 0]], [0, 1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 485, "seed": 9006485, "family": "ternary", "board": [0, [[1, 2, 1], [0, 0, 0], [2, 0, 0]], [0, 0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 486, "seed": 9006486, "family": "ternary", "board": [1, [[0, 0, 0], [2, 2, 1], [0, 1, 1]], [1, 0, 0]], "cost": 42, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 487, "seed": 9006487, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 488, "seed": 9006488, "family": "binary", "board": [1, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 489, "seed": 9006489, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 490, "seed": 9006490, "family": "ternary", "board": [1, [[0, 2, 0], [0, 0, 2], [1, 0, 2]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 491, "seed": 9006491, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 492, "seed": 9006492, "family": "ternary", "board": [0, [[2, 2, 0], [0, 1, 2], [2, 2, 1]], [1, 0, 1]], "cost": 22, "failed": true, "wrong_words": 902, "survivors": 595, "prior": null}
+{"k": 493, "seed": 9006493, "family": "binary", "board": [0, [[0, 1, 0], [1, 0, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 494, "seed": 9006494, "family": "ternary", "board": [1, [[2, 1, 1], [2, 1, 1], [0, 2, 0]], [1, 0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 495, "seed": 9006495, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 496, "seed": 9006496, "family": "ternary", "board": [2, [[1, 0, 1], [1, 1, 2], [1, 1, 0]], [1, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 497, "seed": 9006497, "family": "ternary", "board": [2, [[2, 0, 0], [0, 1, 2], [0, 2, 1]], [0, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 498, "seed": 9006498, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 499, "seed": 9006499, "family": "ternary", "board": [2, [[1, 2, 0], [0, 0, 0], [0, 2, 0]], [1, 0, 0]], "cost": 46, "failed": true, "wrong_words": 286, "survivors": 8, "prior": null}
+{"k": 500, "seed": 9006500, "family": "ternary", "board": [1, [[1, 0, 0], [2, 1, 1], [2, 0, 2]], [0, 0, 1]], "cost": 58, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 501, "seed": 9006501, "family": "binary", "board": [0, [[1, 0, 0], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 502, "seed": 9006502, "family": "ternary", "board": [1, [[0, 2, 1], [2, 0, 1], [1, 1, 0]], [0, 1, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 503, "seed": 9006503, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 504, "seed": 9006504, "family": "binary", "board": [1, [[0, 0, 1], [1, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 505, "seed": 9006505, "family": "ternary", "board": [0, [[2, 0, 0], [1, 1, 2], [1, 1, 0]], [1, 0, 0]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 506, "seed": 9006506, "family": "ternary", "board": [1, [[2, 2, 2], [2, 2, 0], [0, 1, 2]], [1, 1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 507, "seed": 9006507, "family": "ternary", "board": [0, [[1, 0, 0], [0, 2, 2], [0, 1, 0]], [0, 1, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 508, "seed": 9006508, "family": "binary", "board": [0, [[0, 1, 1], [1, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 509, "seed": 9006509, "family": "ternary", "board": [0, [[2, 2, 1], [2, 0, 0], [2, 1, 2]], [1, 1, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 510, "seed": 9006510, "family": "ternary", "board": [0, [[0, 1, 2], [0, 1, 0], [1, 2, 2]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 511, "seed": 9006511, "family": "ternary", "board": [2, [[2, 2, 2], [0, 1, 2], [0, 2, 1]], [0, 0, 1]], "cost": 42, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 512, "seed": 9006512, "family": "ternary", "board": [2, [[0, 1, 2], [0, 1, 1], [2, 1, 0]], [1, 1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 513, "seed": 9006513, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 514, "seed": 9006514, "family": "ternary", "board": [0, [[2, 1, 1], [0, 1, 2], [0, 2, 1]], [0, 1, 0]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 515, "seed": 9006515, "family": "ternary", "board": [0, [[2, 0, 0], [1, 0, 1], [1, 1, 2]], [1, 1, 0]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 516, "seed": 9006516, "family": "ternary", "board": [2, [[2, 1, 1], [1, 0, 1], [1, 1, 0]], [0, 0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 517, "seed": 9006517, "family": "binary", "board": [1, [[1, 1, 0], [0, 1, 0]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 518, "seed": 9006518, "family": "ternary", "board": [0, [[0, 1, 2], [0, 1, 2], [1, 0, 1]], [1, 0, 1]], "cost": 40, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 519, "seed": 9006519, "family": "binary", "board": [1, [[0, 1, 1], [0, 0, 0]], [1, 0]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 520, "seed": 9006520, "family": "ternary", "board": [2, [[1, 2, 0], [1, 0, 1], [2, 1, 2]], [1, 0, 0]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 521, "seed": 9006521, "family": "ternary", "board": [2, [[0, 1, 2], [1, 1, 0], [0, 1, 1]], [1, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 522, "seed": 9006522, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 523, "seed": 9006523, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 524, "seed": 9006524, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 525, "seed": 9006525, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 526, "seed": 9006526, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 527, "seed": 9006527, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 528, "seed": 9006528, "family": "ternary", "board": [2, [[1, 1, 1], [1, 2, 2], [0, 1, 0]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 529, "seed": 9006529, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 0]], [0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 530, "seed": 9006530, "family": "ternary", "board": [0, [[2, 2, 0], [2, 1, 2], [1, 1, 1]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 531, "seed": 9006531, "family": "ternary", "board": [0, [[2, 1, 1], [0, 0, 1], [0, 0, 0]], [1, 0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 532, "seed": 9006532, "family": "binary", "board": [0, [[0, 1, 1], [0, 1, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 533, "seed": 9006533, "family": "ternary", "board": [1, [[1, 1, 1], [1, 2, 1], [0, 0, 0]], [1, 0, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 534, "seed": 9006534, "family": "ternary", "board": [0, [[0, 0, 2], [1, 0, 1], [0, 1, 2]], [1, 0, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 535, "seed": 9006535, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 0]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 536, "seed": 9006536, "family": "ternary", "board": [1, [[0, 1, 0], [1, 2, 1], [0, 0, 1]], [1, 1, 0]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 537, "seed": 9006537, "family": "ternary", "board": [1, [[1, 1, 1], [0, 2, 0], [2, 0, 2]], [1, 0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 538, "seed": 9006538, "family": "binary", "board": [0, [[0, 0, 1], [0, 0, 0]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 539, "seed": 9006539, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 540, "seed": 9006540, "family": "ternary", "board": [0, [[1, 0, 0], [2, 0, 0], [2, 2, 0]], [0, 1, 1]], "cost": 59, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 541, "seed": 9006541, "family": "binary", "board": [0, [[0, 0, 1], [0, 1, 0]], [1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 542, "seed": 9006542, "family": "binary", "board": [0, [[1, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 543, "seed": 9006543, "family": "binary", "board": [1, [[1, 0, 0], [0, 0, 0]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 544, "seed": 9006544, "family": "ternary", "board": [0, [[1, 1, 1], [1, 2, 0], [1, 0, 2]], [0, 1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 545, "seed": 9006545, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 546, "seed": 9006546, "family": "binary", "board": [1, [[0, 1, 0], [0, 0, 0]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 547, "seed": 9006547, "family": "ternary", "board": [0, [[0, 1, 1], [0, 2, 1], [0, 0, 0]], [1, 0, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 548, "seed": 9006548, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 0]], [1, 0]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 549, "seed": 9006549, "family": "ternary", "board": [2, [[2, 2, 2], [0, 2, 0], [1, 0, 0]], [0, 1, 0]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 550, "seed": 9006550, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 551, "seed": 9006551, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 552, "seed": 9006552, "family": "ternary", "board": [2, [[0, 1, 2], [0, 0, 1], [2, 2, 0]], [1, 0, 1]], "cost": 22, "failed": true, "wrong_words": 613, "survivors": 595, "prior": null}
+{"k": 553, "seed": 9006553, "family": "ternary", "board": [0, [[1, 1, 2], [0, 1, 0], [2, 1, 0]], [1, 0, 1]], "cost": 41, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 554, "seed": 9006554, "family": "binary", "board": [0, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 555, "seed": 9006555, "family": "ternary", "board": [0, [[2, 2, 1], [2, 0, 1], [1, 2, 2]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 556, "seed": 9006556, "family": "binary", "board": [1, [[1, 1, 0], [1, 0, 1]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 557, "seed": 9006557, "family": "ternary", "board": [2, [[2, 0, 1], [0, 0, 1], [1, 1, 2]], [1, 1, 0]], "cost": 55, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 558, "seed": 9006558, "family": "binary", "board": [0, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 54, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 559, "seed": 9006559, "family": "ternary", "board": [0, [[0, 2, 2], [1, 1, 2], [0, 1, 1]], [1, 0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 560, "seed": 9006560, "family": "ternary", "board": [2, [[0, 2, 0], [1, 2, 2], [1, 2, 0]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 561, "seed": 9006561, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 562, "seed": 9006562, "family": "ternary", "board": [1, [[0, 0, 2], [0, 2, 0], [2, 1, 0]], [0, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 563, "seed": 9006563, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 564, "seed": 9006564, "family": "binary", "board": [0, [[0, 1, 0], [0, 0, 1]], [1, 0]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 565, "seed": 9006565, "family": "ternary", "board": [2, [[0, 1, 2], [1, 1, 1], [0, 2, 0]], [0, 1, 1]], "cost": 56, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 566, "seed": 9006566, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 567, "seed": 9006567, "family": "ternary", "board": [2, [[0, 0, 2], [0, 0, 1], [2, 1, 0]], [0, 0, 1]], "cost": 47, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 568, "seed": 9006568, "family": "ternary", "board": [2, [[0, 2, 2], [2, 0, 2], [2, 1, 1]], [0, 0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 569, "seed": 9006569, "family": "ternary", "board": [1, [[2, 2, 2], [1, 2, 0], [0, 0, 0]], [1, 1, 0]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 570, "seed": 9006570, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [0, 1]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 571, "seed": 9006571, "family": "ternary", "board": [0, [[2, 2, 1], [0, 1, 2], [1, 1, 1]], [0, 1, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 572, "seed": 9006572, "family": "ternary", "board": [0, [[0, 2, 1], [2, 2, 0], [1, 1, 0]], [0, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 573, "seed": 9006573, "family": "binary", "board": [0, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 53, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 574, "seed": 9006574, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 575, "seed": 9006575, "family": "ternary", "board": [1, [[0, 1, 1], [2, 0, 0], [0, 1, 0]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 576, "seed": 9006576, "family": "binary", "board": [1, [[1, 1, 1], [1, 0, 1]], [1, 0]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 577, "seed": 9006577, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [0, 1]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 578, "seed": 9006578, "family": "ternary", "board": [0, [[0, 1, 0], [2, 2, 0], [0, 1, 2]], [1, 1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 579, "seed": 9006579, "family": "binary", "board": [0, [[1, 1, 1], [0, 0, 1]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 580, "seed": 9006580, "family": "ternary", "board": [0, [[2, 1, 0], [1, 1, 0], [0, 0, 2]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 581, "seed": 9006581, "family": "ternary", "board": [2, [[0, 2, 1], [1, 0, 0], [0, 0, 0]], [1, 0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 582, "seed": 9006582, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [1, 0]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 583, "seed": 9006583, "family": "binary", "board": [1, [[0, 1, 0], [1, 0, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 584, "seed": 9006584, "family": "ternary", "board": [1, [[1, 2, 1], [1, 0, 1], [0, 2, 2]], [0, 1, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 585, "seed": 9006585, "family": "ternary", "board": [2, [[1, 1, 2], [2, 1, 0], [0, 2, 1]], [0, 1, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 586, "seed": 9006586, "family": "binary", "board": [1, [[0, 0, 1], [0, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 587, "seed": 9006587, "family": "ternary", "board": [0, [[2, 0, 0], [1, 2, 2], [2, 0, 1]], [0, 1, 0]], "cost": 22, "failed": true, "wrong_words": 613, "survivors": 595, "prior": null}
+{"k": 588, "seed": 9006588, "family": "binary", "board": [0, [[1, 1, 0], [1, 0, 0]], [1, 0]], "cost": 51, "failed": false, "wrong_words": 0, "survivors": 5, "prior": null}
+{"k": 589, "seed": 9006589, "family": "binary", "board": [0, [[1, 1, 1], [0, 1, 1]], [0, 1]], "cost": 49, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 590, "seed": 9006590, "family": "ternary", "board": [1, [[2, 2, 0], [2, 2, 0], [1, 0, 1]], [0, 1, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 591, "seed": 9006591, "family": "binary", "board": [0, [[0, 1, 1], [1, 0, 1]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 592, "seed": 9006592, "family": "binary", "board": [0, [[1, 1, 0], [0, 1, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 593, "seed": 9006593, "family": "binary", "board": [1, [[1, 0, 0], [0, 1, 0]], [0, 1]], "cost": 48, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 594, "seed": 9006594, "family": "binary", "board": [1, [[1, 1, 1], [1, 1, 0]], [0, 1]], "cost": 61, "failed": false, "wrong_words": 0, "survivors": 7, "prior": null}
+{"k": 595, "seed": 9006595, "family": "binary", "board": [1, [[1, 0, 1], [0, 0, 1]], [1, 0]], "cost": 46, "failed": false, "wrong_words": 0, "survivors": 8, "prior": null}
+{"k": 596, "seed": 9006596, "family": "ternary", "board": [2, [[2, 2, 1], [1, 0, 1], [1, 0, 0]], [1, 1, 0]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 597, "seed": 9006597, "family": "ternary", "board": [2, [[2, 2, 0], [0, 1, 1], [1, 0, 0]], [1, 0, 1]], "cost": 44, "failed": false, "wrong_words": 0, "survivors": 1, "prior": null}
+{"k": 598, "seed": 9006598, "family": "binary", "board": [1, [[1, 0, 1], [1, 1, 0]], [0, 1]], "cost": 52, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}
+{"k": 599, "seed": 9006599, "family": "binary", "board": [1, [[1, 1, 0], [0, 0, 0]], [0, 1]], "cost": 45, "failed": false, "wrong_words": 0, "survivors": 6, "prior": null}

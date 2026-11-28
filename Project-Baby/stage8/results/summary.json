@@ -1,0 +1,5590 @@
+{
+ "cells": {
+  "binary/baby": {
+   "mean_cost": 30.747166666666665,
+   "late_mean_cost": 25.604333333333333,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    49.69,
+    39.45,
+    34.322,
+    32.286,
+    30.228,
+    29.364,
+    27.398,
+    26.526,
+    25.992,
+    24.73,
+    24.546,
+    24.434
+   ],
+   "failures": []
+  },
+  "binary/blank": {
+   "mean_cost": 61.64,
+   "late_mean_cost": 61.579,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    61.662,
+    61.874,
+    61.508,
+    61.7,
+    61.624,
+    61.838,
+    61.686,
+    61.426,
+    61.76,
+    61.714,
+    61.394,
+    61.494
+   ],
+   "failures": []
+  },
+  "binary/stage5": {
+   "mean_cost": 50.535,
+   "late_mean_cost": 50.48566666666667,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    50.486,
+    50.74,
+    50.326,
+    50.618,
+    50.636,
+    50.7,
+    50.658,
+    50.374,
+    50.58,
+    50.6,
+    50.294,
+    50.408
+   ],
+   "failures": []
+  },
+  "binary/control": {
+   "mean_cost": 62.252,
+   "late_mean_cost": 62.209666666666664,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    62.242,
+    62.366,
+    62.158,
+    62.338,
+    62.25,
+    62.412,
+    62.226,
+    62.124,
+    62.334,
+    62.26,
+    62.122,
+    62.192
+   ],
+   "failures": []
+  },
+  "ternary/baby": {
+   "mean_cost": 49.70133333333333,
+   "late_mean_cost": 49.720666666666666,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    49.726,
+    49.854,
+    49.286,
+    50.072,
+    49.288,
+    49.866,
+    49.602,
+    49.538,
+    49.976,
+    49.606,
+    49.758,
+    49.844
+   ],
+   "failures": []
+  },
+  "ternary/blank": {
+   "mean_cost": 49.78616666666667,
+   "late_mean_cost": 49.781666666666666,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    49.91,
+    49.96,
+    49.448,
+    50.194,
+    49.376,
+    49.856,
+    49.716,
+    49.578,
+    50.07,
+    49.754,
+    49.718,
+    49.854
+   ],
+   "failures": []
+  },
+  "ternary/stage5": {
+   "mean_cost": 48.511833333333335,
+   "late_mean_cost": 48.56,
+   "failed_boards": 289,
+   "wrong_words": 171680,
+   "curve": [
+    48.694,
+    48.378,
+    48.626,
+    48.486,
+    48.276,
+    48.322,
+    48.622,
+    48.258,
+    48.67,
+    48.57,
+    48.912,
+    48.328
+   ],
+   "failures": [
+    {
+     "lifetime": 9001,
+     "k": 1,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 6,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 131,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 13,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 416,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 44,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 55,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 199,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 61,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 69,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 177,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 134,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 182,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 193,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1226,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 200,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 209,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 227,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 231,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 264,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 254,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 8,
+     "wrong_words": 562,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 299,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 363,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 332,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 535,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 389,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 407,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 632,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 408,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 143,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 414,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 422,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 640,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 436,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 321,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 443,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1278,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 467,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 287,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 469,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 477,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 790,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 531,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 566,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 573,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 143,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 576,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 584,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 588,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 37,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 39,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 42,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 65,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 87,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 142,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 143,
+     "family": "ternary",
+     "cost": 45,
+     "survivors": 6,
+     "wrong_words": 375,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 164,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 858,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 193,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 187,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 197,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 205,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 233,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 249,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 258,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 902,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 294,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 298,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 304,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 215,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 315,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 5,
+     "wrong_words": 502,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 399,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 439,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 481,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 225,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 484,
+     "family": "ternary",
+     "cost": 45,
+     "survivors": 6,
+     "wrong_words": 729,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 491,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 573,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 575,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 599,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 19,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 43,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 174,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 54,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 775,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 65,
+     "family": "ternary",
+     "cost": 66,
+     "survivors": 5,
+     "wrong_words": 315,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 75,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 83,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 89,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 95,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 116,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 131,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 163,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 570,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 171,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 178,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 195,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 8,
+     "wrong_words": 457,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 261,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 275,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 284,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 293,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 402,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 308,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 354,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 358,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 372,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 378,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 393,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 419,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 433,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 478,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 7,
+     "wrong_words": 3,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 509,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 554,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 422,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 565,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 526,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 579,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 8,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 526,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 36,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 510,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 58,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 71,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 524,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 98,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 285,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 105,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 141,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 162,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 171,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 187,
+     "family": "ternary",
+     "cost": 66,
+     "survivors": 5,
+     "wrong_words": 315,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 199,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 235,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 246,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 174,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 283,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 295,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 298,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 322,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 285,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 341,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 368,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 382,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 414,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 415,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 465,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 487,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 488,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 7,
+     "wrong_words": 363,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 582,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 285,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 588,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 578,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 34,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 57,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 790,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 64,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 86,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 141,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 159,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 165,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 143,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 167,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 522,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 186,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 192,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 215,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 194,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 204,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 214,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 199,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 316,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 325,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 348,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 330,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 364,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 458,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 465,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 508,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 514,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 556,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 580,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 12,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 17,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 1002,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 23,
+     "family": "ternary",
+     "cost": 45,
+     "survivors": 6,
+     "wrong_words": 729,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 28,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 85,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 114,
+     "family": "ternary",
+     "cost": 55,
+     "survivors": 5,
+     "wrong_words": 203,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 161,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 185,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 457,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 213,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 520,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 217,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 263,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 236,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 2215,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 281,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 291,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 292,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 324,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 328,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1278,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 362,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 376,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 381,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 578,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 417,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1430,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 444,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 457,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 461,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 464,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 476,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 526,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 492,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 902,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 499,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 286,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 552,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 587,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 29,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 215,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 70,
+     "family": "ternary",
+     "cost": 55,
+     "survivors": 5,
+     "wrong_words": 203,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 75,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 79,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 94,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 632,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 99,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 108,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1323,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 158,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 416,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 167,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 172,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 416,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 190,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 215,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 6,
+     "wrong_words": 587,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 237,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 199,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 260,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 275,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 314,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 324,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 361,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 790,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 362,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 632,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 365,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 262,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 369,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 394,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 287,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 430,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 215,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 433,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 286,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 496,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 510,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 214,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 512,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1651,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 549,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 598,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 316,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 16,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 309,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 73,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 88,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 214,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 100,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 103,
+     "family": "ternary",
+     "cost": 47,
+     "survivors": 5,
+     "wrong_words": 892,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 110,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 117,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 170,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 5,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 177,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 5,
+     "wrong_words": 286,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 180,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 244,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 256,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 268,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 273,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 416,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 288,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 526,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 303,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 307,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 336,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 339,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 243,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 347,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 177,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 382,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 510,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 402,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 587,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 405,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 408,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 422,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 402,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 439,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 445,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 446,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 470,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 294,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 482,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 520,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 88,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 521,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 549,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 572,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 581,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 586,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 6,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 577,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 41,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 42,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 121,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 63,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 174,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 69,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 113,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 120,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 5,
+     "wrong_words": 187,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 127,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 160,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 185,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 2714,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 187,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1226,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 228,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 248,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1651,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 259,
+     "family": "ternary",
+     "cost": 47,
+     "survivors": 5,
+     "wrong_words": 238,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 261,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 268,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 290,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 7,
+     "wrong_words": 502,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 292,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 336,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 510,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 337,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 1002,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 348,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 143,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 371,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 415,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 214,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 424,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 612,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 437,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 453,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 472,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 321,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 489,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 501,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 526,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 534,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 536,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 457,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 547,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 581,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 6,
+     "wrong_words": 454,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 19,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 36,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 243,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 64,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 143,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 649,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 148,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1430,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 160,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 167,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 5,
+     "wrong_words": 286,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 171,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 223,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 121,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 259,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 570,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 268,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 858,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 274,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 587,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 318,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 184,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 337,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 632,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 370,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 418,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 294,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 436,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 478,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1278,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 529,
+     "family": "ternary",
+     "cost": 57,
+     "survivors": 6,
+     "wrong_words": 263,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 567,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1008,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 572,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 214,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 581,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 348,
+     "prior": null
+    }
+   ]
+  },
+  "ternary/control": {
+   "mean_cost": 49.7125,
+   "late_mean_cost": 49.74133333333333,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    49.702,
+    49.922,
+    49.24,
+    50.158,
+    49.294,
+    49.786,
+    49.692,
+    49.558,
+    49.938,
+    49.578,
+    49.918,
+    49.764
+   ],
+   "failures": []
+  },
+  "mixed/baby": {
+   "mean_cost": 55.79116666666667,
+   "late_mean_cost": 55.81133333333333,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    55.798,
+    56.074,
+    55.394,
+    56.084,
+    55.574,
+    55.702,
+    55.544,
+    55.42,
+    56.55,
+    56.12,
+    55.482,
+    55.752
+   ],
+   "failures": []
+  },
+  "mixed/blank": {
+   "mean_cost": 55.6605,
+   "late_mean_cost": 55.7,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    55.676,
+    55.91,
+    55.256,
+    55.896,
+    55.442,
+    55.546,
+    55.43,
+    55.324,
+    56.434,
+    56.018,
+    55.364,
+    55.63
+   ],
+   "failures": []
+  },
+  "mixed/stage5": {
+   "mean_cost": 49.44833333333333,
+   "late_mean_cost": 49.47,
+   "failed_boards": 161,
+   "wrong_words": 92418,
+   "curve": [
+    49.504,
+    49.538,
+    49.474,
+    49.402,
+    49.378,
+    49.264,
+    49.45,
+    49.192,
+    49.544,
+    49.74,
+    49.606,
+    49.288
+   ],
+   "failures": [
+    {
+     "lifetime": 9001,
+     "k": 1,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 6,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 131,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 13,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 416,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 44,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 61,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 182,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 193,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1226,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 200,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 227,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 254,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 8,
+     "wrong_words": 562,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 299,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 363,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 332,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 535,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 389,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 408,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 143,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 414,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 531,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 584,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 39,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 65,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 142,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 143,
+     "family": "ternary",
+     "cost": 45,
+     "survivors": 6,
+     "wrong_words": 375,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 164,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 858,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 193,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 187,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 205,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 249,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 258,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 902,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 298,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 315,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 5,
+     "wrong_words": 502,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 399,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 439,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 481,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 225,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 484,
+     "family": "ternary",
+     "cost": 45,
+     "survivors": 6,
+     "wrong_words": 729,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 573,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 19,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 75,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 89,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 95,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 116,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 131,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 163,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 570,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 178,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 195,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 8,
+     "wrong_words": 457,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 261,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 284,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 293,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 402,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 308,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 372,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 378,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 419,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 433,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 478,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 7,
+     "wrong_words": 3,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 509,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 565,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 526,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 579,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 58,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 71,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 524,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 98,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 285,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 105,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 162,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 171,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 199,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 235,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 283,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 295,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 322,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 285,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 341,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 368,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 382,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 414,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 415,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 488,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 7,
+     "wrong_words": 363,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 582,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 285,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 57,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 790,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 167,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 522,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 192,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 215,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 214,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 199,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 316,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 330,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 364,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 458,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 465,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 508,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 514,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 556,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 17,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 1002,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 23,
+     "family": "ternary",
+     "cost": 45,
+     "survivors": 6,
+     "wrong_words": 729,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 85,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 114,
+     "family": "ternary",
+     "cost": 55,
+     "survivors": 5,
+     "wrong_words": 203,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 161,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 213,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 520,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 217,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 263,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 292,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 324,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 362,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 376,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 381,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 578,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 444,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 461,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 464,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 476,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 526,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 492,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 902,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 499,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 286,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 552,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 587,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 75,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 99,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 108,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1323,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 167,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 260,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 275,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 314,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 324,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 369,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 430,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 215,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 433,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 286,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 510,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 214,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 549,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 16,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 309,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 100,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 103,
+     "family": "ternary",
+     "cost": 47,
+     "survivors": 5,
+     "wrong_words": 892,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 110,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 180,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 256,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 382,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 510,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 402,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 587,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 405,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 422,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 402,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 446,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 470,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 294,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 521,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 586,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 6,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 577,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 63,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 174,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 127,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 450,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 160,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 187,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1226,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 228,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 248,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1651,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 268,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 337,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 1002,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 415,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 214,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 437,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 489,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 501,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 526,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 536,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 457,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 547,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 581,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 6,
+     "wrong_words": 454,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 36,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 243,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 64,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 148,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1430,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 160,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 223,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 121,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 259,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 570,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 268,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 858,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 274,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 587,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 418,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 294,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 436,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 478,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1278,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 529,
+     "family": "ternary",
+     "cost": 57,
+     "survivors": 6,
+     "wrong_words": 263,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 572,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 214,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 581,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 348,
+     "prior": null
+    }
+   ]
+  },
+  "mixed/control": {
+   "mean_cost": 55.914,
+   "late_mean_cost": 55.97666666666667,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    55.86,
+    56.154,
+    55.36,
+    56.196,
+    55.744,
+    55.794,
+    55.718,
+    55.64,
+    56.65,
+    56.118,
+    55.828,
+    55.906
+   ],
+   "failures": []
+  },
+  "shift/baby": {
+   "mean_cost": 50.163666666666664,
+   "late_mean_cost": 57.80533333333333,
+   "failed_boards": 4,
+   "wrong_words": 1393,
+   "curve": [
+    49.69,
+    39.45,
+    34.322,
+    32.286,
+    49.35,
+    50.034,
+    49.802,
+    49.558,
+    61.782,
+    62.032,
+    61.816,
+    61.842
+   ],
+   "failures": [
+    {
+     "lifetime": 9005,
+     "k": 214,
+     "family": "ternary",
+     "cost": 63,
+     "survivors": 4,
+     "wrong_words": 199,
+     "prior": [
+      0.0046082949308755726,
+      0.9255603259238199,
+      0.0698313791453046
+     ]
+    },
+    {
+     "lifetime": 9006,
+     "k": 200,
+     "family": "ternary",
+     "cost": 35,
+     "survivors": 46,
+     "wrong_words": 132,
+     "prior": [
+      0.004926108374384238,
+      0.9893730724900603,
+      0.005700819135555503
+     ]
+    },
+    {
+     "lifetime": 9006,
+     "k": 213,
+     "family": "ternary",
+     "cost": 54,
+     "survivors": 4,
+     "wrong_words": 520,
+     "prior": [
+      0.00462962962962963,
+      0.9344538961170101,
+      0.060916474253360206
+     ]
+    },
+    {
+     "lifetime": 9007,
+     "k": 202,
+     "family": "ternary",
+     "cost": 39,
+     "survivors": 19,
+     "wrong_words": 542,
+     "prior": [
+      0.0048780487804878075,
+      0.9797389873033827,
+      0.015382963916129434
+     ]
+    }
+   ]
+  },
+  "shift/blank": {
+   "mean_cost": 57.636,
+   "late_mean_cost": 57.60933333333333,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    61.662,
+    61.874,
+    61.508,
+    61.7,
+    49.376,
+    49.856,
+    49.716,
+    49.578,
+    61.76,
+    61.714,
+    61.394,
+    61.494
+   ],
+   "failures": []
+  },
+  "shift/stage5": {
+   "mean_cost": 49.79416666666667,
+   "late_mean_cost": 49.79366666666667,
+   "failed_boards": 93,
+   "wrong_words": 56564,
+   "curve": [
+    50.486,
+    50.74,
+    50.326,
+    50.618,
+    48.276,
+    48.322,
+    48.622,
+    48.258,
+    50.58,
+    50.6,
+    50.294,
+    50.408
+   ],
+   "failures": [
+    {
+     "lifetime": 9001,
+     "k": 200,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 209,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 227,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 231,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 264,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 254,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 8,
+     "wrong_words": 562,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 299,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 363,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 332,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 535,
+     "prior": null
+    },
+    {
+     "lifetime": 9001,
+     "k": 389,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 205,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 233,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 249,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 258,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 902,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 294,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 298,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1089,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 304,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 215,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 315,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 5,
+     "wrong_words": 502,
+     "prior": null
+    },
+    {
+     "lifetime": 9002,
+     "k": 399,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 261,
+     "family": "ternary",
+     "cost": 53,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 275,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 284,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 293,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 402,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 308,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 354,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 358,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 372,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 378,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9003,
+     "k": 393,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 235,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 246,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 174,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 283,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 7,
+     "wrong_words": 276,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 295,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 298,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 322,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 285,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 341,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 368,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9004,
+     "k": 382,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 204,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1050,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 214,
+     "family": "ternary",
+     "cost": 59,
+     "survivors": 6,
+     "wrong_words": 199,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 316,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 715,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 325,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 8,
+     "wrong_words": 348,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 330,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9005,
+     "k": 364,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 780,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 213,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 520,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 217,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 263,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 236,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 2215,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 281,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 351,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 291,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 613,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 292,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 324,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 328,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1278,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 362,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 639,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 376,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9006,
+     "k": 381,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 578,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 215,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 6,
+     "wrong_words": 587,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 237,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 199,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 260,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 275,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 314,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 941,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 324,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 361,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 8,
+     "wrong_words": 790,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 362,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 632,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 365,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 262,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 369,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 445,
+     "prior": null
+    },
+    {
+     "lifetime": 9007,
+     "k": 394,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 287,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 244,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1357,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 256,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 268,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 525,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 273,
+     "family": "ternary",
+     "cost": 50,
+     "survivors": 7,
+     "wrong_words": 416,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 288,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 526,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 303,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 788,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 307,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 336,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 339,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 243,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 347,
+     "family": "ternary",
+     "cost": 51,
+     "survivors": 7,
+     "wrong_words": 177,
+     "prior": null
+    },
+    {
+     "lifetime": 9008,
+     "k": 382,
+     "family": "ternary",
+     "cost": 48,
+     "survivors": 6,
+     "wrong_words": 510,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 228,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 702,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 248,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 1651,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 259,
+     "family": "ternary",
+     "cost": 47,
+     "survivors": 5,
+     "wrong_words": 238,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 261,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 268,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 451,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 290,
+     "family": "ternary",
+     "cost": 49,
+     "survivors": 7,
+     "wrong_words": 502,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 292,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 618,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 336,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 510,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 337,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 1002,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 348,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 143,
+     "prior": null
+    },
+    {
+     "lifetime": 9009,
+     "k": 371,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 394,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 223,
+     "family": "ternary",
+     "cost": 61,
+     "survivors": 7,
+     "wrong_words": 121,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 259,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 570,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 268,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 7,
+     "wrong_words": 858,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 274,
+     "family": "ternary",
+     "cost": 52,
+     "survivors": 7,
+     "wrong_words": 587,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 318,
+     "family": "ternary",
+     "cost": 46,
+     "survivors": 8,
+     "wrong_words": 184,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 337,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 632,
+     "prior": null
+    },
+    {
+     "lifetime": 9010,
+     "k": 370,
+     "family": "ternary",
+     "cost": 22,
+     "survivors": 595,
+     "wrong_words": 782,
+     "prior": null
+    }
+   ]
+  },
+  "shift/control": {
+   "mean_cost": 58.0285,
+   "late_mean_cost": 58.02633333333333,
+   "failed_boards": 0,
+   "wrong_words": 0,
+   "curve": [
+    62.242,
+    62.366,
+    62.158,
+    62.338,
+    49.294,
+    49.786,
+    49.692,
+    49.558,
+    62.334,
+    62.26,
+    62.122,
+    62.192
+   ],
+   "failures": []
+  }
+ },
+ "gates": {
+  "G1": {
+   "failed": 4,
+   "boards": 24000,
+   "rate": 0.00016666666666666666,
+   "wilson": [
+    6.481526031550276e-05,
+    0.0004284998968025152
+   ],
+   "passed": true
+  },
+  "G2": {
+   "types": {
+    "binary": {
+     "estimate": 0.4939145194799632,
+     "low": 0.4926248667020754,
+     "high": 0.4951165309632912,
+     "passed": true
+    },
+    "ternary": {
+     "estimate": 0.9997753750733384,
+     "low": 0.998614359576654,
+     "high": 1.0009128289093117,
+     "passed": true
+    },
+    "mixed": {
+     "estimate": 0.9978031739218561,
+     "low": 0.9969303663325793,
+     "high": 0.9986879863886077,
+     "passed": true
+    },
+    "shift": {
+     "estimate": 0.8644660238790709,
+     "low": 0.8628598327047541,
+     "high": 0.8659999004448115,
+     "passed": true
+    }
+   },
+   "passed": true
+  },
+  "G3": {
+   "against_control": {
+    "estimate": 0.5884187344946391,
+    "low": 0.5871615592441684,
+    "high": 0.5894970847666785
+   },
+   "against_blank": {
+    "estimate": 0.584203489284767,
+    "low": 0.5833216124105145,
+    "high": 0.5849772185139422
+   },
+   "passed": true
+  },
+  "G4": {
+   "late_failed": 0,
+   "cost_ratio": {
+    "estimate": 0.9997753750733384,
+    "low": 0.998614359576654,
+    "high": 1.0009128289093117,
+    "passed": true
+   },
+   "passed": true
+  },
+  "G5": {
+   "shifted_reliability": {
+    "failed": 4,
+    "boards": 2000,
+    "rate": 0.002,
+    "wilson": [
+     0.0007780273070510575,
+     0.005131351785076866
+    ],
+    "passed": true
+   },
+   "recovery_ratio": {
+    "estimate": 2.417429341387525,
+    "low": 2.4118020837994543,
+    "high": 2.4222862259414906
+   },
+   "passed": false
+  },
+  "G6": {
+   "commit_before_formal": "b3a853ecb91e055fa4db6cb52ab33c9a6813978f",
+   "results_directory_was_new": true,
+   "seeds_disjoint": true,
+   "identical_boards": true,
+   "passed": true
+  }
+ },
+ "identical_boards_across_arms": true,
+ "final_priors": {
+  "binary/9001": [
+   0.0016583747927031505,
+   0.9959087577160968,
+   0.002432867491200045
+  ],
+  "ternary/9001": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9001": [
+   0.001658374792703151,
+   0.4693200663349917,
+   0.5290215588723052
+  ],
+  "shift/9001": [
+   0.0016583747927031503,
+   0.6647514673826911,
+   0.33359015782460566
+  ],
+  "binary/9002": [
+   0.001658374792703151,
+   0.9959063873219471,
+   0.0024352378853497855
+  ],
+  "ternary/9002": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9002": [
+   0.001658374792703151,
+   0.47429519071310117,
+   0.5240464344941956
+  ],
+  "shift/9002": [
+   0.0016583747927031503,
+   0.6647532128577532,
+   0.33358841234954356
+  ],
+  "binary/9003": [
+   0.0016583747927031505,
+   0.9959052453149198,
+   0.00243637989237709
+  ],
+  "ternary/9003": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9003": [
+   0.001658374792703151,
+   0.5207296849087893,
+   0.47761194029850745
+  ],
+  "shift/9003": [
+   0.0016583747927031505,
+   0.6647504375616233,
+   0.3335911876456735
+  ],
+  "binary/9004": [
+   0.0016583747927031505,
+   0.995908083248382,
+   0.002433541958914893
+  ],
+  "ternary/9004": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9004": [
+   0.001658374792703151,
+   0.49087893864013266,
+   0.5074626865671642
+  ],
+  "shift/9004": [
+   0.001658374792703151,
+   0.6647538284369275,
+   0.33358779677036937
+  ],
+  "binary/9005": [
+   0.0016583747927031499,
+   0.9959028566039001,
+   0.002438768603396799
+  ],
+  "ternary/9005": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9005": [
+   0.001658374792703151,
+   0.5140961857379768,
+   0.4842454394693201
+  ],
+  "shift/9005": [
+   0.0016583747927031503,
+   0.6664112545155626,
+   0.33193037069173414
+  ],
+  "binary/9006": [
+   0.0016583747927031523,
+   0.9959075435966596,
+   0.0024340816106372693
+  ],
+  "ternary/9006": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9006": [
+   0.001658374792703151,
+   0.4892205638474295,
+   0.5091210613598673
+  ],
+  "shift/9006": [
+   0.001658374792703151,
+   0.6680622212660168,
+   0.33027940394128
+  ],
+  "binary/9007": [
+   0.0016583747927031512,
+   0.9959091007655507,
+   0.002432524441746165
+  ],
+  "ternary/9007": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9007": [
+   0.001658374792703151,
+   0.4892205638474295,
+   0.5091210613598673
+  ],
+  "shift/9007": [
+   0.0016583747927031516,
+   0.6664108424883792,
+   0.3319307827189178
+  ],
+  "binary/9008": [
+   0.0016583747927031505,
+   0.9959070189396995,
+   0.0024346062675973165
+  ],
+  "ternary/9008": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9008": [
+   0.001658374792703151,
+   0.5140961857379768,
+   0.4842454394693201
+  ],
+  "shift/9008": [
+   0.001658374792703151,
+   0.6647513116376244,
+   0.3335903135696725
+  ],
+  "binary/9009": [
+   0.0016583747927031505,
+   0.9959119400783226,
+   0.0024296851289742007
+  ],
+  "ternary/9009": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9009": [
+   0.001658374792703151,
+   0.4842454394693201,
+   0.5140961857379768
+  ],
+  "shift/9009": [
+   0.001658374792703151,
+   0.6647515362744233,
+   0.3335900889328734
+  ],
+  "binary/9010": [
+   0.0016583747927031512,
+   0.9959070058301727,
+   0.0024346193771241026
+  ],
+  "ternary/9010": [
+   0.001658374792703151,
+   0.001658374792703151,
+   0.9966832504145937
+  ],
+  "mixed/9010": [
+   0.001658374792703151,
+   0.466001841420927,
+   0.5323397837863698
+  ],
+  "shift/9010": [
+   0.001658374792703151,
+   0.6647517497065509,
+   0.3335898755007458
+  ]
+ },
+ "selection": {
+  "threshold": 0.999,
+  "discount": 1.0,
+  "mean_cost": 46.36972222222222,
+  "failed_boards": 1,
+  "boards": 7200,
+  "development_lifetimes": [
+   8001,
+   8002,
+   8003
+  ],
+  "rule": "amended: fewest failed development boards, then cheapest",
+  "amendment": "stage8/AMENDMENT.md"
+ },
+ "seconds": 1579.0566155910492
+}
