@@ -1,0 +1,134 @@
+{
+  "train": {
+    "split": "train",
+    "seeds": [
+      41
+    ],
+    "boards": 6,
+    "histories": 195,
+    "states": 186,
+    "decisions": 585,
+    "concrete_transitions": 918,
+    "terminal_transitions": 660,
+    "impossible_checks": 84,
+    "per_seed": [
+      {
+        "seed": 41,
+        "boards": 6,
+        "histories": 195,
+        "states": 186,
+        "decisions": 585,
+        "concrete_transitions": 918,
+        "terminal_transitions": 660,
+        "impossible_checks": 84
+      }
+    ],
+    "adverse": {
+      "mixed_support_rejected": true,
+      "unobservable_flip_ambiguities": 2,
+      "three_world_intersection_checked": true
+    }
+  },
+  "parcel": {
+    "split": "parcel",
+    "seeds": [
+      41
+    ],
+    "boards": 6,
+    "histories": 288,
+    "states": 231,
+    "decisions": 864,
+    "concrete_transitions": 1608,
+    "terminal_transitions": 1152,
+    "impossible_checks": 426,
+    "per_seed": [
+      {
+        "seed": 41,
+        "boards": 6,
+        "histories": 288,
+        "states": 231,
+        "decisions": 864,
+        "concrete_transitions": 1608,
+        "terminal_transitions": 1152,
+        "impossible_checks": 426
+      }
+    ],
+    "adverse": {
+      "mixed_support_rejected": true,
+      "unobservable_flip_ambiguities": 2,
+      "three_world_intersection_checked": true
+    }
+  },
+  "parcel_learning_gate": [
+    {
+      "seed": 41,
+      "source_gain": 1.0,
+      "parcel_feasible_rate": 1.0,
+      "impossible_abstention_rate": 1.0,
+      "failed_claim_rate": 0.0,
+      "passed": true
+    }
+  ],
+  "parser": {
+    "split": "parser",
+    "seeds": [
+      41
+    ],
+    "boards": 6,
+    "histories": 1017,
+    "states": 687,
+    "decisions": 3051,
+    "concrete_transitions": 5904,
+    "physical_stream_transitions": 5904,
+    "terminal_transitions": 4320,
+    "impossible_checks": 1536,
+    "per_seed": [
+      {
+        "seed": 41,
+        "boards": 6,
+        "histories": 1017,
+        "states": 687,
+        "decisions": 3051,
+        "concrete_transitions": 5904,
+        "physical_stream_transitions": 5904,
+        "terminal_transitions": 4320,
+        "impossible_checks": 1536
+      }
+    ],
+    "adverse": {
+      "mixed_support_rejected": true,
+      "unobservable_flip_ambiguities": 2,
+      "three_world_intersection_checked": true
+    }
+  },
+  "drift": {
+    "split": "drift",
+    "seeds": [
+      41
+    ],
+    "boards": 6,
+    "histories": 177,
+    "states": 177,
+    "decisions": 531,
+    "concrete_transitions": 810,
+    "terminal_transitions": 588,
+    "impossible_checks": 72,
+    "per_seed": [
+      {
+        "seed": 41,
+        "boards": 6,
+        "histories": 177,
+        "states": 177,
+        "decisions": 531,
+        "concrete_transitions": 810,
+        "terminal_transitions": 588,
+        "impossible_checks": 72
+      }
+    ],
+    "adverse": {
+      "mixed_support_rejected": true,
+      "unobservable_flip_ambiguities": 2,
+      "three_world_intersection_checked": true
+    }
+  }
+}

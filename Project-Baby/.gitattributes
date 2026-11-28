@@ -1,0 +1,6 @@
+# Match the byte representation recorded by the frozen source manifest.
+*.py text eol=lf
+engine.py text eol=crlf
+protocol.json text eol=lf
+results/** -text
+*.cmd text eol=crlf

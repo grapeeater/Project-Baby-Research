@@ -1,0 +1,96 @@
+{
+  "source_commit": "88c9a3a2792623ad0f0ee110b4ab62a7b0d53a67",
+  "start_utc": "2026-11-28T02:38:24.482680+00:00",
+  "protocol": {
+    "id": "PB-A1A2-v1",
+    "dated": "2026-11-27",
+    "base_research_commit": "f88ad9ac4727988aafb1a824f8bbb5ef3ac9ec5e",
+    "development_seed": 41,
+    "official_seeds": [
+      1907,
+      2011,
+      2137,
+      2281,
+      2399,
+      2531,
+      2687,
+      2801
+    ],
+    "methods": [
+      "baby",
+      "cache",
+      "fresh",
+      "gru"
+    ],
+    "classroom_episodes": 384,
+    "lessons": [
+      32,
+      128,
+      384
+    ],
+    "drift_episodes": 96,
+    "probe_threshold": 0.95,
+    "neural_steps_per_lesson": 100,
+    "cycles": 3,
+    "learning_bytes": 16000000,
+    "rss_bytes": 1500000000,
+    "worker_seconds": 180,
+    "decision_ms": 500,
+    "job_minutes": 60,
+    "family_bootstrap_draws": 10000,
+    "scope": "Reset at episode starts only; balanced two secret payloads; fully visible typed route map with costs, deadlines, legal navigation. Model learns badge effects and per-goal output acceptability through common randomized experience. No model sees seed, task family name, latent bit or oracle feedback at inference. Neural optimizer seed is independent of every world seed.",
+    "phases": [
+      "Exact public-policy verification separately before learned comparisons: every reachable observable history on train and parcel boards, both hidden payloads, every goal, cache and fragment and fresh checked for feasibility and minimal probe cost. Stop exact arm and do not open transfer on disagreement.",
+      "Frozen cold and lesson assessment on source boards at 0,32,128,384 discovery episodes. Evaluate both payloads and every goal without feedback. Training logs shared for all arms and failures count.",
+      "Held-out parcel qualification before opening parser. Each world must gain at least 20 percentage points in feasible source completions above cold, achieve >=90% on feasible held-out parcel cases, abstain on >=95% of oracle-impossible parcels and have <=1% failed claimed-feasible parcel starts. No gate on comparative timing. Stop expansion if qualification fails.",
+      "Freeze learned laws and reset inference caches once per domain. Three passes in independently shuffled order on fixed boards, both bits and all callers. Include cold cache creation in costs. No target learning. Parser topology compiled from one-pass byte streams with an optional retention branch. New typed constituents or arbitrary raw code are outside scope. Score exact parser gate on every reachable observable history before parser policy runs.",
+      "Unannounced change to one badge at drift. Measure frozen before adaptation, then 96 equally available new randomized episodes, then re-evaluate same drift board cases. Assess corrected badge and preservation of stable laws. Also report drift evidence acquisition costs and all maintenance time."
+    ],
+    "primary": "Per independently seeded world, compare total controller decision time per decision (all cache builds, validations, hits, misses and model mask computation included) of Baby vs ordinary cache separately on parcel and parser. Paired bootstrap over 8 world+training seeds using paired time ratio-of-sums; three passes are repeated use, not independent units. Discovery/application time and external actions, probe fees, success, cold/warm latency reported separately. Hardware timings are descriptive.",
+    "advance": "Upper endpoint of 95% paired interval for (Baby/cache - 1) <= -0.10 on BOTH domains, no more than 1 percentage point lower overall success or 1% higher fee on either, and Baby total controller time including discovery has no regression vs cache. Otherwise do not advance the distinctive mechanism or exceed newborn scale.",
+    "controls": "Identical-class ordinary versioned subproblem cache and fresh contingent planner run the same observable model; shared exploration, terminal safety and cost objective. Additional from-scratch CPU GRU encodes sequences of typed state/action fields, predicts read and terminal outcomes from exactly the same public events and uses the ordinary planner. It is an advisory model control, not a sequence-policy benchmark. Fixed optimizer/steps; no tuning on held-out families. Small Transformer or policy-only recurrence deferred; they cannot establish an advantage over an exact conventional comparator on this finite objective.",
+    "accounting": "Charge failed exploratory actions, resets, paid blind reads, fit time, planning and repeated cache validations, memory measurements, total worker wall/CPU, working set/peak, peak traced temporary bytes during a separate instrumented decision replay, persisted checkpoints, deep resident learned object size including records, caches and indexes. RSS native peak includes transient allocations. Enforce bounded workers, one CPU thread and deterministic compute caps; resource failures stop run.",
+    "stopping": "Single official seed set, no favorable rerolls. True implementation defects require documented audit, preserved attempt, and a new labeled run. No neural/kernel fallback on resource failure. No claim of a learned guarantee. No stage advancement on comparator parity. Residual actions separately reserved."
+  },
+  "development": false,
+  "seeds": [
+    1907,
+    2011,
+    2137,
+    2281,
+    2399,
+    2531,
+    2687,
+    2801
+  ],
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "executable": "C:\\Users\\jdman\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cores": 16,
+  "ram_bytes": 33407938560,
+  "packages": {
+    "torch": "2.9.1+rocmsdk20260116",
+    "psutil": "7.2.2"
+  },
+  "files": {
+    "accounting.py": "dde54ca642f272fe30b7ef6f020c24da6793b7ef84f7b51c4bc7495266c9dc0b",
+    "analysis_results.py": "7bdfc41c3b64743a21115d92f630d45a4c1b8d9366393c9c0444dbd90913468d",
+    "brain.py": "1ddf98715d8ba4043cb656088474196fc985ae9fde5ea86d587cfcc4cc1ae4d5",
+    "common.py": "785e2e43022bc20bd014d6fef9f374cfefa2bc09b0409fda638903078c16596c",
+    "engine.py": "0bd0df0f4c993a7c3ee27a72fb9bb0e545e8810b4b208e3005923f3f0effad30",
+    "qualification.py": "a5bcac2bbca4f4de0126cee12ba9b9aa091ff4780d8cbde94835b2b1b513f2f6",
+    "recurrent.py": "7777cd43a67984588dedb4bc0020e9bbfdf4f7f48c67a8a68cf1217306773fae",
+    "reference.py": "9b9940eda6a13ba0f5c585bbbd1b1bfa8b6897d70b407711d541f09a06b43698",
+    "study.py": "0b9cca4728ff5f717856381bfa7e7fdf2e5d95aa311ead188ecd3b1bedea369f",
+    "test_analysis_results.py": "2fcf98967a8df11cf1e20bcb1a8a242578108db95b23eba78d4304c5d0ae89b2",
+    "test_brain.py": "efbd4c1e7cd5f2c7080cfb90c7b0df2bfab0091946d6234451284c8644528f4c",
+    "test_learning.py": "a38c9823e5d1bfee296652d6cf82121b463c9717f1ba0f0daef4c73477187d1d",
+    "test_qualification.py": "8ea2380580678caf8baeab22ca00713f77508a2d56b0b2b9ce5230ab1fcb4e58",
+    "test_viewer.py": "22b302a17341c972ff9d313e106997f9f9048ead3f78b4c00e7ec7b84f9fc5c4",
+    "test_worlds.py": "2928ee38da7a21fbb20977be231756304bf6cc7aad433c4b62719df03343af4c",
+    "viewer.py": "db32a92a15492f1758d4164eb7db6d6009ef1a512accaffb68affc094df15a5a",
+    "worker.py": "d36d80d0903d4b1be7a1a9d5e51f59f62aa1329db7c0e8eb9b9ceaf83cf1a911",
+    "worlds.py": "256645e8f8358469c9a6de8a26ba3c0599fbc647fd27e467b5ee1ada3de04fee",
+    "protocol.json": "1011b3365425006367a7c32f870a086268ec1eb0b50abf8c0db6660969e68815"
+  }
+}

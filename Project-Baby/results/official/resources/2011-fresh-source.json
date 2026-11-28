@@ -1,0 +1,149 @@
+{
+  "rss_peak": 25661440,
+  "workspace_peak": 59600,
+  "peak_learned_bytes": 18215,
+  "fit_ns": 0,
+  "learning_ns": 1651600,
+  "exploration_ns": 8607600,
+  "discovery_actions": 1286,
+  "discovery_probe_fee": 1065,
+  "discovery_failures": 158,
+  "discovery_abstentions": 0,
+  "discovery_resets": 384,
+  "memory_audit_ns": 21079800,
+  "checkpoint_bytes": 2520,
+  "discovery_successes": 226,
+  "eval_decision_ns": 20690900,
+  "stream_peak_retained_bytes": 0,
+  "method": "fresh",
+  "seed": 2011,
+  "part": "source",
+  "workspace_samples": [
+    {
+      "stage": "cold",
+      "peak_increment": 21444,
+      "still_allocated": 20676,
+      "released_by_end": 768,
+      "decision_transient_bytes": 1996,
+      "replay_ns": 3603400
+    },
+    {
+      "stage": "lesson32",
+      "peak_increment": 40304,
+      "still_allocated": 38624,
+      "released_by_end": 1680,
+      "decision_transient_bytes": 2786,
+      "replay_ns": 5780900
+    },
+    {
+      "stage": "lesson128",
+      "peak_increment": 52772,
+      "still_allocated": 52004,
+      "released_by_end": 768,
+      "decision_transient_bytes": 672,
+      "replay_ns": 4926400
+    },
+    {
+      "stage": "lesson384",
+      "peak_increment": 52100,
+      "still_allocated": 51332,
+      "released_by_end": 768,
+      "decision_transient_bytes": 672,
+      "replay_ns": 4731100
+    },
+    {
+      "stage": "parcel",
+      "peak_increment": 59600,
+      "still_allocated": 58176,
+      "released_by_end": 1424,
+      "decision_transient_bytes": 1328,
+      "replay_ns": 6644000
+    }
+  ],
+  "lessons": [
+    {
+      "episode": 32,
+      "actions": 102,
+      "bytes": 11188,
+      "readers": {
+        "k": "silent",
+        "l": "live",
+        "m": "silent"
+      },
+      "outputs": {
+        "A": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          0
+        ],
+        "C": [
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "episode": 128,
+      "actions": 434,
+      "bytes": 18111,
+      "readers": {
+        "k": "silent",
+        "l": "live",
+        "m": "silent"
+      },
+      "outputs": {
+        "A": [
+          0,
+          1,
+          2
+        ],
+        "B": [
+          0,
+          2,
+          1
+        ],
+        "C": [
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "episode": 384,
+      "actions": 1286,
+      "bytes": 18215,
+      "readers": {
+        "k": "silent",
+        "l": "live",
+        "m": "silent"
+      },
+      "outputs": {
+        "A": [
+          0,
+          1,
+          2
+        ],
+        "B": [
+          0,
+          2,
+          1
+        ],
+        "C": [
+          3,
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "discovery_digest": "077111cc7880b42bda35fd8d9333d41bc8ec1db729e106e94def14a541acbb49",
+  "elapsed_s": 0.17112870002165437,
+  "cpu_s": 0.171875
+}

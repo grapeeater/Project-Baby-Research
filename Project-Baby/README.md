@@ -28,6 +28,7 @@ From this directory, run the tests, followed by a rehearsal or full replication.
 py -3.12 -m unittest discover -v
 py -3.12 study.py --development --out results/replay-development
 py -3.12 study.py --out results/replay-01
+py -3.12 verify_evidence.py results/replay-01
 ```
 
 The driver runs one worker at a time, sets one computational thread, uses below-normal Windows process priority and checks wall time and working set. Ctrl+C stops the active worker and records the stop. Source learning must qualify on every world before the driver opens the transfer phase. The raw score and rule outcomes are deterministic for the symbolic methods. Latency, memory allocator state and timestamps vary between executions.
@@ -44,6 +45,8 @@ The driver runs one worker at a time, sets one computational thread, uses below-
 | [Experience driver](engine.py) | Shared exploration, live sessions and scored decisions |
 | [Study](study.py) and [worker](worker.py) | Budget enforcement, frozen assessments, CPU/memory and checkpoint collection |
 | [Analysis](analysis_results.py) | Family-paired inference and coverage |
+| [Evidence verifier](verify_evidence.py) | Rebuild discovery hashes, replay trace accounting, check checkpoint sizes and independently recompute results |
+| [Recorded walkthrough](WALKTHROUGH.md) | Open specific parser decisions and a reader correction in the viewer |
 | [Registered results](results/official) | Run status, manifest, qualification, summary and per-worker evidence |
 | [Owner report](OWNER_REPORT.md) and [scientific assessment](ASSESSMENT.md) | Outcomes, transfer limits and research disposition |
 
@@ -52,3 +55,10 @@ Each worker writes its raw public action trace as compressed JSON Lines, a separ
 Learned storage includes reachable Python objects, cache keys, branches, provenance, counters and owned native tensor storage. Process memory includes runtime libraries, allocators, scoring, synchronization and I/O. Separate instrumented planning replays measure Python workspace without adding tracing overhead to the timed decisions. Resource files report the combined high-water increment, storage still allocated afterward and the largest observed per-call transient allocation above the larger of its start and end allocation. Python tracing excludes native stacks and tensor kernels. Peak working set covers the full process.
 
 The study uses a supplied typed interface and a bounded deterministic family. The residual-action proposal remains a separate, unimplemented research candidate in the [Phase II report](../Phase-II/ORIGINAL_COMPUTATIONAL_MECHANISMS.md).
+
+
+The saved figure can be regenerated from the summary with the local Codex document runtime and its bundled ReportLab, PDFium and Pillow libraries.
+
+```powershell
+& "$env:USERPROFILE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" plot_results.py results/official
+```
