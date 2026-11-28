@@ -1,0 +1,58 @@
+{
+  "id": "PB-Newborn-II-1",
+  "date_local": "2026-11-27",
+  "stage1_commit": "66d026f",
+  "development_seed": 117,
+  "worlds": [
+    3109,
+    3253,
+    3461,
+    3593,
+    3719,
+    3863,
+    4003,
+    4153,
+    4297,
+    4441,
+    4591,
+    4729
+  ],
+  "policy_seed": 70231,
+  "methods": [
+    "baby",
+    "adaptive_slow",
+    "adaptive",
+    "adaptive_fast",
+    "scheduled",
+    "periodic",
+    "baby_reset"
+  ],
+  "domains": [
+    "parcel",
+    "stream"
+  ],
+  "conditions": [
+    "stable",
+    "sudden",
+    "gradual",
+    "noisy",
+    "recurrence",
+    "novel"
+  ],
+  "source_jobs": 160,
+  "jobs": 120,
+  "cap_learned_bytes": 16000000,
+  "cap_process_bytes": 512000000,
+  "cap_job_ms": 500,
+  "worker_seconds": 150,
+  "overall_minutes": 50,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 713,
+  "design": "Unannounced online jobs. One optional diagnostic and one mandatory production route per job, same fees and potential outcomes across arms. Diagnostic and production generate independent conditionally noisy samples. Source experience is agent-chosen; fork exactly the same per-arm trained state into each held-out branch. No world seed, condition, transition boundary, target identity or q reaches a policy. All source and evaluation expenses count. No state transfer between test branches. The reset-only ablation clones Baby's exact trained source state and neutralizes only the shared hazard weights before the test. Score early transfer on new stream labels. No hyperparameter search on official seeds.",
+  "measures": "Primary expected net fraction per issued job is q(selected) - (route fee + diagnostic fee)/public reward. Also realized net/total, gross successes, regret to oracle informed of q, correctly chosen routes, probes, paid fees, calibration MAE on both offered laws, stable fallback error, stable redundant test proxy and latency. In stable ordinary jobs, an investigation whose pre-probe point-estimate greedy choice was oracle-optimal and stayed the selected choice counts as a same-choice test; this count does not settle future value. Compute job-1..30/last-30 efficiency, first-32 stream transfer, all returns and failure costs. Peak learned bytes include all live policy/index/statistics/RNG plus shared binding. Working set and separately instrumented decision workspace reported.",
+  "recovery": "For each hidden change onset find following jobs where current and prechange law prefer different routes for that same menu with >=0.25 unit current margin. Recovery when at least 4 of latest 5 such choices are currently optimal. Lag in issued jobs, 1-based after onset. Censor at next change/branch end. Report number evaluable and unrecovered plus restricted mean delay including censor lengths. Record first directional crossing of midpoint between prechange q and final plateau q after each change, excluding trivial movements below .15, and label it a scorer detection proxy. Sentinel and unrelated fallback performance separately.",
+  "mechanism": "Qualify autonomous behavior if Baby both pays and declines on every world, at least one paid decision switches relative to its pre-probe greedy choice per world, and finite decision replay plus cost/contamination tests pass. Report whether posterior shifts after surprise and whether conditional risk estimates transfer independently of the supplied decision rule.",
+  "advancement": "All criteria required for infant recommendation. (1) mechanism qualifies and all caps/verification pass. (2) In both domains lower paired 95% bootstrap bound of Baby expected net advantage over best of three fixed-hazard conventional adaptive arms >=.01 reward fraction; superiority vs each scheduled arm lower bound >=0. In each resample select strongest fixed hazard by its domain mean. (3) realized success within 2 percentage points of best conventional arm on each domain. (4) first 32 held-out stream jobs across regimes: positive lower 95% bound vs resetting only learned meta weights. (5) >=70% recovery over all eligible sudden/recurrence transitions in each domain, unaffected fallback mean absolute probability error <=.20 in stable condition. Stable Baby diagnostic fees per job no higher than periodic. Seed is unit of replication. Multiple required gates form an intersection; no cherry-picked win.",
+  "effects": "For Baby only, reserve first paid diagnostic and first large production update (absolute belief change >=.12) per 40-job block on each branch, when eight complete follow-up jobs fit. Compare actual trajectory against ignoring that single production observation on next 8 jobs, or declining that diagnostic on current plus next 7 jobs. All future choices recomputed on identical potential-outcome stream. Economic comparison includes all fees; log net paired difference and observed success. Conditional follow-ups, outside learning and timing, are evidence on those selected events. No conclusion about every investigation.",
+  "stopping": "One development seed for qualification. Freeze code/config before official seeds; run once, no favorable rerolls. Stop and preserve partial artifacts on gate implementation disagreement or resource breach. No paid/cloud/GPU or external model calls, no stage promotion by code."
+}

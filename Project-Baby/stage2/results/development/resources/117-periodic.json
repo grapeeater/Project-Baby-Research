@@ -1,0 +1,19 @@
+{
+  "seed": 117,
+  "method": "periodic",
+  "peak_learned_bytes": 11437,
+  "process_peak_bytes": 26087424,
+  "replay_peak_bytes": 9269,
+  "replay_released_bytes": 4549,
+  "checkpoint_bytes": 108002,
+  "source_meta": {
+    "0.001": 0.07580300218795619,
+    "0.025": 0.7713828209693462,
+    "0.12": 0.15281417684269757
+  },
+  "source_digest": "8a7fd60f577684c3a799f1e8ce04eee8e969e361f43619c062262bf5f3caafc0",
+  "behavior_digest": "109205ccb0dbcfea9879ac050f7024eae6e9ca2d87bcaeab51091404310c5f9a",
+  "measure_ns": 173409300,
+  "wall_s": 0.6720000000204891,
+  "cpu_s": 0.59375
+}
