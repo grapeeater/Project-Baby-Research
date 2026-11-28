@@ -1,0 +1,8 @@
+{
+ "files": 576,
+ "actions_replayed": 564870,
+ "tasks_checked": 51840,
+ "checkpoint_probes_reproduced": 1920,
+ "lifetimes_rerun": 576,
+ "passed": true
+}
