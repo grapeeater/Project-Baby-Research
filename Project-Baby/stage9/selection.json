@@ -1,0 +1,9 @@
+{
+ "mechanism": "memory",
+ "hazard": 0.001,
+ "threshold": 0.995,
+ "score": 0.7395696939863812,
+ "failed": 3,
+ "recovery": 0.8846192945003558,
+ "cost_ratio": 0.6979030273197145
+}

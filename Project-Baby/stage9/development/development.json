@@ -1,0 +1,594 @@
+{
+ "commit": "d8a81cbc4cac4fff5ffec3904bf6410c9597734d",
+ "settings": [
+  {
+   "mechanism": "change",
+   "hazard": 0.001,
+   "threshold": 0.995,
+   "boards": 7200,
+   "failed": 3,
+   "shifted_failed": 2,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.3510526409611922,
+    "ternary": 0.9991467959944317,
+    "mixed": 0.9685160108332006,
+    "shift": 0.6012065240253159
+   },
+   "late_binary_saving": {
+    "control": 0.7061002760708879,
+    "blank": 0.6898016730895761
+   },
+   "recovery": 1.111718275652702,
+   "cost_ratio": 0.7101673640167364,
+   "mean_cost": 40.07513888888889,
+   "score": 0.863552306336105,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": false
+   },
+   "eligible": false,
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 41,
+     "family": "ternary",
+     "wrong_words": 184
+    },
+    {
+     "type": "shift",
+     "lifetime": 8101,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 1176
+    },
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "change",
+   "hazard": 0.001,
+   "threshold": 0.999,
+   "boards": 7200,
+   "failed": 1,
+   "shifted_failed": 1,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.510508583346703,
+    "ternary": 0.9991467959944317,
+    "mixed": 0.9981878285805321,
+    "shift": 0.7380829461366374
+   },
+   "late_binary_saving": {
+    "control": 0.5641107845756523,
+    "blank": 0.5606599167025708
+   },
+   "recovery": 1.106060606060606,
+   "cost_ratio": 0.7967708589712036,
+   "mean_cost": 44.96222222222222,
+   "score": 0.9167203539206984,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": false
+   },
+   "eligible": false,
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "change",
+   "hazard": 0.003,
+   "threshold": 0.995,
+   "boards": 7200,
+   "failed": 4,
+   "shifted_failed": 2,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.3708754478849136,
+    "ternary": 0.9990794377834658,
+    "mixed": 0.9683965270033456,
+    "shift": 0.607564198168225
+   },
+   "late_binary_saving": {
+    "control": 0.6766408406803812,
+    "blank": 0.6587085252373344
+   },
+   "recovery": 1.1059135039717567,
+   "cost_ratio": 0.7172335712527689,
+   "mean_cost": 40.47388888888889,
+   "score": 0.8787026307800812,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": false
+   },
+   "eligible": false,
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 41,
+     "family": "ternary",
+     "wrong_words": 184
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 560,
+     "family": "ternary",
+     "wrong_words": 225
+    },
+    {
+     "type": "shift",
+     "lifetime": 8101,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 1176
+    },
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "change",
+   "hazard": 0.003,
+   "threshold": 0.999,
+   "boards": 7200,
+   "failed": 1,
+   "shifted_failed": 1,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.5369805871971763,
+    "ternary": 0.9990794377834658,
+    "mixed": 0.9981480006372471,
+    "shift": 0.7464674276754814
+   },
+   "late_binary_saving": {
+    "control": 0.526672009974174,
+    "blank": 0.5229247450811432
+   },
+   "recovery": 1.1071001196649382,
+   "cost_ratio": 0.806214619739109,
+   "mean_cost": 45.49513888888889,
+   "score": 0.927203628292936,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": false
+   },
+   "eligible": false,
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "change",
+   "hazard": 0.01,
+   "threshold": 0.995,
+   "boards": 7200,
+   "failed": 5,
+   "shifted_failed": 2,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.409193004973528,
+    "ternary": 0.9988549104135794,
+    "mixed": 0.9674207423928628,
+    "shift": 0.6271534828581808
+   },
+   "late_binary_saving": {
+    "control": 0.6325407427197436,
+    "blank": 0.6121627972553811
+   },
+   "recovery": 1.0828675361547335,
+   "cost_ratio": 0.7325670686684715,
+   "mean_cost": 41.339166666666664,
+   "score": 0.8848790492676495,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": false
+   },
+   "eligible": false,
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8102,
+     "k": 115,
+     "family": "ternary",
+     "wrong_words": 143
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 41,
+     "family": "ternary",
+     "wrong_words": 184
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 560,
+     "family": "ternary",
+     "wrong_words": 225
+    },
+    {
+     "type": "shift",
+     "lifetime": 8101,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 1176
+    },
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "change",
+   "hazard": 0.01,
+   "threshold": 0.999,
+   "boards": 7200,
+   "failed": 0,
+   "shifted_failed": 0,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.5943633349376972,
+    "ternary": 0.9988549104135794,
+    "mixed": 0.997948860920822,
+    "shift": 0.7750339394634697
+   },
+   "late_binary_saving": {
+    "control": 0.4582420518300828,
+    "blank": 0.4539530374838432
+   },
+   "recovery": 1.0728555338194323,
+   "cost_ratio": 0.8293157765198129,
+   "mean_cost": 46.79875,
+   "score": 0.9021713103392452,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": false
+   },
+   "eligible": false,
+   "failures": []
+  },
+  {
+   "mechanism": "memory",
+   "hazard": 0.001,
+   "threshold": 0.995,
+   "boards": 7200,
+   "failed": 3,
+   "shifted_failed": 2,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.3451432340410361,
+    "ternary": 0.9990569850464772,
+    "mixed": 0.9684562689182731,
+    "shift": 0.5600393888984493
+   },
+   "late_binary_saving": {
+    "control": 0.7122272686793125,
+    "blank": 0.6962684462825454
+   },
+   "recovery": 0.8846192945003558,
+   "cost_ratio": 0.6979030273197145,
+   "mean_cost": 39.38305555555556,
+   "score": 0.7395696939863812,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": true
+   },
+   "eligible": true,
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 41,
+     "family": "ternary",
+     "wrong_words": 184
+    },
+    {
+     "type": "shift",
+     "lifetime": 8101,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 1176
+    },
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "memory",
+   "hazard": 0.001,
+   "threshold": 0.999,
+   "boards": 7200,
+   "failed": 1,
+   "shifted_failed": 1,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.4995097777064727,
+    "ternary": 0.9990569850464772,
+    "mixed": 0.9981778715947108,
+    "shift": 0.6842865064341574
+   },
+   "late_binary_saving": {
+    "control": 0.5809778252738445,
+    "blank": 0.5776604911676002
+   },
+   "recovery": 0.8979704162366701,
+   "cost_ratio": 0.7798621708097465,
+   "mean_cost": 44.00805555555556,
+   "score": 0.7937510596986354,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": true
+   },
+   "eligible": true,
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "memory",
+   "hazard": 0.003,
+   "threshold": 0.995,
+   "boards": 7200,
+   "failed": 3,
+   "shifted_failed": 2,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.3479776102108847,
+    "ternary": 0.9991467959944317,
+    "mixed": 0.9684861398757368,
+    "shift": 0.5669993690127918
+   },
+   "late_binary_saving": {
+    "control": 0.7109092528275003,
+    "blank": 0.6948773380956856
+   },
+   "recovery": 0.9356440660788486,
+   "cost_ratio": 0.7005045532857495,
+   "mean_cost": 39.52986111111111,
+   "score": 0.7421712199524161,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": true
+   },
+   "eligible": true,
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 41,
+     "family": "ternary",
+     "wrong_words": 184
+    },
+    {
+     "type": "shift",
+     "lifetime": 8101,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 1176
+    },
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "memory",
+   "hazard": 0.003,
+   "threshold": 0.999,
+   "boards": 7200,
+   "failed": 1,
+   "shifted_failed": 1,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.5087170436921761,
+    "ternary": 0.9991467959944317,
+    "mixed": 0.9981778715947108,
+    "shift": 0.6923650547811622
+   },
+   "late_binary_saving": {
+    "control": 0.5677264226556238,
+    "blank": 0.5643041792330892
+   },
+   "recovery": 0.9290881790881791,
+   "cost_ratio": 0.7845040610386413,
+   "mean_cost": 44.27,
+   "score": 0.7983929499275302,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": true
+   },
+   "eligible": true,
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "memory",
+   "hazard": 0.01,
+   "threshold": 0.995,
+   "boards": 7200,
+   "failed": 3,
+   "shifted_failed": 2,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.3607857817708612,
+    "ternary": 0.9991131168889488,
+    "mixed": 0.9685160108332006,
+    "shift": 0.5822004244823037
+   },
+   "late_binary_saving": {
+    "control": 0.6978003384094755,
+    "blank": 0.6810414512642166
+   },
+   "recovery": 1.0003957653111706,
+   "cost_ratio": 0.7079547132660595,
+   "mean_cost": 39.95027777777778,
+   "score": 0.7500171452438967,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": true
+   },
+   "eligible": true,
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8103,
+     "k": 41,
+     "family": "ternary",
+     "wrong_words": 184
+    },
+    {
+     "type": "shift",
+     "lifetime": 8101,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 1176
+    },
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  },
+  {
+   "mechanism": "memory",
+   "hazard": 0.01,
+   "threshold": 0.999,
+   "boards": 7200,
+   "failed": 1,
+   "shifted_failed": 1,
+   "ternary_late_failed": 0,
+   "cost_against_control": {
+    "binary": 0.5382195126299089,
+    "ternary": 0.9991131168889488,
+    "mixed": 0.9982176995379959,
+    "shift": 0.7188760779364807
+   },
+   "late_binary_saving": {
+    "control": 0.528488734526672,
+    "blank": 0.5247558523624875
+   },
+   "recovery": 1.009012591119947,
+   "cost_ratio": 0.7994782180654688,
+   "mean_cost": 45.115,
+   "score": 0.8223796980743047,
+   "checks": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": true
+   },
+   "eligible": true,
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8102,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 524
+    }
+   ]
+  }
+ ]
+}
