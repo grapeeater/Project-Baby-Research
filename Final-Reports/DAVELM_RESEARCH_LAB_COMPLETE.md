@@ -1,7 +1,7 @@
 # DaveLM Research Lab: Complete Research Report
 This document brings together all eight final research reports. The proposals are untested research hypotheses; no model was built, trained, or experimentally evaluated in this campaign.
 ## Contents
-- [Explain It to Dave](#explain-it-to-dave)
+- [Intuition and Examples](#intuition-and-examples)
 - [Research Director Verdict](#research-director-verdict)
 - [Architecture Proposals](#architecture-proposals)
 - [Master Research Report](#master-research-report)
@@ -12,9 +12,9 @@ This document brings together all eight final research reports. The proposals ar
 
 ---
 
-## Explain It to Dave
+## Intuition and Examples
 
-### Dave, what would this model actually learn?
+### What would the proposed models learn?
 
 Imagine giving DaveLM a short broken program and asking it for one edit. You care whether the edit works on a case the model has never seen. Now imagine handing it a new puzzle room and asking which switch to press. In both cases it has to read the situation, figure out what an action would change, and preserve the things that should stay the same. That overlap is a good research question. We do not yet know whether practicing one skill improves the other.
 
@@ -46,15 +46,15 @@ Researchers have compared pairs of program executions for years to explain why o
 
 Two other ideas sound attractive but deserve a cheaper check first. Reusing a simulated move from a similar game position could save time, until a hidden timer makes that move behave differently. And a note that helps on today's problem might be a poor lesson to rehearse permanently. Before building either feature, measure how often a perfectly informed cache could save work, or whether practicing the note really helps on tomorrow's problem without access to the note.
 
-#### What the numbers mean on your PC
+#### Illustrative workstation resource estimates
 
 A **parameter** is one learned number. Starting at random means those numbers initially carry no useful programming knowledge, vocabulary or game strategy. The proposed common design uses about three billion of them. Inference means using learned numbers to choose an answer. At two bytes each, the numbers alone occupy around 6 GB. More compact four-bit weights would have a raw payload near 1.5 GB, plus scales and other storage. Compressing a model can change which edit it chooses.
 
-Your 16 GB Radeon could plausibly hold that model and a modest working history. For one example design, remembering 4,096 recent text pieces adds about 420 MiB. Windows, the application, temporary calculations, longer histories and a running game all affect the actual result. AMD lists this GPU in a Windows PyTorch compatibility table. Nobody in this research campaign measured decision speed, memory use or game responsiveness on your machine. [AMD Windows matrix](https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/windows/windows_compatibility.html)
+A 16 GB Radeon could plausibly hold that model and a modest working history. For one example design, remembering 4,096 recent text pieces adds about 420 MiB. Windows, the application, temporary calculations, longer histories and a running game all affect the actual result. AMD lists this GPU in a Windows PyTorch compatibility table. Nobody in this research campaign measured decision speed, memory use or game responsiveness on the machine. [AMD Windows matrix](https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/windows/windows_compatibility.html)
 
-**Training** also needs space to record how each number should change and to keep track of previous updates. One common setup needs about 48 GB at three billion parameters before storing intermediate calculations. Your 32 GB of system memory also runs Windows and the tasks themselves. Moving information back and forth costs time. A small, freshly initialized model practicing short puzzles is a plausible future local study. Training a broadly capable three-billion-parameter model from scratch is a separate external-compute question, and the required examples may be the bigger obstacle. The work here created documents only.
+**Training** also needs space to record how each number should change and to keep track of previous updates. One common setup needs about 48 GB at three billion parameters before storing intermediate calculations. The 32 GB system memory budget must also accommodate Windows and the tasks themselves. Moving information back and forth costs time. A small, freshly initialized model practicing short puzzles is a plausible future local study. Training a broadly capable three-billion-parameter model from scratch is a separate external-compute question, and the required examples may be the bigger obstacle. The work here created documents only.
 
-#### How I would call the result
+#### Evaluation criteria
 
 Give the models unfamiliar program families and puzzle layouts, identical time and test allowances, and no private answer information. Count correct first repairs, rooms solved, time taken, and examples consumed. Report coding and gaming separately. A model that confidently narrates every switch while walking into a dead end has failed the game test.
 
@@ -212,7 +212,7 @@ The practical ordering would reverse if equally exposed unpaired traces matched 
 - [Architecture proposals](#architecture-proposals) specify components, causal inputs, label generation and parameter arithmetic.
 - [Novelty assessment](#novelty-assessment) compares all six hypotheses with their closest precedents. The [source register](#source-bibliography) records who inspected each source and how deeply.
 - [Future experiments](#future-experiments) specify matched controls, endpoints, thresholds and resource caps. The [director verdict](#research-director-verdict) ranks candidates and states what evidence would change the decision.
-- [Explain it to Dave](#explain-it-to-dave) walks through a repair, a game decision and what can plausibly fit on the target PC.
+- [Intuition and examples](#intuition-and-examples) covers a repair, a game decision and what can plausibly fit on the target PC.
 
 ---
 
