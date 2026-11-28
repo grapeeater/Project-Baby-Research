@@ -1,0 +1,118 @@
+{
+  "id": "PB-IV-role-skills-1",
+  "baseline": "067d400",
+  "dev": [
+    149,
+    317,
+    443
+  ],
+  "official": [
+    13001,
+    13109,
+    13249,
+    13381,
+    13513,
+    13633,
+    13751,
+    13873,
+    14009,
+    14143,
+    14281,
+    14407,
+    14537,
+    14669,
+    14813,
+    14939
+  ],
+  "methods": [
+    "baby",
+    "tree",
+    "options",
+    "conjunction",
+    "no_skills",
+    "blank"
+  ],
+  "controls": [
+    "tree",
+    "options"
+  ],
+  "knobs": {
+    "memory_bytes": 16000000,
+    "process_bytes": 512000000,
+    "decision_ms": 500,
+    "worker_s": 150,
+    "overall_minutes": 45,
+    "bootstrap": 10000,
+    "bootstrap_seed": 9821
+  },
+  "phases": [
+    [
+      "source",
+      "source",
+      120,
+      24,
+      null,
+      true
+    ],
+    [
+      "transfer",
+      "transfer",
+      24,
+      16,
+      "source",
+      false
+    ],
+    [
+      "composition",
+      "composition",
+      24,
+      26,
+      "source",
+      false
+    ],
+    [
+      "conventional",
+      "conventional",
+      24,
+      18,
+      "source",
+      false
+    ],
+    [
+      "retention_before",
+      "retention",
+      24,
+      18,
+      "source",
+      false
+    ],
+    [
+      "change",
+      "change",
+      32,
+      24,
+      "source",
+      true
+    ],
+    [
+      "retention_after",
+      "retention",
+      24,
+      18,
+      "change",
+      false
+    ]
+  ],
+  "design": "Paired deterministic worlds. Each arm learns only from its own primitive actions; resample complete worlds, reselect the stronger conventional control within each bootstrap draw. Frozen branches allow within-episode use of public actions and outcomes and prohibit persistent learning. Score=success minus actions/(2*episode budget), including failures. Flawless=success at reference minimum primitive actions. No partial credit for idle failures beyond the score's cost term.",
+  "advance": {
+    "required": [
+      "At least 90% completion and 80% flawless in each of compositional and novel marking transfer",
+      "Per-domain Baby minus strongest of tree and options: lower paired 95% bound at least +0.03 in score in BOTH transfer and composition, or lower bound of physical action saving >=10% in BOTH with lower success difference >=-0.02 in BOTH",
+      "Lower score bound versus the first exact-conjunction candidate strictly positive on novel marking transfer",
+      "At least 50% of composition tasks completed using two distinct learned procedures, each executed to completion with source evidence from independent training episodes",
+      "Mean of last eight change episodes >=90% completion and 80% flawless, paired familiar retention score lower bound after minus before >=-0.03",
+      "All caps, replay, checkpoint, independent oracle and prior-stage regressions pass. No automatic promotion."
+    ]
+  },
+  "limits": "Max 3 practice worlds with bounded corrections and one sealed 16-world comparison for this mechanism. No tuning on held-out outcomes. If blocked by supplied-state sufficiency or comparator parity, investigate a different learning bottleneck in a separate prespecified bounded experiment with disjoint fresh worlds; maximum one such extension this cycle. All raw checks and adverse results retained."
+}
