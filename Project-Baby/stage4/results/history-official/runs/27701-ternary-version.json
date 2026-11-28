@@ -1,0 +1,3719 @@
+{
+  "seed": 27701,
+  "family": "ternary",
+  "method": "version",
+  "boards": [
+    {
+      "queries": [
+        {
+          "word": [],
+          "bit": 0,
+          "cost": 1,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 42042
+          }
+        },
+        {
+          "word": [
+            0
+          ],
+          "bit": 1,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 21021
+          }
+        },
+        {
+          "word": [
+            1
+          ],
+          "bit": 0,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 9806
+          }
+        },
+        {
+          "word": [
+            2
+          ],
+          "bit": 1,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 4900
+          }
+        },
+        {
+          "word": [
+            0,
+            0
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 2177
+          }
+        },
+        {
+          "word": [
+            0,
+            1
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 1141
+          }
+        },
+        {
+          "word": [
+            0,
+            2
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 653
+          }
+        },
+        {
+          "word": [
+            1,
+            0
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 251
+          }
+        },
+        {
+          "word": [
+            1,
+            1
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 72
+          }
+        },
+        {
+          "word": [
+            1,
+            2
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 48
+          }
+        },
+        {
+          "word": [
+            0,
+            0,
+            0
+          ],
+          "bit": 0,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 16
+          }
+        },
+        {
+          "word": [
+            0,
+            1,
+            0
+          ],
+          "bit": 0,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 8
+          }
+        },
+        {
+          "word": [
+            1,
+            0,
+            0
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 4
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            0
+          ],
+          "bit": 0,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 2
+          }
+        }
+      ],
+      "cost": 41,
+      "report": {
+        "method": "version",
+        "queries": 14,
+        "cost": 41,
+        "states": null,
+        "counterexamples": 0,
+        "surviving": 1
+      },
+      "frozen_hash": "b3640a5ba885fd973ff7f9d95a47273ba09f1a63deaac271b4cb8c660a446ec3"
+    },
+    {
+      "queries": [
+        {
+          "word": [],
+          "bit": 0,
+          "cost": 1,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 42042
+          }
+        },
+        {
+          "word": [
+            0
+          ],
+          "bit": 1,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 21021
+          }
+        },
+        {
+          "word": [
+            1
+          ],
+          "bit": 1,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 9806
+          }
+        },
+        {
+          "word": [
+            2
+          ],
+          "bit": 0,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 4906
+          }
+        },
+        {
+          "word": [
+            0,
+            0
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 2177
+          }
+        },
+        {
+          "word": [
+            0,
+            1
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 1036
+          }
+        },
+        {
+          "word": [
+            0,
+            2
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 548
+          }
+        },
+        {
+          "word": [
+            1,
+            0,
+            2
+          ],
+          "bit": 0,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 311
+          }
+        },
+        {
+          "word": [
+            1,
+            0
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 132
+          }
+        },
+        {
+          "word": [
+            1,
+            1
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 72
+          }
+        },
+        {
+          "word": [
+            1,
+            2
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 24
+          }
+        },
+        {
+          "word": [
+            0,
+            0,
+            0
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 16
+          }
+        },
+        {
+          "word": [
+            0,
+            1,
+            0
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 8
+          }
+        },
+        {
+          "word": [
+            0,
+            2,
+            0
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 4
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            0
+          ],
+          "bit": 0,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 2
+          }
+        }
+      ],
+      "cost": 45,
+      "report": {
+        "method": "version",
+        "queries": 15,
+        "cost": 45,
+        "states": null,
+        "counterexamples": 0,
+        "surviving": 1
+      },
+      "frozen_hash": "ddc5e6ac65c05c6d339f567b401f42f3b35ab2df36d11259d2db82e505bab39c"
+    },
+    {
+      "queries": [
+        {
+          "word": [],
+          "bit": 1,
+          "cost": 1,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 42042
+          }
+        },
+        {
+          "word": [
+            0
+          ],
+          "bit": 1,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 21021
+          }
+        },
+        {
+          "word": [
+            1
+          ],
+          "bit": 1,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 11215
+          }
+        },
+        {
+          "word": [
+            2
+          ],
+          "bit": 1,
+          "cost": 2,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 6315
+          }
+        },
+        {
+          "word": [
+            0,
+            0
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 3592
+          }
+        },
+        {
+          "word": [
+            1,
+            1
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 2620
+          }
+        },
+        {
+          "word": [
+            2,
+            2
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 1810
+          }
+        },
+        {
+          "word": [
+            0,
+            2
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 675
+          }
+        },
+        {
+          "word": [
+            1,
+            2
+          ],
+          "bit": 0,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 405
+          }
+        },
+        {
+          "word": [
+            1,
+            0
+          ],
+          "bit": 1,
+          "cost": 3,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 162
+          }
+        },
+        {
+          "word": [
+            1,
+            0,
+            2
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 108
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            2
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 54
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            0
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 27
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            1
+          ],
+          "bit": 1,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 18
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            2
+          ],
+          "bit": 0,
+          "cost": 4,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 12
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "bit": 1,
+          "cost": 5,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 4
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "bit": 1,
+          "cost": 5,
+          "decision": {
+            "mode": "entropy_per_cost",
+            "survivors": 2
+          }
+        }
+      ],
+      "cost": 55,
+      "report": {
+        "method": "version",
+        "queries": 17,
+        "cost": 55,
+        "states": null,
+        "counterexamples": 0,
+        "surviving": 1
+      },
+      "frozen_hash": "7d04b68aaffeb3cae6383102075ad5a64eb63deef8f4bdd7760def4c4725ca1f"
+    }
+  ],
+  "predictions": [
+    {
+      "i": 0,
+      "board": 0,
+      "word": [
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 0,
+      "board": 1,
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 0,
+      "board": 2,
+      "word": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 1,
+      "board": 0,
+      "word": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 1,
+      "board": 1,
+      "word": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 1,
+      "board": 2,
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 2,
+      "board": 0,
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 2,
+      "board": 1,
+      "word": [
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 2,
+      "board": 2,
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 3,
+      "board": 0,
+      "word": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 3,
+      "board": 1,
+      "word": [
+        2,
+        2,
+        2,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 3,
+      "board": 2,
+      "word": [
+        0,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 4,
+      "board": 0,
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 4,
+      "board": 1,
+      "word": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 4,
+      "board": 2,
+      "word": [
+        0,
+        0,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 5,
+      "board": 0,
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 5,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 5,
+      "board": 2,
+      "word": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 6,
+      "board": 0,
+      "word": [
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 6,
+      "board": 1,
+      "word": [
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 6,
+      "board": 2,
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 7,
+      "board": 0,
+      "word": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 7,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 7,
+      "board": 2,
+      "word": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 8,
+      "board": 0,
+      "word": [
+        2,
+        2,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 8,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 8,
+      "board": 2,
+      "word": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 9,
+      "board": 0,
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 9,
+      "board": 1,
+      "word": [
+        0,
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 9,
+      "board": 2,
+      "word": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 10,
+      "board": 0,
+      "word": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 10,
+      "board": 1,
+      "word": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 10,
+      "board": 2,
+      "word": [
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 11,
+      "board": 0,
+      "word": [
+        2,
+        2,
+        2,
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 11,
+      "board": 1,
+      "word": [
+        0,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 11,
+      "board": 2,
+      "word": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 12,
+      "board": 0,
+      "word": [
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 12,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 12,
+      "board": 2,
+      "word": [
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 13,
+      "board": 0,
+      "word": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 13,
+      "board": 1,
+      "word": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 13,
+      "board": 2,
+      "word": [
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 14,
+      "board": 0,
+      "word": [
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 14,
+      "board": 1,
+      "word": [
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 14,
+      "board": 2,
+      "word": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 15,
+      "board": 0,
+      "word": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 15,
+      "board": 1,
+      "word": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 15,
+      "board": 2,
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 16,
+      "board": 0,
+      "word": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 16,
+      "board": 1,
+      "word": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 16,
+      "board": 2,
+      "word": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 17,
+      "board": 0,
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 17,
+      "board": 1,
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 17,
+      "board": 2,
+      "word": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 18,
+      "board": 0,
+      "word": [
+        0,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 18,
+      "board": 1,
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 18,
+      "board": 2,
+      "word": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 19,
+      "board": 0,
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 19,
+      "board": 1,
+      "word": [
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 19,
+      "board": 2,
+      "word": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 20,
+      "board": 0,
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 20,
+      "board": 1,
+      "word": [
+        0,
+        2,
+        2,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 20,
+      "board": 2,
+      "word": [
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 21,
+      "board": 0,
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 21,
+      "board": 1,
+      "word": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 21,
+      "board": 2,
+      "word": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 22,
+      "board": 0,
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 22,
+      "board": 1,
+      "word": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 22,
+      "board": 2,
+      "word": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 23,
+      "board": 0,
+      "word": [
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 23,
+      "board": 1,
+      "word": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 23,
+      "board": 2,
+      "word": [
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 24,
+      "board": 0,
+      "word": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 24,
+      "board": 1,
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 24,
+      "board": 2,
+      "word": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 25,
+      "board": 0,
+      "word": [
+        2,
+        1,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 25,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 25,
+      "board": 2,
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 26,
+      "board": 0,
+      "word": [
+        1,
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 26,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        2,
+        2,
+        1,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 26,
+      "board": 2,
+      "word": [
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 27,
+      "board": 0,
+      "word": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 27,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 27,
+      "board": 2,
+      "word": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 28,
+      "board": 0,
+      "word": [
+        1,
+        2,
+        2,
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 28,
+      "board": 1,
+      "word": [
+        1,
+        0,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 28,
+      "board": 2,
+      "word": [
+        0,
+        2,
+        2,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 29,
+      "board": 0,
+      "word": [
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 29,
+      "board": 1,
+      "word": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 29,
+      "board": 2,
+      "word": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 30,
+      "board": 0,
+      "word": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 30,
+      "board": 1,
+      "word": [
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 30,
+      "board": 2,
+      "word": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 31,
+      "board": 0,
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 31,
+      "board": 1,
+      "word": [
+        2,
+        1,
+        2,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 31,
+      "board": 2,
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 32,
+      "board": 0,
+      "word": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 32,
+      "board": 1,
+      "word": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 32,
+      "board": 2,
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 33,
+      "board": 0,
+      "word": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 33,
+      "board": 1,
+      "word": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 33,
+      "board": 2,
+      "word": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 34,
+      "board": 0,
+      "word": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 34,
+      "board": 1,
+      "word": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 34,
+      "board": 2,
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 35,
+      "board": 0,
+      "word": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 35,
+      "board": 1,
+      "word": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 35,
+      "board": 2,
+      "word": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 36,
+      "board": 0,
+      "word": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 36,
+      "board": 1,
+      "word": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 36,
+      "board": 2,
+      "word": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 37,
+      "board": 0,
+      "word": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 37,
+      "board": 1,
+      "word": [
+        0,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 37,
+      "board": 2,
+      "word": [
+        2,
+        2,
+        0,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 38,
+      "board": 0,
+      "word": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 38,
+      "board": 1,
+      "word": [
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 38,
+      "board": 2,
+      "word": [
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 39,
+      "board": 0,
+      "word": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 39,
+      "board": 1,
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 39,
+      "board": 2,
+      "word": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 40,
+      "board": 0,
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 40,
+      "board": 1,
+      "word": [
+        0,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 40,
+      "board": 2,
+      "word": [
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 41,
+      "board": 0,
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 41,
+      "board": 1,
+      "word": [
+        1,
+        2,
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 41,
+      "board": 2,
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 42,
+      "board": 0,
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 42,
+      "board": 1,
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 42,
+      "board": 2,
+      "word": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 43,
+      "board": 0,
+      "word": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 43,
+      "board": 1,
+      "word": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 43,
+      "board": 2,
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 44,
+      "board": 0,
+      "word": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 44,
+      "board": 1,
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 44,
+      "board": 2,
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 45,
+      "board": 0,
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 45,
+      "board": 1,
+      "word": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 45,
+      "board": 2,
+      "word": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 46,
+      "board": 0,
+      "word": [
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 46,
+      "board": 1,
+      "word": [
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 46,
+      "board": 2,
+      "word": [
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 47,
+      "board": 0,
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "predicted": 0,
+      "actual": 0
+    },
+    {
+      "i": 47,
+      "board": 1,
+      "word": [
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "predicted": 1,
+      "actual": 1
+    },
+    {
+      "i": 47,
+      "board": 2,
+      "word": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "predicted": 1,
+      "actual": 1
+    }
+  ],
+  "goals": [
+    {
+      "i": 0,
+      "indices": [
+        0,
+        1
+      ],
+      "targets": [
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        0
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.34315618331470377,
+      "used_fallback": true
+    },
+    {
+      "i": 1,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        0
+      ],
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.19723605324662127,
+      "used_fallback": true
+    },
+    {
+      "i": 2,
+      "indices": [
+        0,
+        2
+      ],
+      "targets": [
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        0
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.21796565389696168,
+      "used_fallback": true
+    },
+    {
+      "i": 3,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        0,
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        1
+      ],
+      "actual": [
+        0,
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.55675236256478,
+      "used_fallback": true
+    },
+    {
+      "i": 4,
+      "indices": [
+        0,
+        2
+      ],
+      "targets": [
+        1,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.16664973071842293,
+      "used_fallback": true
+    },
+    {
+      "i": 5,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        1,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        1,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.14592013006808252,
+      "used_fallback": true
+    },
+    {
+      "i": 6,
+      "indices": [
+        1,
+        2
+      ],
+      "targets": [
+        0,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        2,
+        2
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.020729600650340414,
+      "used_fallback": true
+    },
+    {
+      "i": 7,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        0,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        2
+      ],
+      "actual": [
+        1,
+        0,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.020729600650340414,
+      "used_fallback": true
+    },
+    {
+      "i": 8,
+      "indices": [
+        0,
+        1
+      ],
+      "targets": [
+        0,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.55675236256478,
+      "used_fallback": true
+    },
+    {
+      "i": 9,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        0,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        2,
+        2
+      ],
+      "actual": [
+        1,
+        0,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.020729600650340414,
+      "used_fallback": true
+    },
+    {
+      "i": 10,
+      "indices": [
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        0
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.7539884158114013,
+      "used_fallback": true
+    },
+    {
+      "i": 11,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        0,
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        1
+      ],
+      "actual": [
+        0,
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.55675236256478,
+      "used_fallback": true
+    },
+    {
+      "i": 12,
+      "indices": [
+        0,
+        1
+      ],
+      "targets": [
+        1,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        2
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.04145920130068083,
+      "used_fallback": true
+    },
+    {
+      "i": 13,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        0,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        2
+      ],
+      "actual": [
+        1,
+        0,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.020729600650340414,
+      "used_fallback": true
+    },
+    {
+      "i": 14,
+      "indices": [
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.14592013006808252,
+      "used_fallback": true
+    },
+    {
+      "i": 15,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        0,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        2,
+        2
+      ],
+      "actual": [
+        1,
+        0,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.020729600650340414,
+      "used_fallback": true
+    },
+    {
+      "i": 16,
+      "indices": [
+        0,
+        2
+      ],
+      "targets": [
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        0
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.21796565389696168,
+      "used_fallback": true
+    },
+    {
+      "i": 17,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        1,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        1,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.14592013006808252,
+      "used_fallback": true
+    },
+    {
+      "i": 18,
+      "indices": [
+        0,
+        2
+      ],
+      "targets": [
+        1,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "success": true,
+      "optimal": 2,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.16664973071842293,
+      "used_fallback": true
+    },
+    {
+      "i": 19,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        0
+      ],
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.19723605324662127,
+      "used_fallback": true
+    },
+    {
+      "i": 20,
+      "indices": [
+        0,
+        1
+      ],
+      "targets": [
+        1,
+        0
+      ],
+      "limit": 8,
+      "word": [
+        2
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.04145920130068083,
+      "used_fallback": true
+    },
+    {
+      "i": 21,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        1,
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        0
+      ],
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.19723605324662127,
+      "used_fallback": true
+    },
+    {
+      "i": 22,
+      "indices": [
+        0,
+        1
+      ],
+      "targets": [
+        0,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.55675236256478,
+      "used_fallback": true
+    },
+    {
+      "i": 23,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "targets": [
+        0,
+        1,
+        1
+      ],
+      "limit": 8,
+      "word": [
+        1
+      ],
+      "actual": [
+        0,
+        1,
+        1
+      ],
+      "success": true,
+      "optimal": 1,
+      "shortest": true,
+      "strict_joint": false,
+      "random_success": 0.55675236256478,
+      "used_fallback": true
+    }
+  ],
+  "aliases": [
+    {
+      "board": 0,
+      "u": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "v": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "suffix": [
+        0
+      ],
+      "left": 0,
+      "right": 1,
+      "want_left": 0,
+      "want_right": 1,
+      "out_of_menu": true,
+      "wholly_novel": true,
+      "correct": true
+    },
+    {
+      "board": 1,
+      "u": [
+        0
+      ],
+      "v": [
+        1
+      ],
+      "suffix": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "left": 1,
+      "right": 0,
+      "want_left": 1,
+      "want_right": 0,
+      "out_of_menu": true,
+      "wholly_novel": true,
+      "correct": true
+    },
+    {
+      "board": 2,
+      "u": [
+        0
+      ],
+      "v": [
+        1
+      ],
+      "suffix": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "left": 0,
+      "right": 1,
+      "want_left": 0,
+      "want_right": 1,
+      "out_of_menu": true,
+      "wholly_novel": true,
+      "correct": true
+    }
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "joint": 1.0,
+    "shortest": 1.0,
+    "cost": 47.0,
+    "alias": 1.0,
+    "strict_goals": 0,
+    "distinct_goals": 13,
+    "submitted_presses": 32,
+    "submitted_lamp_reads": 60,
+    "unique_query_count": 46
+  },
+  "resources": {
+    "peak_learned_bytes": 5824771,
+    "process_peak_bytes": 48431104,
+    "bank_bytes": 5650696,
+    "train_ns": 410614300,
+    "inference_ns": 549900,
+    "peak_ns": 212922900,
+    "checkpoint_bytes": 547,
+    "cpu_s": 0.421875,
+    "wall_s": 0.43700000003445894
+  }
+}

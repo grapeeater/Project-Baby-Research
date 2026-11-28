@@ -1,0 +1,4138 @@
+{
+  "rates": {
+    "baby": {
+      "source": {
+        "success": 1.0,
+        "flawless": 0.8944444444444445,
+        "score": 0.9138310185185184,
+        "used": 4.136111111111111,
+        "optimal": 3.75,
+        "composed": 0.19166666666666665,
+        "n": 360,
+        "steps": 1489,
+        "successes": 360,
+        "procedure_actions": 1173,
+        "expansions": 6891,
+        "decision_ns": 28872300,
+        "update_ns": 5047900,
+        "first_skill_mean": 7.0,
+        "worlds_with_skill": 3,
+        "distinct_solo_scripts_mean": 19.0
+      },
+      "source_first8": {
+        "success": 1.0,
+        "flawless": 0.16666666666666666,
+        "score": 0.8359375,
+        "used": 7.875,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 189,
+        "successes": 24,
+        "procedure_actions": 7,
+        "expansions": 1230,
+        "decision_ns": 6571100,
+        "update_ns": 712100
+      },
+      "source_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.921875,
+        "used": 3.75,
+        "optimal": 3.75,
+        "composed": 0.25,
+        "n": 24,
+        "steps": 90,
+        "successes": 24,
+        "procedure_actions": 90,
+        "expansions": 360,
+        "decision_ns": 720200,
+        "update_ns": 287300
+      },
+      "transfer": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.90625,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 1728,
+        "decision_ns": 28771400,
+        "update_ns": 311400
+      },
+      "composition": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.8125,
+        "used": 9.75,
+        "optimal": 9.75,
+        "composed": 1.0,
+        "n": 72,
+        "steps": 702,
+        "successes": 72,
+        "procedure_actions": 702,
+        "expansions": 2808,
+        "decision_ns": 5054900,
+        "update_ns": 871200
+      },
+      "conventional": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 216,
+        "expansions": 864,
+        "decision_ns": 1514800,
+        "update_ns": 239300
+      },
+      "retention_before": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 216,
+        "expansions": 864,
+        "decision_ns": 2002500,
+        "update_ns": 271400
+      },
+      "change": {
+        "success": 1.0,
+        "flawless": 0.90625,
+        "score": 0.9346788194444443,
+        "used": 3.1354166666666665,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 96,
+        "steps": 301,
+        "successes": 96,
+        "procedure_actions": 280,
+        "expansions": 1279,
+        "decision_ns": 3734500,
+        "update_ns": 1074300
+      },
+      "change_first8": {
+        "success": 1.0,
+        "flawless": 0.625,
+        "score": 0.9262152777777777,
+        "used": 3.5416666666666665,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 85,
+        "successes": 24,
+        "procedure_actions": 64,
+        "expansions": 415,
+        "decision_ns": 1798600,
+        "update_ns": 308600
+      },
+      "change_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9375,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 72,
+        "successes": 24,
+        "procedure_actions": 72,
+        "expansions": 288,
+        "decision_ns": 639600,
+        "update_ns": 251200
+      },
+      "retention_after": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 216,
+        "expansions": 864,
+        "decision_ns": 1673400,
+        "update_ns": 269600
+      }
+    },
+    "tree": {
+      "source": {
+        "success": 1.0,
+        "flawless": 0.8944444444444445,
+        "score": 0.9144097222222222,
+        "used": 4.108333333333333,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 360,
+        "steps": 1479,
+        "successes": 360,
+        "procedure_actions": 0,
+        "expansions": 5702,
+        "decision_ns": 20280800,
+        "update_ns": 6085800,
+        "first_skill_mean": null,
+        "worlds_with_skill": 0,
+        "distinct_solo_scripts_mean": 19.0
+      },
+      "source_first8": {
+        "success": 1.0,
+        "flawless": 0.125,
+        "score": 0.8420138888888888,
+        "used": 7.583333333333333,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 182,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 578,
+        "decision_ns": 4855400,
+        "update_ns": 1699400
+      },
+      "source_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.921875,
+        "used": 3.75,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 90,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 360,
+        "decision_ns": 503900,
+        "update_ns": 246400
+      },
+      "transfer": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.90625,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 14090300,
+        "update_ns": 365600
+      },
+      "composition": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.8125,
+        "used": 9.75,
+        "optimal": 9.75,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 702,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 2808,
+        "decision_ns": 4152200,
+        "update_ns": 838500
+      },
+      "conventional": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1316500,
+        "update_ns": 254600
+      },
+      "retention_before": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1343800,
+        "update_ns": 269600
+      },
+      "change": {
+        "success": 1.0,
+        "flawless": 0.90625,
+        "score": 0.9342447916666666,
+        "used": 3.15625,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 96,
+        "steps": 303,
+        "successes": 96,
+        "procedure_actions": 0,
+        "expansions": 1189,
+        "decision_ns": 2969700,
+        "update_ns": 1007200
+      },
+      "change_first8": {
+        "success": 1.0,
+        "flawless": 0.625,
+        "score": 0.9244791666666666,
+        "used": 3.625,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 87,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 325,
+        "decision_ns": 1637400,
+        "update_ns": 354000
+      },
+      "change_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9375,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 72,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 288,
+        "decision_ns": 423800,
+        "update_ns": 219100
+      },
+      "retention_after": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1435000,
+        "update_ns": 285600
+      }
+    },
+    "options": {
+      "source": {
+        "success": 1.0,
+        "flawless": 0.8944444444444445,
+        "score": 0.9144097222222222,
+        "used": 4.108333333333333,
+        "optimal": 3.75,
+        "composed": 0.19166666666666665,
+        "n": 360,
+        "steps": 1479,
+        "successes": 360,
+        "procedure_actions": 1191,
+        "expansions": 6747,
+        "decision_ns": 23582200,
+        "update_ns": 5227700,
+        "first_skill_mean": 7.0,
+        "worlds_with_skill": 3,
+        "distinct_solo_scripts_mean": 19.0
+      },
+      "source_first8": {
+        "success": 1.0,
+        "flawless": 0.125,
+        "score": 0.8420138888888888,
+        "used": 7.583333333333333,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 182,
+        "successes": 24,
+        "procedure_actions": 17,
+        "expansions": 1158,
+        "decision_ns": 5590300,
+        "update_ns": 753200
+      },
+      "source_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.921875,
+        "used": 3.75,
+        "optimal": 3.75,
+        "composed": 0.25,
+        "n": 24,
+        "steps": 90,
+        "successes": 24,
+        "procedure_actions": 90,
+        "expansions": 360,
+        "decision_ns": 678100,
+        "update_ns": 268100
+      },
+      "transfer": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.90625,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 36,
+        "expansions": 1584,
+        "decision_ns": 12836100,
+        "update_ns": 277600
+      },
+      "composition": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.8125,
+        "used": 9.75,
+        "optimal": 9.75,
+        "composed": 1.0,
+        "n": 72,
+        "steps": 702,
+        "successes": 72,
+        "procedure_actions": 702,
+        "expansions": 2808,
+        "decision_ns": 4522100,
+        "update_ns": 785100
+      },
+      "conventional": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 216,
+        "expansions": 864,
+        "decision_ns": 2925300,
+        "update_ns": 269100
+      },
+      "retention_before": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 216,
+        "expansions": 864,
+        "decision_ns": 1630200,
+        "update_ns": 262900
+      },
+      "change": {
+        "success": 1.0,
+        "flawless": 0.90625,
+        "score": 0.9342447916666666,
+        "used": 3.15625,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 96,
+        "steps": 303,
+        "successes": 96,
+        "procedure_actions": 280,
+        "expansions": 1295,
+        "decision_ns": 2881300,
+        "update_ns": 967700
+      },
+      "change_first8": {
+        "success": 1.0,
+        "flawless": 0.625,
+        "score": 0.9244791666666666,
+        "used": 3.625,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 87,
+        "successes": 24,
+        "procedure_actions": 64,
+        "expansions": 431,
+        "decision_ns": 1390800,
+        "update_ns": 336600
+      },
+      "change_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9375,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 72,
+        "successes": 24,
+        "procedure_actions": 72,
+        "expansions": 288,
+        "decision_ns": 453000,
+        "update_ns": 187300
+      },
+      "retention_after": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 216,
+        "expansions": 864,
+        "decision_ns": 1647200,
+        "update_ns": 303900
+      }
+    },
+    "conjunction": {
+      "source": {
+        "success": 1.0,
+        "flawless": 0.8555555555555555,
+        "score": 0.9060185185185184,
+        "used": 4.511111111111111,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 360,
+        "steps": 1624,
+        "successes": 360,
+        "procedure_actions": 0,
+        "expansions": 6052,
+        "decision_ns": 8940200,
+        "update_ns": 4582200,
+        "first_skill_mean": null,
+        "worlds_with_skill": 0,
+        "distinct_solo_scripts_mean": 19.0
+      },
+      "source_first8": {
+        "success": 1.0,
+        "flawless": 0.0,
+        "score": 0.806423611111111,
+        "used": 9.291666666666666,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 223,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 680,
+        "decision_ns": 1235700,
+        "update_ns": 688600
+      },
+      "source_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.921875,
+        "used": 3.75,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 90,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 360,
+        "decision_ns": 562000,
+        "update_ns": 273200
+      },
+      "transfer": {
+        "success": 1.0,
+        "flawless": 0.08333333333333333,
+        "score": 0.765625,
+        "used": 7.5,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 540,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 1620,
+        "decision_ns": 2320600,
+        "update_ns": 670700
+      },
+      "composition": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.8125,
+        "used": 9.75,
+        "optimal": 9.75,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 702,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 2808,
+        "decision_ns": 3845300,
+        "update_ns": 856300
+      },
+      "conventional": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1406600,
+        "update_ns": 345800
+      },
+      "retention_before": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1304400,
+        "update_ns": 258300
+      },
+      "change": {
+        "success": 1.0,
+        "flawless": 0.90625,
+        "score": 0.9342447916666666,
+        "used": 3.15625,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 96,
+        "steps": 303,
+        "successes": 96,
+        "procedure_actions": 0,
+        "expansions": 1191,
+        "decision_ns": 1972700,
+        "update_ns": 1002300
+      },
+      "change_first8": {
+        "success": 1.0,
+        "flawless": 0.625,
+        "score": 0.9244791666666666,
+        "used": 3.625,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 87,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 327,
+        "decision_ns": 587000,
+        "update_ns": 309300
+      },
+      "change_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9375,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 72,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 288,
+        "decision_ns": 445700,
+        "update_ns": 226800
+      },
+      "retention_after": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1196400,
+        "update_ns": 241000
+      }
+    },
+    "no_skills": {
+      "source": {
+        "success": 1.0,
+        "flawless": 0.8944444444444445,
+        "score": 0.9138310185185184,
+        "used": 4.136111111111111,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 360,
+        "steps": 1489,
+        "successes": 360,
+        "procedure_actions": 0,
+        "expansions": 5715,
+        "decision_ns": 24572000,
+        "update_ns": 4850000,
+        "first_skill_mean": null,
+        "worlds_with_skill": 0,
+        "distinct_solo_scripts_mean": 19.0
+      },
+      "source_first8": {
+        "success": 1.0,
+        "flawless": 0.16666666666666666,
+        "score": 0.8359375,
+        "used": 7.875,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 189,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 586,
+        "decision_ns": 6183700,
+        "update_ns": 616400
+      },
+      "source_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.921875,
+        "used": 3.75,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 90,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 360,
+        "decision_ns": 490700,
+        "update_ns": 239500
+      },
+      "transfer": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.90625,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 26810000,
+        "update_ns": 322000
+      },
+      "composition": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.8125,
+        "used": 9.75,
+        "optimal": 9.75,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 702,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 2808,
+        "decision_ns": 4389500,
+        "update_ns": 920700
+      },
+      "conventional": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1375800,
+        "update_ns": 253700
+      },
+      "retention_before": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1277300,
+        "update_ns": 248300
+      },
+      "change": {
+        "success": 1.0,
+        "flawless": 0.90625,
+        "score": 0.9346788194444443,
+        "used": 3.1354166666666665,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 96,
+        "steps": 301,
+        "successes": 96,
+        "procedure_actions": 0,
+        "expansions": 1185,
+        "decision_ns": 2905700,
+        "update_ns": 937200
+      },
+      "change_first8": {
+        "success": 1.0,
+        "flawless": 0.625,
+        "score": 0.9262152777777777,
+        "used": 3.5416666666666665,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 85,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 321,
+        "decision_ns": 1668000,
+        "update_ns": 298400
+      },
+      "change_last8": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9375,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 72,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 288,
+        "decision_ns": 432200,
+        "update_ns": 206000
+      },
+      "retention_after": {
+        "success": 1.0,
+        "flawless": 1.0,
+        "score": 0.9166666666666666,
+        "used": 3.0,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 216,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 864,
+        "decision_ns": 1425300,
+        "update_ns": 282100
+      }
+    },
+    "blank": {
+      "source": {
+        "success": 0.9972222222222222,
+        "flawless": 0.016666666666666666,
+        "score": 0.7853587962962963,
+        "used": 10.169444444444444,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 360,
+        "steps": 3661,
+        "successes": 359,
+        "procedure_actions": 0,
+        "expansions": 10928,
+        "decision_ns": 15368300,
+        "update_ns": 4955200,
+        "first_skill_mean": null,
+        "worlds_with_skill": 0,
+        "distinct_solo_scripts_mean": 19.0
+      },
+      "source_first8": {
+        "success": 1.0,
+        "flawless": 0.0,
+        "score": 0.7907986111111112,
+        "used": 10.041666666666666,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 241,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 722,
+        "decision_ns": 1046900,
+        "update_ns": 360300
+      },
+      "source_last8": {
+        "success": 1.0,
+        "flawless": 0.041666666666666664,
+        "score": 0.7899305555555555,
+        "used": 10.083333333333334,
+        "optimal": 3.75,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 242,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 729,
+        "decision_ns": 910900,
+        "update_ns": 307000
+      },
+      "transfer": {
+        "success": 1.0,
+        "flawless": 0.08333333333333333,
+        "score": 0.765625,
+        "used": 7.5,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 540,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 1620,
+        "decision_ns": 2197500,
+        "update_ns": 644000
+      },
+      "composition": {
+        "success": 0.25,
+        "flawless": 0.0,
+        "score": -0.2417200854700855,
+        "used": 25.569444444444443,
+        "optimal": 9.75,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 1841,
+        "successes": 18,
+        "procedure_actions": 0,
+        "expansions": 5379,
+        "decision_ns": 7893000,
+        "update_ns": 2405200
+      },
+      "conventional": {
+        "success": 1.0,
+        "flawless": 0.0,
+        "score": 0.800925925925926,
+        "used": 7.166666666666667,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 516,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 1596,
+        "decision_ns": 1953000,
+        "update_ns": 588900
+      },
+      "retention_before": {
+        "success": 1.0,
+        "flawless": 0.041666666666666664,
+        "score": 0.7908950617283951,
+        "used": 7.527777777777779,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 542,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 1612,
+        "decision_ns": 1914500,
+        "update_ns": 578700
+      },
+      "change": {
+        "success": 1.0,
+        "flawless": 0.0,
+        "score": 0.8628472222222223,
+        "used": 6.583333333333333,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 96,
+        "steps": 632,
+        "successes": 96,
+        "procedure_actions": 0,
+        "expansions": 2023,
+        "decision_ns": 2407100,
+        "update_ns": 779800
+      },
+      "change_first8": {
+        "success": 1.0,
+        "flawless": 0.0,
+        "score": 0.8619791666666666,
+        "used": 6.625,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 159,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 506,
+        "decision_ns": 655700,
+        "update_ns": 208500
+      },
+      "change_last8": {
+        "success": 1.0,
+        "flawless": 0.0,
+        "score": 0.8611111111111112,
+        "used": 6.666666666666667,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 24,
+        "steps": 160,
+        "successes": 24,
+        "procedure_actions": 0,
+        "expansions": 511,
+        "decision_ns": 590100,
+        "update_ns": 191100
+      },
+      "retention_after": {
+        "success": 1.0,
+        "flawless": 0.041666666666666664,
+        "score": 0.7908950617283951,
+        "used": 7.527777777777779,
+        "optimal": 3.0,
+        "composed": 0.0,
+        "n": 72,
+        "steps": 542,
+        "successes": 72,
+        "procedure_actions": 0,
+        "expansions": 1612,
+        "decision_ns": 6263600,
+        "update_ns": 1338800
+      }
+    }
+  },
+  "worlds": [
+    {
+      "seed": 149,
+      "method": "baby",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.9,
+      "score": 0.9137152777777777,
+      "used": 4.141666666666667,
+      "optimal": 3.75,
+      "steps": 497,
+      "successes": 120,
+      "composed": 0.2,
+      "procedure_actions": 390,
+      "expansions": 2232,
+      "unknown": 14,
+      "decision_ns": 8033300,
+      "update_ns": 1546000
+    },
+    {
+      "seed": 149,
+      "method": "baby",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 576,
+      "unknown": 0,
+      "decision_ns": 8109900,
+      "update_ns": 90200
+    },
+    {
+      "seed": 149,
+      "method": "baby",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 1.0,
+      "procedure_actions": 234,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1381200,
+      "update_ns": 240700
+    },
+    {
+      "seed": 149,
+      "method": "baby",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 463000,
+      "update_ns": 74100
+    },
+    {
+      "seed": 149,
+      "method": "baby",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 500800,
+      "update_ns": 81600
+    },
+    {
+      "seed": 149,
+      "method": "baby",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.9342447916666666,
+      "used": 3.15625,
+      "optimal": 3.0,
+      "steps": 101,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 93,
+      "expansions": 408,
+      "unknown": 0,
+      "decision_ns": 1127200,
+      "update_ns": 302300
+    },
+    {
+      "seed": 149,
+      "method": "baby",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 429900,
+      "update_ns": 71800
+    },
+    {
+      "seed": 149,
+      "method": "tree",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.914236111111111,
+      "used": 4.116666666666666,
+      "optimal": 3.75,
+      "steps": 494,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1903,
+      "unknown": 12,
+      "decision_ns": 6890500,
+      "update_ns": 2722600
+    },
+    {
+      "seed": 149,
+      "method": "tree",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 3928800,
+      "update_ns": 90500
+    },
+    {
+      "seed": 149,
+      "method": "tree",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1134900,
+      "update_ns": 240400
+    },
+    {
+      "seed": 149,
+      "method": "tree",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 419500,
+      "update_ns": 81500
+    },
+    {
+      "seed": 149,
+      "method": "tree",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 405200,
+      "update_ns": 77800
+    },
+    {
+      "seed": 149,
+      "method": "tree",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.93359375,
+      "used": 3.1875,
+      "optimal": 3.0,
+      "steps": 102,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 398,
+      "unknown": 0,
+      "decision_ns": 1220600,
+      "update_ns": 353900
+    },
+    {
+      "seed": 149,
+      "method": "tree",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 453500,
+      "update_ns": 92600
+    },
+    {
+      "seed": 149,
+      "method": "options",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.914236111111111,
+      "used": 4.116666666666666,
+      "optimal": 3.75,
+      "steps": 494,
+      "successes": 120,
+      "composed": 0.2,
+      "procedure_actions": 396,
+      "expansions": 2215,
+      "unknown": 12,
+      "decision_ns": 9288700,
+      "update_ns": 2031500
+    },
+    {
+      "seed": 149,
+      "method": "options",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 18,
+      "expansions": 504,
+      "unknown": 0,
+      "decision_ns": 5325200,
+      "update_ns": 108900
+    },
+    {
+      "seed": 149,
+      "method": "options",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 1.0,
+      "procedure_actions": 234,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1711200,
+      "update_ns": 300100
+    },
+    {
+      "seed": 149,
+      "method": "options",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 1915900,
+      "update_ns": 103200
+    },
+    {
+      "seed": 149,
+      "method": "options",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 586100,
+      "update_ns": 93600
+    },
+    {
+      "seed": 149,
+      "method": "options",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.93359375,
+      "used": 3.1875,
+      "optimal": 3.0,
+      "steps": 102,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 93,
+      "expansions": 410,
+      "unknown": 0,
+      "decision_ns": 1007900,
+      "update_ns": 346800
+    },
+    {
+      "seed": 149,
+      "method": "options",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 568900,
+      "update_ns": 129700
+    },
+    {
+      "seed": 149,
+      "method": "conjunction",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8416666666666667,
+      "score": 0.90625,
+      "used": 4.5,
+      "optimal": 3.75,
+      "steps": 540,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 2016,
+      "unknown": 75,
+      "decision_ns": 3217100,
+      "update_ns": 1678200
+    },
+    {
+      "seed": 149,
+      "method": "conjunction",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.25,
+      "score": 0.765625,
+      "used": 7.5,
+      "optimal": 3.0,
+      "steps": 180,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 540,
+      "unknown": 180,
+      "decision_ns": 799900,
+      "update_ns": 229700
+    },
+    {
+      "seed": 149,
+      "method": "conjunction",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1144600,
+      "update_ns": 280300
+    },
+    {
+      "seed": 149,
+      "method": "conjunction",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 424000,
+      "update_ns": 94500
+    },
+    {
+      "seed": 149,
+      "method": "conjunction",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 360200,
+      "update_ns": 72400
+    },
+    {
+      "seed": 149,
+      "method": "conjunction",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.93359375,
+      "used": 3.1875,
+      "optimal": 3.0,
+      "steps": 102,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 399,
+      "unknown": 0,
+      "decision_ns": 499800,
+      "update_ns": 259400
+    },
+    {
+      "seed": 149,
+      "method": "conjunction",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 376900,
+      "update_ns": 76300
+    },
+    {
+      "seed": 149,
+      "method": "no_skills",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.9,
+      "score": 0.9137152777777777,
+      "used": 4.141666666666667,
+      "optimal": 3.75,
+      "steps": 497,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1908,
+      "unknown": 14,
+      "decision_ns": 6977200,
+      "update_ns": 1373100
+    },
+    {
+      "seed": 149,
+      "method": "no_skills",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 7635900,
+      "update_ns": 95100
+    },
+    {
+      "seed": 149,
+      "method": "no_skills",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1256500,
+      "update_ns": 255900
+    },
+    {
+      "seed": 149,
+      "method": "no_skills",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 373400,
+      "update_ns": 73900
+    },
+    {
+      "seed": 149,
+      "method": "no_skills",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 355800,
+      "update_ns": 68400
+    },
+    {
+      "seed": 149,
+      "method": "no_skills",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.9342447916666666,
+      "used": 3.15625,
+      "optimal": 3.0,
+      "steps": 101,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 396,
+      "unknown": 0,
+      "decision_ns": 1084800,
+      "update_ns": 331700
+    },
+    {
+      "seed": 149,
+      "method": "no_skills",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 447000,
+      "update_ns": 88600
+    },
+    {
+      "seed": 149,
+      "method": "blank",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.7909722222222223,
+      "used": 10.033333333333333,
+      "optimal": 3.75,
+      "steps": 1204,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 3619,
+      "unknown": 1204,
+      "decision_ns": 4333300,
+      "update_ns": 1416600
+    },
+    {
+      "seed": 149,
+      "method": "blank",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.25,
+      "score": 0.765625,
+      "used": 7.5,
+      "optimal": 3.0,
+      "steps": 180,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 540,
+      "unknown": 180,
+      "decision_ns": 584700,
+      "update_ns": 178100
+    },
+    {
+      "seed": 149,
+      "method": "blank",
+      "phase": "composition",
+      "n": 24,
+      "success": 0.25,
+      "flawless": 0.0,
+      "score": -0.233974358974359,
+      "used": 25.166666666666668,
+      "optimal": 9.75,
+      "steps": 604,
+      "successes": 6,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1783,
+      "unknown": 604,
+      "decision_ns": 2351500,
+      "update_ns": 728400
+    },
+    {
+      "seed": 149,
+      "method": "blank",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.8055555555555557,
+      "used": 7.0,
+      "optimal": 3.0,
+      "steps": 168,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 528,
+      "unknown": 168,
+      "decision_ns": 755300,
+      "update_ns": 222300
+    },
+    {
+      "seed": 149,
+      "method": "blank",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.7835648148148149,
+      "used": 7.791666666666667,
+      "optimal": 3.0,
+      "steps": 187,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 547,
+      "unknown": 187,
+      "decision_ns": 746500,
+      "update_ns": 227300
+    },
+    {
+      "seed": 149,
+      "method": "blank",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.8463541666666666,
+      "used": 7.375,
+      "optimal": 3.0,
+      "steps": 236,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 739,
+      "unknown": 236,
+      "decision_ns": 962000,
+      "update_ns": 324300
+    },
+    {
+      "seed": 149,
+      "method": "blank",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.7835648148148149,
+      "used": 7.791666666666667,
+      "optimal": 3.0,
+      "steps": 187,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 547,
+      "unknown": 187,
+      "decision_ns": 854400,
+      "update_ns": 253600
+    },
+    {
+      "seed": 317,
+      "method": "baby",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.9145833333333333,
+      "used": 4.1,
+      "optimal": 3.75,
+      "steps": 492,
+      "successes": 120,
+      "composed": 0.16666666666666666,
+      "procedure_actions": 392,
+      "expansions": 2210,
+      "unknown": 12,
+      "decision_ns": 10540500,
+      "update_ns": 1580200
+    },
+    {
+      "seed": 317,
+      "method": "baby",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 576,
+      "unknown": 0,
+      "decision_ns": 9337400,
+      "update_ns": 99000
+    },
+    {
+      "seed": 317,
+      "method": "baby",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 1.0,
+      "procedure_actions": 234,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1848400,
+      "update_ns": 318700
+    },
+    {
+      "seed": 317,
+      "method": "baby",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 528500,
+      "update_ns": 79800
+    },
+    {
+      "seed": 317,
+      "method": "baby",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 866300,
+      "update_ns": 87700
+    },
+    {
+      "seed": 317,
+      "method": "baby",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.935546875,
+      "used": 3.09375,
+      "optimal": 3.0,
+      "steps": 99,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 96,
+      "expansions": 393,
+      "unknown": 0,
+      "decision_ns": 1061100,
+      "update_ns": 311700
+    },
+    {
+      "seed": 317,
+      "method": "baby",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 569000,
+      "update_ns": 89900
+    },
+    {
+      "seed": 317,
+      "method": "tree",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.9149305555555556,
+      "used": 4.083333333333333,
+      "optimal": 3.75,
+      "steps": 490,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1893,
+      "unknown": 10,
+      "decision_ns": 6097800,
+      "update_ns": 1461500
+    },
+    {
+      "seed": 317,
+      "method": "tree",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 3906000,
+      "update_ns": 91500
+    },
+    {
+      "seed": 317,
+      "method": "tree",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1438300,
+      "update_ns": 292400
+    },
+    {
+      "seed": 317,
+      "method": "tree",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 379400,
+      "update_ns": 77600
+    },
+    {
+      "seed": 317,
+      "method": "tree",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 461000,
+      "update_ns": 100300
+    },
+    {
+      "seed": 317,
+      "method": "tree",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.935546875,
+      "used": 3.09375,
+      "optimal": 3.0,
+      "steps": 99,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 393,
+      "unknown": 0,
+      "decision_ns": 755700,
+      "update_ns": 298500
+    },
+    {
+      "seed": 317,
+      "method": "tree",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 382000,
+      "update_ns": 74100
+    },
+    {
+      "seed": 317,
+      "method": "options",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.9149305555555556,
+      "used": 4.083333333333333,
+      "optimal": 3.75,
+      "steps": 490,
+      "successes": 120,
+      "composed": 0.16666666666666666,
+      "procedure_actions": 396,
+      "expansions": 2181,
+      "unknown": 10,
+      "decision_ns": 7587000,
+      "update_ns": 1622000
+    },
+    {
+      "seed": 317,
+      "method": "options",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 18,
+      "expansions": 504,
+      "unknown": 0,
+      "decision_ns": 3672900,
+      "update_ns": 81400
+    },
+    {
+      "seed": 317,
+      "method": "options",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 1.0,
+      "procedure_actions": 234,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1348400,
+      "update_ns": 234000
+    },
+    {
+      "seed": 317,
+      "method": "options",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 444600,
+      "update_ns": 74200
+    },
+    {
+      "seed": 317,
+      "method": "options",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 478400,
+      "update_ns": 75900
+    },
+    {
+      "seed": 317,
+      "method": "options",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.935546875,
+      "used": 3.09375,
+      "optimal": 3.0,
+      "steps": 99,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 96,
+      "expansions": 393,
+      "unknown": 0,
+      "decision_ns": 744300,
+      "update_ns": 272700
+    },
+    {
+      "seed": 317,
+      "method": "options",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 495100,
+      "update_ns": 82100
+    },
+    {
+      "seed": 317,
+      "method": "conjunction",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8583333333333333,
+      "score": 0.90625,
+      "used": 4.5,
+      "optimal": 3.75,
+      "steps": 540,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 2012,
+      "unknown": 79,
+      "decision_ns": 2910400,
+      "update_ns": 1477300
+    },
+    {
+      "seed": 317,
+      "method": "conjunction",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.765625,
+      "used": 7.5,
+      "optimal": 3.0,
+      "steps": 180,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 540,
+      "unknown": 180,
+      "decision_ns": 653600,
+      "update_ns": 191500
+    },
+    {
+      "seed": 317,
+      "method": "conjunction",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1135200,
+      "update_ns": 236400
+    },
+    {
+      "seed": 317,
+      "method": "conjunction",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 420800,
+      "update_ns": 85400
+    },
+    {
+      "seed": 317,
+      "method": "conjunction",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 454000,
+      "update_ns": 89200
+    },
+    {
+      "seed": 317,
+      "method": "conjunction",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.935546875,
+      "used": 3.09375,
+      "optimal": 3.0,
+      "steps": 99,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 393,
+      "unknown": 0,
+      "decision_ns": 540000,
+      "update_ns": 289100
+    },
+    {
+      "seed": 317,
+      "method": "conjunction",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 353300,
+      "update_ns": 72800
+    },
+    {
+      "seed": 317,
+      "method": "no_skills",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.9145833333333333,
+      "used": 4.1,
+      "optimal": 3.75,
+      "steps": 492,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1894,
+      "unknown": 12,
+      "decision_ns": 8032900,
+      "update_ns": 1725300
+    },
+    {
+      "seed": 317,
+      "method": "no_skills",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 7974400,
+      "update_ns": 96900
+    },
+    {
+      "seed": 317,
+      "method": "no_skills",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1493700,
+      "update_ns": 332000
+    },
+    {
+      "seed": 317,
+      "method": "no_skills",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 383300,
+      "update_ns": 77400
+    },
+    {
+      "seed": 317,
+      "method": "no_skills",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 447300,
+      "update_ns": 87500
+    },
+    {
+      "seed": 317,
+      "method": "no_skills",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.935546875,
+      "used": 3.09375,
+      "optimal": 3.0,
+      "steps": 99,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 393,
+      "unknown": 0,
+      "decision_ns": 847400,
+      "update_ns": 270700
+    },
+    {
+      "seed": 317,
+      "method": "no_skills",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 556700,
+      "update_ns": 103900
+    },
+    {
+      "seed": 317,
+      "method": "blank",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.7902777777777777,
+      "used": 10.066666666666666,
+      "optimal": 3.75,
+      "steps": 1208,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 3610,
+      "unknown": 1208,
+      "decision_ns": 6929800,
+      "update_ns": 2108700
+    },
+    {
+      "seed": 317,
+      "method": "blank",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.765625,
+      "used": 7.5,
+      "optimal": 3.0,
+      "steps": 180,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 540,
+      "unknown": 180,
+      "decision_ns": 791900,
+      "update_ns": 229600
+    },
+    {
+      "seed": 317,
+      "method": "blank",
+      "phase": "composition",
+      "n": 24,
+      "success": 0.25,
+      "flawless": 0.0,
+      "score": -0.24439102564102566,
+      "used": 25.708333333333332,
+      "optimal": 9.75,
+      "steps": 617,
+      "successes": 6,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1792,
+      "unknown": 617,
+      "decision_ns": 2267900,
+      "update_ns": 706300
+    },
+    {
+      "seed": 317,
+      "method": "blank",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.8055555555555557,
+      "used": 7.0,
+      "optimal": 3.0,
+      "steps": 168,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 516,
+      "unknown": 168,
+      "decision_ns": 602200,
+      "update_ns": 181500
+    },
+    {
+      "seed": 317,
+      "method": "blank",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.7881944444444445,
+      "used": 7.625,
+      "optimal": 3.0,
+      "steps": 183,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 545,
+      "unknown": 183,
+      "decision_ns": 647400,
+      "update_ns": 193100
+    },
+    {
+      "seed": 317,
+      "method": "blank",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.8678385416666667,
+      "used": 6.34375,
+      "optimal": 3.0,
+      "steps": 203,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 620,
+      "unknown": 203,
+      "decision_ns": 675300,
+      "update_ns": 217500
+    },
+    {
+      "seed": 317,
+      "method": "blank",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.7881944444444445,
+      "used": 7.625,
+      "optimal": 3.0,
+      "steps": 183,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 545,
+      "unknown": 183,
+      "decision_ns": 4875000,
+      "update_ns": 921200
+    },
+    {
+      "seed": 443,
+      "method": "baby",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.9131944444444444,
+      "used": 4.166666666666667,
+      "optimal": 3.75,
+      "steps": 500,
+      "successes": 120,
+      "composed": 0.20833333333333334,
+      "procedure_actions": 391,
+      "expansions": 2449,
+      "unknown": 16,
+      "decision_ns": 10298500,
+      "update_ns": 1921700
+    },
+    {
+      "seed": 443,
+      "method": "baby",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 576,
+      "unknown": 0,
+      "decision_ns": 11324100,
+      "update_ns": 122200
+    },
+    {
+      "seed": 443,
+      "method": "baby",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 1.0,
+      "procedure_actions": 234,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1825300,
+      "update_ns": 311800
+    },
+    {
+      "seed": 443,
+      "method": "baby",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 523300,
+      "update_ns": 85400
+    },
+    {
+      "seed": 443,
+      "method": "baby",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 635400,
+      "update_ns": 102100
+    },
+    {
+      "seed": 443,
+      "method": "baby",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.9342447916666666,
+      "used": 3.15625,
+      "optimal": 3.0,
+      "steps": 101,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 91,
+      "expansions": 478,
+      "unknown": 0,
+      "decision_ns": 1546200,
+      "update_ns": 460300
+    },
+    {
+      "seed": 443,
+      "method": "baby",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 674500,
+      "update_ns": 107900
+    },
+    {
+      "seed": 443,
+      "method": "tree",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.9,
+      "score": 0.9140625,
+      "used": 4.125,
+      "optimal": 3.75,
+      "steps": 495,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1906,
+      "unknown": 11,
+      "decision_ns": 7292500,
+      "update_ns": 1901700
+    },
+    {
+      "seed": 443,
+      "method": "tree",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 6255500,
+      "update_ns": 183600
+    },
+    {
+      "seed": 443,
+      "method": "tree",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1579000,
+      "update_ns": 305700
+    },
+    {
+      "seed": 443,
+      "method": "tree",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 517600,
+      "update_ns": 95500
+    },
+    {
+      "seed": 443,
+      "method": "tree",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 477600,
+      "update_ns": 91500
+    },
+    {
+      "seed": 443,
+      "method": "tree",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.93359375,
+      "used": 3.1875,
+      "optimal": 3.0,
+      "steps": 102,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 398,
+      "unknown": 0,
+      "decision_ns": 993400,
+      "update_ns": 354800
+    },
+    {
+      "seed": 443,
+      "method": "tree",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 599500,
+      "update_ns": 118900
+    },
+    {
+      "seed": 443,
+      "method": "options",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.9,
+      "score": 0.9140625,
+      "used": 4.125,
+      "optimal": 3.75,
+      "steps": 495,
+      "successes": 120,
+      "composed": 0.20833333333333334,
+      "procedure_actions": 399,
+      "expansions": 2351,
+      "unknown": 11,
+      "decision_ns": 6706500,
+      "update_ns": 1574200
+    },
+    {
+      "seed": 443,
+      "method": "options",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 576,
+      "unknown": 0,
+      "decision_ns": 3838000,
+      "update_ns": 87300
+    },
+    {
+      "seed": 443,
+      "method": "options",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 1.0,
+      "procedure_actions": 234,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1462500,
+      "update_ns": 251000
+    },
+    {
+      "seed": 443,
+      "method": "options",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 564800,
+      "update_ns": 91700
+    },
+    {
+      "seed": 443,
+      "method": "options",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 565700,
+      "update_ns": 93400
+    },
+    {
+      "seed": 443,
+      "method": "options",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.93359375,
+      "used": 3.1875,
+      "optimal": 3.0,
+      "steps": 102,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 91,
+      "expansions": 492,
+      "unknown": 0,
+      "decision_ns": 1129100,
+      "update_ns": 348200
+    },
+    {
+      "seed": 443,
+      "method": "options",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 72,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 583200,
+      "update_ns": 92100
+    },
+    {
+      "seed": 443,
+      "method": "conjunction",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8666666666666667,
+      "score": 0.9055555555555556,
+      "used": 4.533333333333333,
+      "optimal": 3.75,
+      "steps": 544,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 2024,
+      "unknown": 77,
+      "decision_ns": 2812700,
+      "update_ns": 1426700
+    },
+    {
+      "seed": 443,
+      "method": "conjunction",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.765625,
+      "used": 7.5,
+      "optimal": 3.0,
+      "steps": 180,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 540,
+      "unknown": 180,
+      "decision_ns": 867100,
+      "update_ns": 249500
+    },
+    {
+      "seed": 443,
+      "method": "conjunction",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1565500,
+      "update_ns": 339600
+    },
+    {
+      "seed": 443,
+      "method": "conjunction",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 561800,
+      "update_ns": 165900
+    },
+    {
+      "seed": 443,
+      "method": "conjunction",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 490200,
+      "update_ns": 96700
+    },
+    {
+      "seed": 443,
+      "method": "conjunction",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.93359375,
+      "used": 3.1875,
+      "optimal": 3.0,
+      "steps": 102,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 399,
+      "unknown": 0,
+      "decision_ns": 932900,
+      "update_ns": 453800
+    },
+    {
+      "seed": 443,
+      "method": "conjunction",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 466200,
+      "update_ns": 91900
+    },
+    {
+      "seed": 443,
+      "method": "no_skills",
+      "phase": "source",
+      "n": 120,
+      "success": 1.0,
+      "flawless": 0.8916666666666667,
+      "score": 0.9131944444444444,
+      "used": 4.166666666666667,
+      "optimal": 3.75,
+      "steps": 500,
+      "successes": 120,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1913,
+      "unknown": 16,
+      "decision_ns": 9561900,
+      "update_ns": 1751600
+    },
+    {
+      "seed": 443,
+      "method": "no_skills",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.90625,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 11199700,
+      "update_ns": 130000
+    },
+    {
+      "seed": 443,
+      "method": "no_skills",
+      "phase": "composition",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.8125,
+      "used": 9.75,
+      "optimal": 9.75,
+      "steps": 234,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 936,
+      "unknown": 0,
+      "decision_ns": 1639300,
+      "update_ns": 332800
+    },
+    {
+      "seed": 443,
+      "method": "no_skills",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 619100,
+      "update_ns": 102400
+    },
+    {
+      "seed": 443,
+      "method": "no_skills",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 474200,
+      "update_ns": 92400
+    },
+    {
+      "seed": 443,
+      "method": "no_skills",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.90625,
+      "score": 0.9342447916666666,
+      "used": 3.15625,
+      "optimal": 3.0,
+      "steps": 101,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 396,
+      "unknown": 0,
+      "decision_ns": 973500,
+      "update_ns": 334800
+    },
+    {
+      "seed": 443,
+      "method": "no_skills",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 1.0,
+      "score": 0.9166666666666666,
+      "used": 3.0,
+      "optimal": 3.0,
+      "steps": 72,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 288,
+      "unknown": 0,
+      "decision_ns": 421600,
+      "update_ns": 89600
+    },
+    {
+      "seed": 443,
+      "method": "blank",
+      "phase": "source",
+      "n": 120,
+      "success": 0.9916666666666667,
+      "flawless": 0.05,
+      "score": 0.7748263888888889,
+      "used": 10.408333333333333,
+      "optimal": 3.75,
+      "steps": 1249,
+      "successes": 119,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 3699,
+      "unknown": 1249,
+      "decision_ns": 4105200,
+      "update_ns": 1429900
+    },
+    {
+      "seed": 443,
+      "method": "blank",
+      "phase": "transfer",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.765625,
+      "used": 7.5,
+      "optimal": 3.0,
+      "steps": 180,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 540,
+      "unknown": 180,
+      "decision_ns": 820900,
+      "update_ns": 236300
+    },
+    {
+      "seed": 443,
+      "method": "blank",
+      "phase": "composition",
+      "n": 24,
+      "success": 0.25,
+      "flawless": 0.0,
+      "score": -0.2467948717948718,
+      "used": 25.833333333333332,
+      "optimal": 9.75,
+      "steps": 620,
+      "successes": 6,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 1804,
+      "unknown": 620,
+      "decision_ns": 3273600,
+      "update_ns": 970500
+    },
+    {
+      "seed": 443,
+      "method": "blank",
+      "phase": "conventional",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.7916666666666666,
+      "used": 7.5,
+      "optimal": 3.0,
+      "steps": 180,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 552,
+      "unknown": 180,
+      "decision_ns": 595500,
+      "update_ns": 185100
+    },
+    {
+      "seed": 443,
+      "method": "blank",
+      "phase": "retention_before",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.125,
+      "score": 0.8009259259259259,
+      "used": 7.166666666666667,
+      "optimal": 3.0,
+      "steps": 172,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 520,
+      "unknown": 172,
+      "decision_ns": 520600,
+      "update_ns": 158300
+    },
+    {
+      "seed": 443,
+      "method": "blank",
+      "phase": "change",
+      "n": 32,
+      "success": 1.0,
+      "flawless": 0.0,
+      "score": 0.8743489583333334,
+      "used": 6.03125,
+      "optimal": 3.0,
+      "steps": 193,
+      "successes": 32,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 664,
+      "unknown": 193,
+      "decision_ns": 769800,
+      "update_ns": 238000
+    },
+    {
+      "seed": 443,
+      "method": "blank",
+      "phase": "retention_after",
+      "n": 24,
+      "success": 1.0,
+      "flawless": 0.125,
+      "score": 0.8009259259259259,
+      "used": 7.166666666666667,
+      "optimal": 3.0,
+      "steps": 172,
+      "successes": 24,
+      "composed": 0.0,
+      "procedure_actions": 0,
+      "expansions": 520,
+      "unknown": 172,
+      "decision_ns": 534200,
+      "update_ns": 164000
+    }
+  ],
+  "comparisons": {
+    "transfer": {
+      "tree": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "options": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "strongest": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_skills": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "conjunction": {
+        "score": {
+          "effect": 0.140625,
+          "interval": [
+            0.140625,
+            0.140625
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.6,
+          "interval": [
+            0.6,
+            0.6
+          ]
+        }
+      },
+      "blank": {
+        "score": {
+          "effect": 0.140625,
+          "interval": [
+            0.140625,
+            0.140625
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.6,
+          "interval": [
+            0.6,
+            0.6
+          ]
+        }
+      }
+    },
+    "composition": {
+      "tree": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "options": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "strongest": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_skills": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "conjunction": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "blank": {
+        "score": {
+          "effect": 1.0542200854700854,
+          "interval": [
+            1.046474358974359,
+            1.0592948717948718
+          ]
+        },
+        "success": {
+          "effect": 0.75,
+          "interval": [
+            0.75,
+            0.75
+          ]
+        },
+        "action_saving": {
+          "effect": 0.6186363231893336,
+          "interval": [
+            0.6125827814569537,
+            0.6225806451612903
+          ]
+        }
+      }
+    },
+    "conventional": {
+      "tree": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "options": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "strongest": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_skills": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "conjunction": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "blank": {
+        "score": {
+          "effect": 0.11574074074074063,
+          "interval": [
+            0.11111111111111094,
+            0.125
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.580952380952381,
+          "interval": [
+            0.5714285714285714,
+            0.6
+          ]
+        }
+      }
+    },
+    "change": {
+      "tree": {
+        "score": {
+          "effect": 0.0004340277777777531,
+          "interval": [
+            0.0,
+            0.0006510416666666297
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.006535947712418277,
+          "interval": [
+            0.0,
+            0.009803921568627416
+          ]
+        }
+      },
+      "options": {
+        "score": {
+          "effect": 0.0004340277777777531,
+          "interval": [
+            0.0,
+            0.0006510416666666297
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.006535947712418277,
+          "interval": [
+            0.0,
+            0.009803921568627416
+          ]
+        }
+      },
+      "strongest": {
+        "score": {
+          "effect": 0.0004340277777777531,
+          "interval": [
+            0.0,
+            0.0006510416666666297
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.006535947712418277,
+          "interval": [
+            0.0,
+            0.009803921568627416
+          ]
+        }
+      },
+      "no_skills": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "conjunction": {
+        "score": {
+          "effect": 0.0004340277777777531,
+          "interval": [
+            0.0,
+            0.0006510416666666297
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.006535947712418277,
+          "interval": [
+            0.0,
+            0.009803921568627416
+          ]
+        }
+      },
+      "blank": {
+        "score": {
+          "effect": 0.07183159722222217,
+          "interval": [
+            0.05989583333333326,
+            0.087890625
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.5203443690216266,
+          "interval": [
+            0.4766839378238343,
+            0.5720338983050848
+          ]
+        }
+      }
+    },
+    "retention_after": {
+      "tree": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "options": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "strongest": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_skills": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "conjunction": {
+        "score": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "blank": {
+        "score": {
+          "effect": 0.12577160493827153,
+          "interval": [
+            0.1157407407407407,
+            0.13310185185185175
+          ]
+        },
+        "success": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_saving": {
+          "effect": 0.6009753293061584,
+          "interval": [
+            0.5813953488372093,
+            0.6149732620320856
+          ]
+        }
+      }
+    }
+  },
+  "retention": {
+    "effect": 0.0,
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "gates": {
+    "heldout_mastery": true,
+    "material_advantage": false,
+    "role_transfer": true,
+    "independent_procedure_composition": true,
+    "change_mastery": true,
+    "retention": true
+  },
+  "performance_pass": false
+}

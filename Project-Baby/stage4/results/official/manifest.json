@@ -1,0 +1,158 @@
+{
+  "commit": "be704448fed362da873704fd3e61f6366389dcfc",
+  "protocol": {
+    "id": "PB-IV-role-skills-1",
+    "baseline": "067d400",
+    "dev": [
+      149,
+      317,
+      443
+    ],
+    "official": [
+      13001,
+      13109,
+      13249,
+      13381,
+      13513,
+      13633,
+      13751,
+      13873,
+      14009,
+      14143,
+      14281,
+      14407,
+      14537,
+      14669,
+      14813,
+      14939
+    ],
+    "methods": [
+      "baby",
+      "tree",
+      "options",
+      "conjunction",
+      "no_skills",
+      "blank"
+    ],
+    "controls": [
+      "tree",
+      "options"
+    ],
+    "knobs": {
+      "memory_bytes": 16000000,
+      "process_bytes": 512000000,
+      "decision_ms": 500,
+      "worker_s": 150,
+      "overall_minutes": 45,
+      "bootstrap": 10000,
+      "bootstrap_seed": 9821
+    },
+    "phases": [
+      [
+        "source",
+        "source",
+        120,
+        24,
+        null,
+        true
+      ],
+      [
+        "transfer",
+        "transfer",
+        24,
+        16,
+        "source",
+        false
+      ],
+      [
+        "composition",
+        "composition",
+        24,
+        26,
+        "source",
+        false
+      ],
+      [
+        "conventional",
+        "conventional",
+        24,
+        18,
+        "source",
+        false
+      ],
+      [
+        "retention_before",
+        "retention",
+        24,
+        18,
+        "source",
+        false
+      ],
+      [
+        "change",
+        "change",
+        32,
+        24,
+        "source",
+        true
+      ],
+      [
+        "retention_after",
+        "retention",
+        24,
+        18,
+        "change",
+        false
+      ]
+    ],
+    "design": "Paired deterministic worlds. Each arm learns only from its own primitive actions; resample complete worlds, reselect the stronger conventional control within each bootstrap draw. Frozen branches allow within-episode use of public actions and outcomes and prohibit persistent learning. Score=success minus actions/(2*episode budget), including failures. Flawless=success at reference minimum primitive actions. No partial credit for idle failures beyond the score's cost term.",
+    "advance": {
+      "required": [
+        "At least 90% completion and 80% flawless in each of compositional and novel marking transfer",
+        "Per-domain Baby minus strongest of tree and options: lower paired 95% bound at least +0.03 in score in BOTH transfer and composition, or lower bound of physical action saving >=10% in BOTH with lower success difference >=-0.02 in BOTH",
+        "Lower score bound versus the first exact-conjunction candidate strictly positive on novel marking transfer",
+        "At least 50% of composition tasks completed using two distinct learned procedures, each executed to completion with source evidence from independent training episodes",
+        "Mean of last eight change episodes >=90% completion and 80% flawless, paired familiar retention score lower bound after minus before >=-0.03",
+        "All caps, replay, checkpoint, independent oracle and prior-stage regressions pass. No automatic promotion."
+      ]
+    },
+    "limits": "Max 3 practice worlds with bounded corrections and one sealed 16-world comparison for this mechanism. No tuning on held-out outcomes. If blocked by supplied-state sufficiency or comparator parity, investigate a different learning bottleneck in a separate prespecified bounded experiment with disjoint fresh worlds; maximum one such extension this cycle. All raw checks and adverse results retained."
+  },
+  "seeds": [
+    13001,
+    13109,
+    13249,
+    13381,
+    13513,
+    13633,
+    13751,
+    13873,
+    14009,
+    14143,
+    14281,
+    14407,
+    14537,
+    14669,
+    14813,
+    14939
+  ],
+  "development": false,
+  "source_sha256": {
+    "stage4/analysis.py": "c1db9974a0fd3e210f0bc3dce81dfbc529562a70bd1cebc88b380cf3ef81ccbe",
+    "stage4/learner.py": "9527a87173a8a78d1b40cd43eaafadbe26bb5eb097e33e1128eee96b6b5c032c",
+    "stage4/public.py": "121f1f80908c5fe737974910ef190e13c50c1ab11e74954581278186f2c435c0",
+    "stage4/regression.py": "3e3d1c4565ce6102239f90de738355c8adcdebee332ae68b1a9afcb774265efc",
+    "stage4/study.py": "33c30621cbdd21f5018667901259c4838b0442e3156fe95e07bf8da8e9c22c01",
+    "stage4/test_learner.py": "8d51d7dec8ed2dbc6686189971f0b0257770883d5bc973cafebc263f0d0426c3",
+    "stage4/test_verify.py": "f21d30a3396d256e028e527e3b349284ed0fa16fa374cb6535aabc581fa30751",
+    "stage4/test_world.py": "8230bfb9b175e1fd440014881f851163bfb82f0eb9e80d0ed7c995fd31121c1e",
+    "stage4/verify.py": "7d075fb59a80a5db7eee5d444f6e2fb9a20fee9e07587db697cae8f97884aad8",
+    "stage4/world.py": "03bcf575e87c2a6f149ea76883f5af4faffb529e716dbc0f08c01db35774df40",
+    "stage4/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stage4/protocol.json": "599d76511f52d3a50f1dc4a283e09bc18632d66161f02bc147b78b15b93fc8f7",
+    "accounting.py": "dde54ca642f272fe30b7ef6f020c24da6793b7ef84f7b51c4bc7495266c9dc0b"
+  },
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "psutil": "7.2.2",
+  "utc": "2026-11-28T04:11:18Z"
+}

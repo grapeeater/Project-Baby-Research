@@ -1,0 +1,75 @@
+{
+  "history_audit_sha256": "1377062bcb5ab20e22cd3e1b199065eac4f4a5cf0e3d60ece329028fba3faa64",
+  "grammar_size": 42042,
+  "counts": {
+    "binary": {
+      "conventional_actual_cost": 3047,
+      "boards": 48,
+      "baby_actual_cost": 3809,
+      "queries": 984,
+      "all_predictions": 2304,
+      "unanimous_predictions": 1484,
+      "identified": 2,
+      "spent_after_identification": 10,
+      "boards_paying_after_identification": 2
+    },
+    "ternary": {
+      "conventional_actual_cost": 2438,
+      "boards": 48,
+      "baby_actual_cost": 3811,
+      "queries": 1048,
+      "identified": 25,
+      "spent_after_identification": 381,
+      "boards_paying_after_identification": 25,
+      "all_predictions": 2304,
+      "unanimous_predictions": 2002,
+      "wrong_with_unresolved_evidence": 109,
+      "wrong_despite_unanimity": 42
+    }
+  },
+  "examples": {
+    "ternary_wrong_with_unresolved_evidence": {
+      "seed": 26003,
+      "board": 2,
+      "word": [
+        2,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "predicted": 1,
+      "actual": 0,
+      "baby_training_cost": 78,
+      "consistent_machines": 2,
+      "predicting_zero": 1,
+      "predicting_one": 1
+    },
+    "ternary_wrong_despite_unanimity": {
+      "seed": 26003,
+      "board": 2,
+      "word": [
+        0,
+        2,
+        2,
+        0,
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "predicted": 1,
+      "actual": 0,
+      "baby_training_cost": 78,
+      "consistent_machines": 2,
+      "predicting_zero": 2,
+      "predicting_one": 0
+    }
+  },
+  "interpretation": "Post-evaluation. Every grammar hypothesis agrees with every paid training result on that board. Unanimity indicates a determinate prediction conditional on the comparator's one-to-three-state model class. An ambiguous prediction supports both possible outcomes. Extra cost starts after the first unique surviving finite machine. No new training or environmental interactions."
+}

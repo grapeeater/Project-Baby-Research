@@ -1,0 +1,11 @@
+# Project Baby — Newborn advancement decision
+
+**Baby remains a newborn.** She learned procedures from button presses and combined them to solve unfamiliar problems. Strong conventional learners matched her on that task and learned the harder hidden-state task with fewer experiments.
+
+**What she learned.** On the workbench, Baby could pause a procedure, operate another station to unlock it, and return to finish. On all 384 unfamiliar connected layouts she combined separately learned procedures and used the fewest possible presses. On a separate set of 384 unfamiliar stations, 318 required a button sequence she had never seen succeed in training. She solved all 318 on her first try. After a local rule changed, she recovered and retained the unaffected skills. A conventional planner also reached the minimum on both transfer tests, even without storing procedures.
+
+**Where she struggled.** We then gave her switchboards where two different hidden positions could show the same light. She chose and paid for her own experiments. On two-state boards she predicted all 2,304 unfamiliar sequences correctly. On three-state boards she got 2,153 of 2,304 predictions right and solved 364 of 384 goals involving multiple boards. She distinguished the hidden positions on 36 of 48 tests, below the 39 needed. A conventional learner given the correct upper bound of three states distinguished all 48 and solved all 384 goals. It spent 50.8 button presses and light readings per board on average. Baby spent 79.4.
+
+**What needs to change.** Of Baby’s 151 wrong predictions, 109 still had competing explanations that fit everything she had observed. On the other 42, every machine of up to three states that fit her observations gave the correct answer. On 11 boards, the rule Baby built contradicted at least one result she had already paid for. She needs to choose experiments that distinguish plausible rules and check the rule she keeps against all her observations. Promotion requires demonstrating that improvement on fresh boards under the same budgets and advancement criteria.
+
+Both evaluations ran locally on CPU. Independent checks replayed the actions and restored checkpoints. Stages I–III reproduced and 31 Stage IV tests passed. The conservative sum of Baby’s measured memory peaks was 398,907 bytes under the existing 16,000,000-byte ceiling.

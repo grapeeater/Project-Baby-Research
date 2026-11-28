@@ -1,5 +1,7 @@
 # Project Baby
 
+**Newborn advancement study** tests whether Baby can build procedures and discover hidden state from her own experiments. [Plain-English findings](stage4/OWNER_REPORT.md) · [Text-only experiments and replication](stage4/README.md)
+
 **Newborn Stage III** tests whether experience helps Baby choose better ways to investigate. Double-click **Follow Stage III.cmd** to watch a running experiment or revisit the saved evidence. [Owner report](stage3/OWNER_REPORT.md) · [Research assessment](stage3/ASSESSMENT.md) · [Reproduce Stage III](stage3/README.md)
 
 **Newborn Stage II** added self-directed investigation. [Read the Stage II findings](stage2/OWNER_REPORT.md) · [Watch a recorded investigation](Watch%20One%20Investigation.cmd) · [Reproduce Stage II](stage2/README.md)

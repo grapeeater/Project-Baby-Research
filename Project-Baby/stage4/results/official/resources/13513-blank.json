@@ -1,0 +1,202 @@
+{
+  "seed": 13513,
+  "method": "blank",
+  "peak_learned_bytes": 8030,
+  "process_peak_bytes": 23982080,
+  "interactions": 2764,
+  "decision_ns": 11276200,
+  "update_ns": 3885200,
+  "wall_s": 0.125,
+  "cpu_s": 0.09375,
+  "branches": {
+    "source": {
+      "initial_hash": "0090eb770eec969de474f9b2832c0f57d189f565a860688162f89442fa293fe1",
+      "final_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "report": {
+        "steps": 1239,
+        "first_skill": null,
+        "revisions": 0,
+        "skills": 0,
+        "learned_cells": 0,
+        "gate": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "procedures": []
+      },
+      "checkpoint_bytes": 648
+    },
+    "transfer": {
+      "initial_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "final_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "report": {
+        "steps": 1239,
+        "first_skill": null,
+        "revisions": 0,
+        "skills": 0,
+        "learned_cells": 0,
+        "gate": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "procedures": []
+      },
+      "checkpoint_bytes": 648
+    },
+    "composition": {
+      "initial_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "final_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "report": {
+        "steps": 1239,
+        "first_skill": null,
+        "revisions": 0,
+        "skills": 0,
+        "learned_cells": 0,
+        "gate": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "procedures": []
+      },
+      "checkpoint_bytes": 1006
+    },
+    "conventional": {
+      "initial_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "final_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "report": {
+        "steps": 1239,
+        "first_skill": null,
+        "revisions": 0,
+        "skills": 0,
+        "learned_cells": 0,
+        "gate": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "procedures": []
+      },
+      "checkpoint_bytes": 657
+    },
+    "retention_before": {
+      "initial_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "final_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "report": {
+        "steps": 1239,
+        "first_skill": null,
+        "revisions": 0,
+        "skills": 0,
+        "learned_cells": 0,
+        "gate": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "procedures": []
+      },
+      "checkpoint_bytes": 648
+    },
+    "change": {
+      "initial_hash": "70d5a33b45d74af24a0b5b80a25598075894890943da9c04235a169e637307c1",
+      "final_hash": "78ff6c91f33ed487fbc268dc02f8ff001708e795391ee63adaeded6f5bb45b0b",
+      "report": {
+        "steps": 1421,
+        "first_skill": null,
+        "revisions": 0,
+        "skills": 0,
+        "learned_cells": 0,
+        "gate": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "procedures": []
+      },
+      "checkpoint_bytes": 648
+    },
+    "retention_after": {
+      "initial_hash": "78ff6c91f33ed487fbc268dc02f8ff001708e795391ee63adaeded6f5bb45b0b",
+      "final_hash": "78ff6c91f33ed487fbc268dc02f8ff001708e795391ee63adaeded6f5bb45b0b",
+      "report": {
+        "steps": 1421,
+        "first_skill": null,
+        "revisions": 0,
+        "skills": 0,
+        "learned_cells": 0,
+        "gate": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "procedures": []
+      },
+      "checkpoint_bytes": 648
+    }
+  }
+}

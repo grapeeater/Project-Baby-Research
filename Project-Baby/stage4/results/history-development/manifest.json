@@ -1,0 +1,98 @@
+{
+  "commit": "1adfb997ed05467df3b36ec0d639c0bd7558b0cf",
+  "seeds": [
+    173,
+    359,
+    521
+  ],
+  "development": true,
+  "protocol": {
+    "id": "PB-IV-predictive-state-1",
+    "reason": "The independent practice workbench controls met the physical optimum in both held-out tasks. A different question requires a representation that the workbench never demanded: which past button presses must be remembered when the light seen on a resettable machine is identical?",
+    "baseline": "067d400",
+    "dev": [
+      173,
+      359,
+      521
+    ],
+    "official": [
+      26003,
+      26113,
+      26237,
+      26387,
+      26513,
+      26627,
+      26759,
+      26881,
+      27061,
+      27179,
+      27329,
+      27449,
+      27583,
+      27701,
+      27823,
+      27943
+    ],
+    "families": [
+      "binary",
+      "ternary"
+    ],
+    "methods": [
+      "residual",
+      "version",
+      "suffix"
+    ],
+    "controls": [
+      "version",
+      "suffix"
+    ],
+    "boards": 3,
+    "train_cost": 80,
+    "query_length": 4,
+    "prediction_rounds": 48,
+    "goals": 24,
+    "word_limit": 8,
+    "bootstrap": 10000,
+    "bootstrap_seed": 557,
+    "worker_s": 180,
+    "overall_minutes": 40,
+    "memory_bytes": 16000000,
+    "rss_bytes": 512000000,
+    "call_ms": 2500,
+    "decision": "Each held-out seed contributes three independently trained boards in each family. Each board receives at most 80 real switch/read units. Length-zero costs one read. Each budget is a maximum, so stopping early saves actual interactions. Three models are acquired independently, then frozen for every held-out prediction and synthesis. A single response program acts on all selected boards, using the same submitted word. The expected frequency of random successful words and attainment of shortest joint witnesses are described separately. Measurements include failed predictions, scripts and model-based search time. No equivalence oracle or state labels during acquisition. Family names, seeds, evaluator truth and curricula are inaccessible to acting models.",
+    "advance": [
+      "Workbench mastery, role transfer, original skill composition, adaptation, retention, archives and integrity pass, even if the complete-state setting was at a shared optimum.",
+      "For both 2- and 3-state families at least 90% long-word prediction accuracy AND 90% joint-program success, with at least 80% shortest successful programs.",
+      "In each family lower paired 95% gain over strongest conventional model >=0.03 on BOTH prediction and joint success, OR lower bound on physical training cost savings >=0.10 with lower difference in BOTH prediction and joint success >=-0.02. The same route must pass both families. Conventional comparator reselected inside every world-level bootstrap draw for each metric.",
+      "In 3-state boards, inferred model must distinguish at least 80% of independently verifiable aliased-state witnesses (given by the evaluator only after freeze). Statistical unit is the world. No structural credit for a lucky output on just one of the two histories.",
+      "At least 80% of ternary boards must also afford a pair with both complete histories strictly longer than any allowed training query, and both predictions must be correct on at least 80% of those pairs. Generate witnesses from private transitions independently of learner predictions and the training sample.",
+      "All checkpoints, replay, ethical/local resource and regression constraints satisfied. At most one mechanism correction using only the three specified practice worlds then a single fresh formal evaluation. No post-holdout promotion retuning."
+    ],
+    "costs": "Per-board actual primitive training cost includes every query press plus its light read. Each test execution records the number of emitted physical buttons and terminal reads; labels withheld from all learners. The 16 MB budget counts all three models together, shared fixed inference bank once for the exact comparator and simultaneous workbench/retained prior skill bound for Baby. No CPU-time-only route to promotion.",
+    "calibration": "One initial engineering smoke fixture (-7814), for which changing unknown-cell and counterexample handling was diagnosed; three independent prespecified practice worlds for pipeline validation. All are excluded from formal evaluation."
+  },
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "numpy": "2.4.2",
+  "psutil": "7.2.2",
+  "utc": "2026-11-28T04:16:51Z",
+  "source_sha256": {
+    "stage4/history_analysis.py": "f9c7ae7d9d063919fef20411b361878a186015015adde54b9a3349004dd1bbe4",
+    "stage4/history_learner.py": "a74cea16fd7a9eece05596e5fd1fb33f90582d0b3c088dff2fd031b2cf65d3af",
+    "stage4/history_study.py": "3becb24ca7648e45ae8bd635770bd7eb8a67d70d98cf9b91d403fe4994ab2a0c",
+    "stage4/history_verify.py": "9825bc62d5780d99ab2e82a3b45142ab50b3c5eb3af515c8c81a50a6cabfcb90",
+    "stage4/history_world.py": "87091db40aabb52eb2d3920a8e22f5dfe935af3be37b86098e7af1aed46713c6",
+    "stage4/test_history_learner.py": "fc692b88ddbe0b4834d5701828bf7ad675cc3e7a59a121f1eb91eaa72791a9ce",
+    "stage4/test_history_verify.py": "17d02c9a7b9dc351ead19806eeec3a19af77aa233940bffa2f15a0ba4f593aea",
+    "stage4/test_history_world.py": "f55115798ed0b6c9ce59e320543c4722e33c12aaec6de23af6fa40f5d9508f09",
+    "stage4/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stage4/history_protocol.json": "c6a95c7844c1f26a2479706ba08013fbf34262fb2041c158bf9a04cd19398a09",
+    "accounting.py": "dde54ca642f272fe30b7ef6f020c24da6793b7ef84f7b51c4bc7495266c9dc0b",
+    "stage4/study.py": "33c30621cbdd21f5018667901259c4838b0442e3156fe95e07bf8da8e9c22c01",
+    "stage4/protocol.json": "599d76511f52d3a50f1dc4a283e09bc18632d66161f02bc147b78b15b93fc8f7",
+    "stage4/learner.py": "9527a87173a8a78d1b40cd43eaafadbe26bb5eb097e33e1128eee96b6b5c032c",
+    "stage4/world.py": "03bcf575e87c2a6f149ea76883f5af4faffb529e716dbc0f08c01db35774df40",
+    "stage4/public.py": "121f1f80908c5fe737974910ef190e13c50c1ab11e74954581278186f2c435c0",
+    "stage4/analysis.py": "c1db9974a0fd3e210f0bc3dce81dfbc529562a70bd1cebc88b380cf3ef81ccbe",
+    "stage4/verify.py": "7d075fb59a80a5db7eee5d444f6e2fb9a20fee9e07587db697cae8f97884aad8"
+  }
+}

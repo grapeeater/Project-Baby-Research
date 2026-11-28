@@ -1,2 +1,3 @@
-results/** -text
 *.json text eol=lf
+prior_regression.json -text
+results/** -text

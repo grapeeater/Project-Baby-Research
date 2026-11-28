@@ -1,0 +1,1945 @@
+{
+  "frozen_commit": "1adfb997ed05467df3b36ec0d639c0bd7558b0cf",
+  "development": false,
+  "method": "Post hoc product-state equivalence, with and without the deployed cache of exact paid outcomes. Grammar ambiguity is conditioned on all canonical reachable minimal deterministic ternary-input binary-output machines of one to three states. A short unbought witness need not have been discoverable under the remaining budget. Multiple compatible machines need not disagree on that witness.",
+  "groups": {
+    "binary": {
+      "boards": 48,
+      "compiled_exact": 48,
+      "deployed_exact": 48,
+      "unidentified": 46,
+      "evidence_conflicts": 0,
+      "shortest_raw_masked": 0,
+      "unique_but_inexact": 0,
+      "within_menu_but_unbought": 0,
+      "determined_witness": 0,
+      "ambiguous_witness": 0
+    },
+    "ternary": {
+      "boards": 48,
+      "compiled_exact": 26,
+      "deployed_exact": 26,
+      "unidentified": 23,
+      "evidence_conflicts": 11,
+      "shortest_raw_masked": 3,
+      "unique_but_inexact": 4,
+      "within_menu_but_unbought": 22,
+      "determined_witness": 8,
+      "ambiguous_witness": 14
+    }
+  },
+  "boards": [
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26003,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26003,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26003,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 21,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26113,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 14,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26113,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 3,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26113,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 7,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26237,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 53,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26237,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26237,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 3,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26387,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26387,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 18,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26387,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 7,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26513,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 17,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26513,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 3,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26513,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 7,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26627,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26627,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 12,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26627,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26759,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26759,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26759,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26881,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 3,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26881,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26881,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 3,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27061,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27061,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 3,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27061,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 18,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27179,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27179,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 7,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27179,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 14,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27329,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27329,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 7,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27329,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 7,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27449,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27449,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 6,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27449,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27583,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27583,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27583,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27701,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 18,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27701,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 7,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27701,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 4,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27823,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27823,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 18,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27823,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 18,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27943,
+      "family": "binary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 11,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27943,
+      "family": "binary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 14,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27943,
+      "family": "binary",
+      "board": 2
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26003,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26003,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "grammar_survivors": 2,
+      "raw_counterexample": {
+        "word": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          1
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          1
+        ]
+      },
+      "seed": 26003,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26113,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 2,
+      "raw_counterexample": {
+        "word": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          1
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          1
+        ]
+      },
+      "seed": 26113,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26113,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 22,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 4,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26237,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26237,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 79,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 4,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26237,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "grammar_survivors": 1,
+      "raw_counterexample": {
+        "word": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": true,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          0
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          0
+        ]
+      },
+      "seed": 26387,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26387,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "grammar_survivors": 15,
+      "raw_counterexample": {
+        "word": [
+          2,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": true,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          15,
+          0
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          2,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          13,
+          2
+        ]
+      },
+      "seed": 26387,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26513,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 4,
+      "raw_counterexample": {
+        "word": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          2
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          2
+        ]
+      },
+      "seed": 26513,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 12,
+      "raw_counterexample": {
+        "word": [
+          2,
+          1,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          4,
+          8
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          2,
+          1,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          4,
+          8
+        ]
+      },
+      "seed": 26513,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 10,
+      "raw_counterexample": {
+        "word": [
+          0,
+          2,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          5,
+          5
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          2,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          5,
+          5
+        ]
+      },
+      "seed": 26627,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26627,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26627,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26759,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 79,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 29,
+      "raw_counterexample": {
+        "word": [
+          0,
+          0,
+          1
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          22,
+          7
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          0,
+          1
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          22,
+          7
+        ]
+      },
+      "seed": 26759,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26759,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26881,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "grammar_survivors": 1,
+      "raw_counterexample": {
+        "word": [
+          0,
+          2,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          1
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          2,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          1
+        ]
+      },
+      "seed": 26881,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 26881,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 20,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 22,
+      "raw_counterexample": {
+        "word": [
+          1,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          18,
+          4
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          1,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          18,
+          4
+        ]
+      },
+      "seed": 27061,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27061,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 2,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27061,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27179,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 22,
+      "spent": 79,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "grammar_survivors": 2,
+      "raw_counterexample": {
+        "word": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          2
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          2
+        ]
+      },
+      "seed": 27179,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 4,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27179,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27329,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 6,
+      "raw_counterexample": {
+        "word": [
+          0,
+          2,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          3,
+          3
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          2,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          3,
+          3
+        ]
+      },
+      "seed": 27329,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27329,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 21,
+      "spent": 79,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "grammar_survivors": 6,
+      "raw_counterexample": {
+        "word": [
+          2,
+          0,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          4
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          2,
+          0,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          4
+        ]
+      },
+      "seed": 27449,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      "grammar_survivors": 2,
+      "raw_counterexample": {
+        "word": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          0
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          0
+        ]
+      },
+      "seed": 27449,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 21,
+      "spent": 79,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "grammar_survivors": 2,
+      "raw_counterexample": {
+        "word": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": true,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          0
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          1,
+          2,
+          0,
+          2
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          0
+        ]
+      },
+      "seed": 27449,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 22,
+      "spent": 79,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "grammar_survivors": 1,
+      "raw_counterexample": {
+        "word": [
+          0,
+          1,
+          1
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          0
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          1,
+          1
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          1,
+          0
+        ]
+      },
+      "seed": 27583,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 4,
+      "raw_counterexample": {
+        "word": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          2
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          2
+        ]
+      },
+      "seed": 27583,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27583,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27701,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 20,
+      "spent": 78,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "grammar_survivors": 4,
+      "raw_counterexample": {
+        "word": [
+          1,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          4
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          1,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          4
+        ]
+      },
+      "seed": 27701,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 2,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27701,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 8,
+      "raw_counterexample": {
+        "word": [
+          0,
+          1,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          4,
+          4
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          1,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          4,
+          4
+        ]
+      },
+      "seed": 27823,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 23,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27823,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 79,
+      "model_states": 3,
+      "paid_predictions_contradicted": [
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "grammar_survivors": 1,
+      "raw_counterexample": {
+        "word": [
+          0,
+          0
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          1
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          0
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          0,
+          1
+        ]
+      },
+      "seed": 27823,
+      "family": "ternary",
+      "board": 2
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 1,
+      "raw_counterexample": null,
+      "uncovered_counterexample": null,
+      "seed": 27943,
+      "family": "ternary",
+      "board": 0
+    },
+    {
+      "paid": 21,
+      "spent": 80,
+      "model_states": 2,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 42,
+      "raw_counterexample": {
+        "word": [
+          0,
+          1,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          9,
+          33
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          0,
+          1,
+          0
+        ],
+        "predicted": 1,
+        "observed": 0,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          9,
+          33
+        ]
+      },
+      "seed": 27943,
+      "family": "ternary",
+      "board": 1
+    },
+    {
+      "paid": 22,
+      "spent": 80,
+      "model_states": 3,
+      "paid_predictions_contradicted": [],
+      "grammar_survivors": 4,
+      "raw_counterexample": {
+        "word": [
+          2,
+          2,
+          0,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          2
+        ]
+      },
+      "uncovered_counterexample": {
+        "word": [
+          2,
+          2,
+          0,
+          2
+        ],
+        "predicted": 0,
+        "observed": 1,
+        "was_bought": false,
+        "query_menu_permitted": true,
+        "admitted_answers": [
+          2,
+          2
+        ]
+      },
+      "seed": 27943,
+      "family": "ternary",
+      "board": 2
+    }
+  ]
+}
