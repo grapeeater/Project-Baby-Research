@@ -1,0 +1,35 @@
+# Environments and observation contract
+
+An experiment world draws a fixed scanner law and caller meanings from its seed. Each episode starts with a hidden payload of 0 or 1. The classroom and evaluation harness choose those payloads. The three visible badges are `k`, `l`, and `m`. Initially one reports the payload faithfully and two return a blank. A changed world enables one previously blank reader. The other two reader laws and every caller keep their original meaning.
+
+## What Baby receives
+
+Baby receives the complete accessible route map, visible reader type and fee at each site, terminal flags, available moves, remaining ticks, an opaque caller label, and the current reading register. Each episode starts with an empty register. A successful read persists until the end of that episode. A blank preserves its previous value. Every attempt costs one tick, including an unsuccessful read or commitment. A read also incurs its advertised fee. A site can be read once per visit. The controller has one shared action choice for worlds that have emitted the same reports.
+
+At a terminal, `out0` and `out1` are two distinct commitments. One caller accepts either. A second accepts the output matching the hidden payload. A third accepts its inverse. Which caller has which criterion varies by world. During discovery the controller can see the observed commitment's pass or fail. Other output labels, the hidden mode, the outcome of an unexecuted choice, and the reference policy belong to the evaluator. World seeds, split names, template names and the raw parser object stay outside the planner. Calling the supplied-model constructor is a separate verification privilege.
+
+The representation supplies a binary persistent register, a typed route graph and the prior that a reader either returns a faithful value or a blank. The cost objective and strong-feasibility search are implemented by the engineer. The learner discovers which visible badge works and which observed values and commitments satisfy a caller. The task does not require learning navigation dynamics, the binary alphabet, or the meaning of the word “read.”
+
+## Parcel families
+
+The six classroom routes have two or three sites in a line. They cover an entrance-only reader, a late reader, a choice of reader prices, blank readers, a middle reader, and a receiver at the far end. Once a courier traverses an edge it cannot go back. Reaching a receiver with either type is sufficient for the arrival caller. Correct dispatch requires another decision at the receiver. A final-tick commitment can succeed. A move that consumes that same final tick leaves no time to dispatch.
+
+Six held-out parcel templates introduce forks. Some paths rejoin at a shared destination, while others end at different receivers. Different fixtures put the useful site on the left or right path, permit bypassing an expensive entrance read, require arrival with too little time for classification, provide no reader, or make even the shortest trip too long. The evaluator varies fees by seed. After the rule change, six separate short routes isolate the newly live reader, cheaper new opportunities, stable readers and a route with only blanks. Template names go into the experiment evidence.
+
+## Streaming dates
+
+The parser consumes an ordered record with three or four metadata sites, including its closing site, and an ambiguous numeric date such as `03/04`. The generator chooses distinct numbers from 1 through 12. Actual metadata fields are three bytes each, for example `k=1` or `m=-`. The payload determines the intended interpretation of the date. The owner can inspect the finite implementation in `worlds.Stream` and `worlds.StreamCursor`.
+
+On each intermediate chunk, `go0` consumes the chunk and advances the cursor. `go1` first saves a copy of its metadata into a single slot, overwriting any previous copy. Consumption removes the original from the native input deque. A read decodes the current chunk. At the closing site it decodes the retained copy when present, or the closing field when the slot is empty. The slot holds three payload bytes after capture, until replacement or closure. The current graph node encodes cursor progress and slot provenance. `stream_workspace` reports occupied raw slot bytes for the current tick. Python container, allocator and interpreter overhead contribute to process memory.
+
+At closure, the two commitments actually parse the two numeric fields and materialize alternative ISO dates. The direct caller requests the date in the marked ordering, the inverse caller requests the opposite, and the permissive caller accepts either valid format. The public adapter exports a graph of reachable cursor and slot configurations. Downstream commitments use the same action vocabulary as the parcel task. Actual episode execution consumes the physical sequence once. The separate finite checker can restore a chosen public site by replaying a prefix.
+
+The six parser templates test carrying an expiring entry field, retaining a middle header, using a trailer, overwriting a saved field, receiving only blanks, and a deadline that permits no extra read. The graph can branch on each consumed chunk and merge after a later overwrite. An empty slot and a slot carrying a blank are distinct native states. The conformance test checks every possible consume/copy path, both latent payloads, and every reachable site of every development parser fixture. It also verifies that overwriting or discarding the sole useful field makes its old contents inaccessible.
+
+Transfer therefore tests reuse of learned reader and caller laws across physical movement and stream buffering under one **supplied common representation**. It does not test discovering a date grammar, interpreting new words, aligning unrelated action names, or constructing the adapter. The native parser has fixed numeric fields, a one-slot buffer and deterministic readers. Noisy or payload-changing sensors, hidden post-entry outages, large documents and online-only learning remain open experiments.
+
+## Finite reference
+
+`reference.solve` uses the privately declared laws to enumerate observable continuations. It builds compatibility sets separately at each possible emission. Commitments must pass for every member of that set. For a read, it adds the fee and the mean optimal continuation fee weighted by branch cardinality. Moves retain the same compatibility set and cost no fee. A policy must succeed in all branches before its expected fee is eligible for comparison. The returned first-action set includes every tie. Infeasible cases have an empty feasible action set and infinite feasible fee. Agents may abstain on these or other cases. Abstentions and deadline failures are separate recorded outcomes.
+
+The reference has its own legality enumeration, clock recursion, support update and terminal truth table. It does not call the planner's search, the common transition helper, or the environment stepper. Separate tests check actual sensor values, physical effects and output grading against the declared semantics.

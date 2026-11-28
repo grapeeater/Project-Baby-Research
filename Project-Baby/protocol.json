@@ -1,0 +1,51 @@
+{
+  "id": "PB-A1A2-v1",
+  "dated": "2026-11-27",
+  "base_research_commit": "f88ad9ac4727988aafb1a824f8bbb5ef3ac9ec5e",
+  "development_seed": 41,
+  "official_seeds": [
+    1907,
+    2011,
+    2137,
+    2281,
+    2399,
+    2531,
+    2687,
+    2801
+  ],
+  "methods": [
+    "baby",
+    "cache",
+    "fresh",
+    "gru"
+  ],
+  "classroom_episodes": 384,
+  "lessons": [
+    32,
+    128,
+    384
+  ],
+  "drift_episodes": 96,
+  "probe_threshold": 0.95,
+  "neural_steps_per_lesson": 100,
+  "cycles": 3,
+  "learning_bytes": 16000000,
+  "rss_bytes": 1500000000,
+  "worker_seconds": 180,
+  "decision_ms": 500,
+  "job_minutes": 60,
+  "family_bootstrap_draws": 10000,
+  "scope": "Reset at episode starts only; balanced two secret payloads; fully visible typed route map with costs, deadlines, legal navigation. Model learns badge effects and per-goal output acceptability through common randomized experience. No model sees seed, task family name, latent bit or oracle feedback at inference. Neural optimizer seed is independent of every world seed.",
+  "phases": [
+    "Exact public-policy verification separately before learned comparisons: every reachable observable history on train and parcel boards, both hidden payloads, every goal, cache and fragment and fresh checked for feasibility and minimal probe cost. Stop exact arm and do not open transfer on disagreement.",
+    "Frozen cold and lesson assessment on source boards at 0,32,128,384 discovery episodes. Evaluate both payloads and every goal without feedback. Training logs shared for all arms and failures count.",
+    "Held-out parcel qualification before opening parser. Each world must gain at least 20 percentage points in feasible source completions above cold, achieve >=90% on feasible held-out parcel cases, abstain on >=95% of oracle-impossible parcels and have <=1% failed claimed-feasible parcel starts. No gate on comparative timing. Stop expansion if qualification fails.",
+    "Freeze learned laws and reset inference caches once per domain. Three passes in independently shuffled order on fixed boards, both bits and all callers. Include cold cache creation in costs. No target learning. Parser topology compiled from one-pass byte streams with an optional retention branch. New typed constituents or arbitrary raw code are outside scope. Score exact parser gate on every reachable observable history before parser policy runs.",
+    "Unannounced change to one badge at drift. Measure frozen before adaptation, then 96 equally available new randomized episodes, then re-evaluate same drift board cases. Assess corrected badge and preservation of stable laws. Also report drift evidence acquisition costs and all maintenance time."
+  ],
+  "primary": "Per independently seeded world, compare total controller decision time per decision (all cache builds, validations, hits, misses and model mask computation included) of Baby vs ordinary cache separately on parcel and parser. Paired bootstrap over 8 world+training seeds using paired time ratio-of-sums; three passes are repeated use, not independent units. Discovery/application time and external actions, probe fees, success, cold/warm latency reported separately. Hardware timings are descriptive.",
+  "advance": "Upper endpoint of 95% paired interval for (Baby/cache - 1) <= -0.10 on BOTH domains, no more than 1 percentage point lower overall success or 1% higher fee on either, and Baby total controller time including discovery has no regression vs cache. Otherwise do not advance the distinctive mechanism or exceed newborn scale.",
+  "controls": "Identical-class ordinary versioned subproblem cache and fresh contingent planner run the same observable model; shared exploration, terminal safety and cost objective. Additional from-scratch CPU GRU encodes sequences of typed state/action fields, predicts read and terminal outcomes from exactly the same public events and uses the ordinary planner. It is an advisory model control, not a sequence-policy benchmark. Fixed optimizer/steps; no tuning on held-out families. Small Transformer or policy-only recurrence deferred; they cannot establish an advantage over an exact conventional comparator on this finite objective.",
+  "accounting": "Charge failed exploratory actions, resets, paid blind reads, fit time, planning and repeated cache validations, memory measurements, total worker wall/CPU, working set/peak, peak traced temporary bytes during a separate instrumented decision replay, persisted checkpoints, deep resident learned object size including records, caches and indexes. RSS native peak includes transient allocations. Enforce bounded workers, one CPU thread and deterministic compute caps; resource failures stop run.",
+  "stopping": "Single official seed set, no favorable rerolls. True implementation defects require documented audit, preserved attempt, and a new labeled run. No neural/kernel fallback on resource failure. No claim of a learned guarantee. No stage advancement on comparator parity. Residual actions separately reserved."
+}
