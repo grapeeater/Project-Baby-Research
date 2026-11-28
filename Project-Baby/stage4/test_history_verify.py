@@ -6,6 +6,10 @@ from .history_world import Board, HistoryWorld, oracle_word
 
 
 class HiddenBoardReferenceTests(unittest.TestCase):
+    def test_real_controller_input_surface(self):
+        from .history_verify import check_controller_interface
+        self.assertIn("accounting",check_controller_interface())
+
     def test_private_distance_and_minimality_against_exhaustive_short_words(self):
         a=Board(0,((1,0,0),(0,1,0)),(0,1))
         b=Board(1,((1,0,0),(0,1,1)),(1,0))

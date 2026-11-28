@@ -162,11 +162,13 @@ def check_controller_interface():
         if isinstance(node,ast.Import):
             modules.update(q.name for q in node.names)
         elif isinstance(node,ast.ImportFrom):
+            if node.module=="accounting" and [q.name for q in node.names]!=["resident_bytes"]:
+                raise ValueError("Controller may use only the shared resident-memory counter")
             modules.add(node.module)
         elif isinstance(node,ast.Call) and isinstance(node.func,ast.Name):
             if node.func.id in {"open","eval","exec","__import__"}:
                 raise ValueError("Controller accesses an unregistered input")
-    if modules-set(("collections","functools","itertools","math","numpy","array","random")):
+    if modules-set(("collections","functools","itertools","math","numpy","array","random","accounting")):
         raise ValueError(f"Unexpected predictive-controller dependencies {modules}")
     return sorted(modules)
 
