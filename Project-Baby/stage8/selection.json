@@ -1,0 +1,10 @@
+{
+ "threshold": 0.999,
+ "discount": 1.0,
+ "mean_cost": 46.36972222222222,
+ "failed_boards": 1,
+ "boards": 7200,
+ "development_lifetimes": [8001, 8002, 8003],
+ "rule": "amended: fewest failed development boards, then cheapest",
+ "amendment": "stage8/AMENDMENT.md"
+}

@@ -1,0 +1,14 @@
+{
+ "family": "binary",
+ "boards": 600,
+ "baby_cost": 50.205,
+ "control_cost": 62.071666666666665,
+ "saving": 0.1911768654512257,
+ "baby_boards_with_errors": 0,
+ "baby_error_rate_words": 0.0,
+ "baby_unresolved_stops": 600,
+ "control_boards_with_errors": 0,
+ "control_unresolved": 0,
+ "worst_boards": []
+}
+seconds 131.5

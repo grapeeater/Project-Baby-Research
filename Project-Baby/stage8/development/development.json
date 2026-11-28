@@ -1,0 +1,720 @@
+{
+ "settings": [
+  {
+   "threshold": 0.99,
+   "discount": 1.0,
+   "boards": 7200,
+   "mean_cost": 40.37611111111111,
+   "failed_boards": 37,
+   "types": {
+    "binary": {
+     "boards": 1800,
+     "mean_cost": 19.239444444444445,
+     "failed_boards": 0
+    },
+    "ternary": {
+     "boards": 1800,
+     "mean_cost": 49.215,
+     "failed_boards": 0
+    },
+    "mixed": {
+     "boards": 1800,
+     "mean_cost": 51.949444444444445,
+     "failed_boards": 10
+    },
+    "shift": {
+     "boards": 1800,
+     "mean_cost": 41.10055555555556,
+     "failed_boards": 27
+    }
+   },
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8001,
+     "k": 269,
+     "family": "ternary",
+     "wrong_words": 321
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 151
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 202,
+     "family": "ternary",
+     "wrong_words": 486
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 205,
+     "family": "ternary",
+     "wrong_words": 525
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 207,
+     "family": "ternary",
+     "wrong_words": 525
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 208,
+     "family": "ternary",
+     "wrong_words": 649
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 244,
+     "family": "ternary",
+     "wrong_words": 661
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 247,
+     "family": "ternary",
+     "wrong_words": 990
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 253,
+     "family": "ternary",
+     "wrong_words": 348
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 269,
+     "family": "ternary",
+     "wrong_words": 321
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 301,
+     "family": "ternary",
+     "wrong_words": 143
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 79,
+     "family": "ternary",
+     "wrong_words": 262
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 95,
+     "family": "ternary",
+     "wrong_words": 294
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 183,
+     "family": "ternary",
+     "wrong_words": 519
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 224,
+     "family": "ternary",
+     "wrong_words": 892
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 278,
+     "family": "ternary",
+     "wrong_words": 143
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 295,
+     "family": "ternary",
+     "wrong_words": 394
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 471,
+     "family": "ternary",
+     "wrong_words": 348
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 522
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 201,
+     "family": "ternary",
+     "wrong_words": 702
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 202,
+     "family": "ternary",
+     "wrong_words": 772
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 205,
+     "family": "ternary",
+     "wrong_words": 1854
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 211,
+     "family": "ternary",
+     "wrong_words": 394
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 214,
+     "family": "ternary",
+     "wrong_words": 628
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 229,
+     "family": "ternary",
+     "wrong_words": 255
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 281,
+     "family": "ternary",
+     "wrong_words": 1154
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 295,
+     "family": "ternary",
+     "wrong_words": 394
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 308,
+     "family": "ternary",
+     "wrong_words": 348
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 138,
+     "family": "ternary",
+     "wrong_words": 3
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 598,
+     "family": "ternary",
+     "wrong_words": 510
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 205,
+     "family": "ternary",
+     "wrong_words": 348
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 216,
+     "family": "ternary",
+     "wrong_words": 628
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 217,
+     "family": "ternary",
+     "wrong_words": 803
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 225,
+     "family": "ternary",
+     "wrong_words": 542
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 275,
+     "family": "ternary",
+     "wrong_words": 6
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 319,
+     "family": "ternary",
+     "wrong_words": 729
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 386,
+     "family": "ternary",
+     "wrong_words": 225
+    }
+   ]
+  },
+  {
+   "threshold": 0.99,
+   "discount": 0.98,
+   "boards": 7200,
+   "mean_cost": 41.61875,
+   "failed_boards": 12,
+   "types": {
+    "binary": {
+     "boards": 1800,
+     "mean_cost": 25.55666666666667,
+     "failed_boards": 0
+    },
+    "ternary": {
+     "boards": 1800,
+     "mean_cost": 49.223333333333336,
+     "failed_boards": 0
+    },
+    "mixed": {
+     "boards": 1800,
+     "mean_cost": 51.952222222222225,
+     "failed_boards": 8
+    },
+    "shift": {
+     "boards": 1800,
+     "mean_cost": 39.742777777777775,
+     "failed_boards": 4
+    }
+   },
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8001,
+     "k": 269,
+     "family": "ternary",
+     "wrong_words": 321
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 151
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 79,
+     "family": "ternary",
+     "wrong_words": 262
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 95,
+     "family": "ternary",
+     "wrong_words": 294
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 224,
+     "family": "ternary",
+     "wrong_words": 892
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 295,
+     "family": "ternary",
+     "wrong_words": 394
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 471,
+     "family": "ternary",
+     "wrong_words": 348
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 522
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 211,
+     "family": "ternary",
+     "wrong_words": 394
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 138,
+     "family": "ternary",
+     "wrong_words": 3
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 598,
+     "family": "ternary",
+     "wrong_words": 510
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 217,
+     "family": "ternary",
+     "wrong_words": 803
+    }
+   ]
+  },
+  {
+   "threshold": 0.995,
+   "discount": 1.0,
+   "boards": 7200,
+   "mean_cost": 42.162638888888885,
+   "failed_boards": 19,
+   "types": {
+    "binary": {
+     "boards": 1800,
+     "mean_cost": 21.358333333333334,
+     "failed_boards": 0
+    },
+    "ternary": {
+     "boards": 1800,
+     "mean_cost": 49.215,
+     "failed_boards": 0
+    },
+    "mixed": {
+     "boards": 1800,
+     "mean_cost": 53.937777777777775,
+     "failed_boards": 4
+    },
+    "shift": {
+     "boards": 1800,
+     "mean_cost": 44.13944444444444,
+     "failed_boards": 15
+    }
+   },
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 151
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 202,
+     "family": "ternary",
+     "wrong_words": 486
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 247,
+     "family": "ternary",
+     "wrong_words": 990
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 253,
+     "family": "ternary",
+     "wrong_words": 348
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 269,
+     "family": "ternary",
+     "wrong_words": 321
+    },
+    {
+     "type": "shift",
+     "lifetime": 8001,
+     "k": 301,
+     "family": "ternary",
+     "wrong_words": 143
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 79,
+     "family": "ternary",
+     "wrong_words": 262
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 278,
+     "family": "ternary",
+     "wrong_words": 143
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 522
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 202,
+     "family": "ternary",
+     "wrong_words": 772
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 211,
+     "family": "ternary",
+     "wrong_words": 394
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 229,
+     "family": "ternary",
+     "wrong_words": 255
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 295,
+     "family": "ternary",
+     "wrong_words": 394
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 138,
+     "family": "ternary",
+     "wrong_words": 3
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 598,
+     "family": "ternary",
+     "wrong_words": 510
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 217,
+     "family": "ternary",
+     "wrong_words": 803
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 225,
+     "family": "ternary",
+     "wrong_words": 542
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 319,
+     "family": "ternary",
+     "wrong_words": 729
+    },
+    {
+     "type": "shift",
+     "lifetime": 8003,
+     "k": 386,
+     "family": "ternary",
+     "wrong_words": 225
+    }
+   ]
+  },
+  {
+   "threshold": 0.995,
+   "discount": 0.98,
+   "boards": 7200,
+   "mean_cost": 44.15819444444445,
+   "failed_boards": 5,
+   "types": {
+    "binary": {
+     "boards": 1800,
+     "mean_cost": 30.567222222222224,
+     "failed_boards": 0
+    },
+    "ternary": {
+     "boards": 1800,
+     "mean_cost": 49.223333333333336,
+     "failed_boards": 0
+    },
+    "mixed": {
+     "boards": 1800,
+     "mean_cost": 53.754444444444445,
+     "failed_boards": 4
+    },
+    "shift": {
+     "boards": 1800,
+     "mean_cost": 43.08777777777778,
+     "failed_boards": 1
+    }
+   },
+   "failures": [
+    {
+     "type": "mixed",
+     "lifetime": 8001,
+     "k": 269,
+     "family": "ternary",
+     "wrong_words": 321
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8002,
+     "k": 79,
+     "family": "ternary",
+     "wrong_words": 262
+    },
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 522
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 138,
+     "family": "ternary",
+     "wrong_words": 3
+    },
+    {
+     "type": "mixed",
+     "lifetime": 8003,
+     "k": 598,
+     "family": "ternary",
+     "wrong_words": 510
+    }
+   ]
+  },
+  {
+   "threshold": 0.999,
+   "discount": 1.0,
+   "boards": 7200,
+   "mean_cost": 46.36972222222222,
+   "failed_boards": 1,
+   "types": {
+    "binary": {
+     "boards": 1800,
+     "mean_cost": 30.682222222222222,
+     "failed_boards": 0
+    },
+    "ternary": {
+     "boards": 1800,
+     "mean_cost": 49.215,
+     "failed_boards": 0
+    },
+    "mixed": {
+     "boards": 1800,
+     "mean_cost": 55.54611111111111,
+     "failed_boards": 0
+    },
+    "shift": {
+     "boards": 1800,
+     "mean_cost": 50.035555555555554,
+     "failed_boards": 1
+    }
+   },
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 522
+    }
+   ]
+  },
+  {
+   "threshold": 0.999,
+   "discount": 0.98,
+   "boards": 7200,
+   "mean_cost": 49.8225,
+   "failed_boards": 1,
+   "types": {
+    "binary": {
+     "boards": 1800,
+     "mean_cost": 43.83611111111111,
+     "failed_boards": 0
+    },
+    "ternary": {
+     "boards": 1800,
+     "mean_cost": 49.223333333333336,
+     "failed_boards": 0
+    },
+    "mixed": {
+     "boards": 1800,
+     "mean_cost": 55.550555555555555,
+     "failed_boards": 0
+    },
+    "shift": {
+     "boards": 1800,
+     "mean_cost": 50.68,
+     "failed_boards": 1
+    }
+   },
+   "failures": [
+    {
+     "type": "shift",
+     "lifetime": 8002,
+     "k": 200,
+     "family": "ternary",
+     "wrong_words": 522
+    }
+   ]
+  }
+ ],
+ "control": {
+  "boards": 7200,
+  "mean_cost": 56.208888888888886,
+  "failed_boards": 0
+ }
+}
