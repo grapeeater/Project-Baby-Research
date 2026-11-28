@@ -1,0 +1,95 @@
+{
+  "version": "0.1.0",
+  "run_id": "20261128T004436-c145ea",
+  "status": "cancelled",
+  "started_at": "2026-11-28T00:44:36.776508+00:00",
+  "repo": "C:\\Users\\jdman\\Documents\\DaveLM-Research-Lab",
+  "base_commit": "91a2f166c877045f6fbfb84a9c309a4272fea01c",
+  "objective": "Independent neural architecture research and Astra synthesis, documentation only",
+  "worktree_root": "C:\\Users\\jdman\\.orchestrate\\wt\\05d1dc6a62",
+  "tasks": {
+    "sol_01": {
+      "task_id": "sol_01",
+      "worker": "codex-gpt-6-2-sol-high",
+      "requested_model": "gpt-6.2-sol",
+      "model_identity_verified": false,
+      "status": "cancelled",
+      "started_at": "2026-11-28T00:44:36.784783+00:00",
+      "worktree": "C:\\Users\\jdman\\.orchestrate\\wt\\05d1dc6a62\\0",
+      "checks": [],
+      "cost_usd": null,
+      "usage": {},
+      "changed_files": [],
+      "limits": {},
+      "process": {
+        "status": "cancelled",
+        "returncode": 3221225786,
+        "duration_seconds": 55.108182,
+        "error": "Worker cancellation requested."
+      },
+      "error": "Worker cancellation requested.",
+      "finished_at": "2026-11-28T00:45:32.262534+00:00"
+    },
+    "sol_02": {
+      "task_id": "sol_02",
+      "worker": "codex-gpt-6-2-sol-high",
+      "requested_model": "gpt-6.2-sol",
+      "model_identity_verified": false,
+      "status": "cancelled",
+      "started_at": "2026-11-28T00:44:36.784962+00:00",
+      "worktree": "C:\\Users\\jdman\\.orchestrate\\wt\\05d1dc6a62\\1",
+      "checks": [],
+      "cost_usd": null,
+      "usage": {},
+      "changed_files": [],
+      "limits": {},
+      "process": {
+        "status": "cancelled",
+        "returncode": 3221225786,
+        "duration_seconds": 54.305213,
+        "error": "Worker cancellation requested."
+      },
+      "error": "Worker cancellation requested.",
+      "finished_at": "2026-11-28T00:45:32.262385+00:00"
+    },
+    "sol_03": {
+      "task_id": "sol_03",
+      "worker": "codex-gpt-6-2-sol-high",
+      "requested_model": "gpt-6.2-sol",
+      "model_identity_verified": false,
+      "status": "cancelled",
+      "started_at": "2026-11-28T00:44:36.784863+00:00",
+      "worktree": "C:\\Users\\jdman\\.orchestrate\\wt\\05d1dc6a62\\2",
+      "checks": [],
+      "cost_usd": null,
+      "usage": {},
+      "changed_files": [],
+      "limits": {},
+      "process": {
+        "status": "cancelled",
+        "returncode": 3221225786,
+        "duration_seconds": 54.720307,
+        "error": "Worker cancellation requested."
+      },
+      "error": "Worker cancellation requested.",
+      "finished_at": "2026-11-28T00:45:32.262459+00:00"
+    },
+    "astra_director": {
+      "task_id": "astra_director",
+      "status": "cancelled",
+      "error": "Run stopped."
+    }
+  },
+  "cost_note": "Provider estimates only. Unknown is not zero. Allocation is not a hard billing cap.",
+  "reserved_usd": 1.0,
+  "finished_at": "2026-11-28T00:45:32.268133+00:00",
+  "reported_cost_usd": null,
+  "cost_incomplete": true,
+  "original_checkout": {
+    "checked": true,
+    "unchanged": true,
+    "head": "91a2f166c877045f6fbfb84a9c309a4272fea01c",
+    "changed_paths": [],
+    "changed_path_count": 0
+  }
+}

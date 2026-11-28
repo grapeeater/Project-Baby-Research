@@ -2,7 +2,7 @@
 
 This independent workspace is reserved for the requested research-only campaign. It is separate from existing DaveLM, Baby, Mangaris, Architecture Lab and Orchestrate Studio projects.
 
-**Status: campaign authorized.** The owner directed the team to proceed despite the earlier readiness concerns and accepted the possibility of consuming existing Codex credits. The earlier [readiness check](Scientific-Reviews/READINESS_CHECK.md) is historical context, not a stop instruction for this authorized run. Do not purchase credits or use external paid API providers.
+**Status: stopped after operational failures.** The owner authorized the campaign despite the earlier readiness concerns and accepted the possibility of consuming existing Codex credits. Three Sol researchers were launched, but each encountered an execution-runtime failure. The run was stopped under the owner's three-failure rule before the Astra task could start. See [CAMPAIGN_STATUS.md](Scientific-Reviews/CAMPAIGN_STATUS.md). Do not purchase credits or use external paid API providers.
 
 The team is exactly one GPT-6.2 Astra research director and three independent GPT-6.2 Sol researchers. No model implementation, training, dataset or model-weight downloads, external paid API use, purchases, dependency installation, or proposed experiments are authorized by this workspace.
 

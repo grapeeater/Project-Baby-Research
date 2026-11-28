@@ -1,0 +1,10 @@
+2026-11-28T00:44:37.468913Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-11-28T00:44:37.580049Z  WARN codex_skills_extension::loader::metadata: ignoring file:///C:/Users/jdman/.agents/skills/orchestrate/agents/openai.yaml: invalid openai.yaml: policy.products[2]: unknown variant `api`, expected one of `CHATGPT`, `chatgpt`, `CODEX`, `codex`, `ATLAS`, `atlas` at line 12 column 5
+2026-11-28T00:44:44.828682Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: app runtime provisioning service is unavailable; refusing helper fallback\")" }
+2026-11-28T00:44:44.897883Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: app runtime provisioning service is unavailable; refusing helper fallback\")" }
+2026-11-28T00:45:27.354791Z  WARN codex_sandboxing::violation: recorded sandbox violation: resource=filesystem backend=windows_sandbox reason=failed_to_write_file path=unknown
+2026-11-28T00:45:27.360320Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0 seconds
+Output:
+Failed to write file C:\Users\jdman\.orchestrate\wt\05d1dc6a62\0\Research\Sol-01\RESEARCH_REPORT.md
+
