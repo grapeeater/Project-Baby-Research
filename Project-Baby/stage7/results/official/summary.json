@@ -1,0 +1,402 @@
+{
+  "groups": {
+    "binary": {
+      "hybrid": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 50.583333333333336,
+        "distinct_goals": 6.0,
+        "alias": null,
+        "queries": 761,
+        "physical_training_units": 2428,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 312,
+        "strict_solved": 312,
+        "random_word_success": 0.16302437929749689,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 6.59375,
+        "max_bytes": 5824788
+      },
+      "residual": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 79.125,
+        "distinct_goals": 6.0,
+        "alias": null,
+        "queries": 980,
+        "physical_training_units": 3798,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 312,
+        "strict_solved": 312,
+        "random_word_success": 0.16302437929749689,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 1.015625,
+        "max_bytes": 35267
+      },
+      "version": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 62.729166666666664,
+        "distinct_goals": 6.0,
+        "alias": null,
+        "queries": 922,
+        "physical_training_units": 3011,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 312,
+        "strict_solved": 312,
+        "random_word_success": 0.16302437929749689,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 7.453125,
+        "max_bytes": 5826442
+      },
+      "suffix": {
+        "accuracy": 0.8763020833333334,
+        "joint": 0.9322916666666666,
+        "shortest": 0.9322916666666666,
+        "cost": 78.0,
+        "distinct_goals": 6.0,
+        "alias": null,
+        "queries": 1152,
+        "physical_training_units": 3744,
+        "correct_predictions": 2019,
+        "predictions": 2304,
+        "solved": 358,
+        "goals": 384,
+        "shortest_solved": 358,
+        "strict_goals": 312,
+        "strict_solved": 286,
+        "random_word_success": 0.16302437929749689,
+        "aliases_tested": 0,
+        "aliases_correct": 0,
+        "long_alias_pairs": 0,
+        "long_alias_correct": 0,
+        "cpu_s": 1.953125,
+        "max_bytes": 138116
+      }
+    },
+    "ternary": {
+      "hybrid": {
+        "accuracy": 0.9891493055555556,
+        "joint": 0.8854166666666666,
+        "shortest": 0.8854166666666666,
+        "cost": 48.395833333333336,
+        "distinct_goals": 5.0625,
+        "alias": 0.9375,
+        "queries": 747,
+        "physical_training_units": 2323,
+        "correct_predictions": 2279,
+        "predictions": 2304,
+        "solved": 340,
+        "goals": 384,
+        "shortest_solved": 340,
+        "strict_goals": 336,
+        "strict_solved": 306,
+        "random_word_success": 0.14269806591471057,
+        "aliases_tested": 48,
+        "aliases_correct": 45,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 45,
+        "cpu_s": 22.40625,
+        "max_bytes": 5826159
+      },
+      "residual": {
+        "accuracy": 0.9513888888888888,
+        "joint": 0.84375,
+        "shortest": 0.8229166666666666,
+        "cost": 79.58333333333333,
+        "distinct_goals": 5.0625,
+        "alias": 0.8541666666666666,
+        "queries": 1055,
+        "physical_training_units": 3820,
+        "correct_predictions": 2192,
+        "predictions": 2304,
+        "solved": 324,
+        "goals": 384,
+        "shortest_solved": 316,
+        "strict_goals": 336,
+        "strict_solved": 280,
+        "random_word_success": 0.14269806591471057,
+        "aliases_tested": 48,
+        "aliases_correct": 41,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 41,
+        "cpu_s": 2.015625,
+        "max_bytes": 127171
+      },
+      "version": {
+        "accuracy": 1.0,
+        "joint": 1.0,
+        "shortest": 1.0,
+        "cost": 48.958333333333336,
+        "distinct_goals": 5.0625,
+        "alias": 1.0,
+        "queries": 759,
+        "physical_training_units": 2350,
+        "correct_predictions": 2304,
+        "predictions": 2304,
+        "solved": 384,
+        "goals": 384,
+        "shortest_solved": 384,
+        "strict_goals": 336,
+        "strict_solved": 336,
+        "random_word_success": 0.14269806591471057,
+        "aliases_tested": 48,
+        "aliases_correct": 48,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 48,
+        "cpu_s": 7.796875,
+        "max_bytes": 5825690
+      },
+      "suffix": {
+        "accuracy": 0.7612847222222222,
+        "joint": 0.7734375,
+        "shortest": 0.7734375,
+        "cost": 78.0,
+        "distinct_goals": 5.0625,
+        "alias": 0.41666666666666663,
+        "queries": 1152,
+        "physical_training_units": 3744,
+        "correct_predictions": 1754,
+        "predictions": 2304,
+        "solved": 297,
+        "goals": 384,
+        "shortest_solved": 297,
+        "strict_goals": 336,
+        "strict_solved": 249,
+        "random_word_success": 0.14269806591471057,
+        "aliases_tested": 48,
+        "aliases_correct": 20,
+        "long_alias_pairs": 48,
+        "long_alias_correct": 20,
+        "cpu_s": 4.375,
+        "max_bytes": 193452
+      }
+    }
+  },
+  "comparisons": {
+    "binary": {
+      "version": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.19394765218772803,
+          "interval": [
+            0.1830657631137162,
+            0.20513933826058792
+          ]
+        }
+      },
+      "suffix": {
+        "accuracy": {
+          "effect": 0.12369791666666666,
+          "interval": [
+            0.09765625,
+            0.15060763888888887
+          ]
+        },
+        "joint": {
+          "effect": 0.06770833333333334,
+          "interval": [
+            0.0,
+            0.16145833333333334
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.35149572649572647,
+          "interval": [
+            0.3378739316239316,
+            0.36538461538461536
+          ]
+        }
+      },
+      "strongest": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.19394765218772803,
+          "interval": [
+            0.1830657631137162,
+            0.20513933826058792
+          ]
+        }
+      },
+      "residual": {
+        "accuracy": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.3606708011307592,
+          "interval": [
+            0.3471168954479428,
+            0.3748066965987033
+          ]
+        }
+      }
+    },
+    "ternary": {
+      "version": {
+        "accuracy": {
+          "effect": -0.010850694444444448,
+          "interval": [
+            -0.02126736111111112,
+            -0.0008680555555555525
+          ]
+        },
+        "joint": {
+          "effect": -0.11458333333333334,
+          "interval": [
+            -0.23177083333333334,
+            -0.0234375
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.006712133784694485,
+          "interval": [
+            -0.038760101877959544,
+            0.0560097708229806
+          ]
+        }
+      },
+      "suffix": {
+        "accuracy": {
+          "effect": 0.22786458333333331,
+          "interval": [
+            0.17404513888888887,
+            0.2782118055555555
+          ]
+        },
+        "joint": {
+          "effect": 0.11197916666666666,
+          "interval": [
+            -0.09635416666666666,
+            0.3255208333333333
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.3795405982905983,
+          "interval": [
+            0.34935897435897434,
+            0.4078525641025641
+          ]
+        }
+      },
+      "strongest": {
+        "accuracy": {
+          "effect": -0.010850694444444448,
+          "interval": [
+            -0.02126736111111112,
+            -0.0008680555555555525
+          ]
+        },
+        "joint": {
+          "effect": -0.11458333333333334,
+          "interval": [
+            -0.23177083333333334,
+            -0.0234375
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.006712133784694485,
+          "interval": [
+            -0.038760101877959544,
+            0.0560097708229806
+          ]
+        }
+      },
+      "residual": {
+        "accuracy": {
+          "effect": 0.03776041666666666,
+          "interval": [
+            0.013020833333333315,
+            0.0642361111111111
+          ]
+        },
+        "joint": {
+          "effect": 0.04166666666666667,
+          "interval": [
+            -0.1015625,
+            0.19531250000000003
+          ]
+        },
+        "cost_saving": {
+          "effect": 0.3917897921906435,
+          "interval": [
+            0.3618245861040546,
+            0.41989296314652585
+          ]
+        }
+      }
+    }
+  },
+  "routes": {
+    "performance_gain": false,
+    "interaction_saving": false
+  },
+  "gates": {
+    "binary_mastery": true,
+    "ternary_mastery": false,
+    "material_advantage": false,
+    "aliases": true,
+    "novel_aliases": true
+  },
+  "performance_pass": false
+}

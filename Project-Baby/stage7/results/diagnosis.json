@@ -1,0 +1,70 @@
+{
+  "bound": {
+    "three_state_rules": 41928,
+    "excluded_known_rules": 183,
+    "free_peer_exclusions": 2,
+    "eligible_rules": 41743,
+    "entropy_bits": 15.349246667866861,
+    "optimistic_minimum_mean_actions": 43.396986671467445,
+    "cheapest_query_capacities": {
+      "1": 1,
+      "2": 3,
+      "3": 9,
+      "4": 27,
+      "5": 81
+    },
+    "hypothetical_full_bit_queries": {
+      "1": 1,
+      "2": 3,
+      "3": 9,
+      "4": 2.3492466678668613
+    },
+    "assumptions": "Uniform minimal three-state rule; identify the exact rule with zero error; learner is granted free knowledge of excluded and peer rules. Every distinct query reveals at most one bit, and every button/read has its registered cost. This lower bound does not apply to approximate prediction, goal-only success, or prior distributions concentrated on fewer rules."
+  },
+  "wrong_boards": [
+    {
+      "seed": 92470,
+      "board": 2,
+      "wrong": 8,
+      "stop": {
+        "survivors": 8,
+        "mode": "stage5_risk_threshold"
+      },
+      "cost": 45
+    },
+    {
+      "seed": 92957,
+      "board": 2,
+      "wrong": 8,
+      "stop": {
+        "survivors": 505,
+        "mode": "stage5_risk_threshold"
+      },
+      "cost": 23
+    },
+    {
+      "seed": 95392,
+      "board": 1,
+      "wrong": 1,
+      "stop": {
+        "survivors": 8,
+        "mode": "no_sampled_disagreement"
+      },
+      "cost": 40
+    },
+    {
+      "seed": 97340,
+      "board": 1,
+      "wrong": 8,
+      "stop": {
+        "survivors": 505,
+        "mode": "stage5_risk_threshold"
+      },
+      "cost": 23
+    }
+  ],
+  "ternary_formal_distinct_laws": 48,
+  "ternary_overlap_prior": 0,
+  "audit_sha256": "0380188842233da1106b3366a1ad7da1268ef5a14782e9518e3b2015588e9b78",
+  "note": "The lower bound concerns exact rule identification under an explicitly favorable prior. It does not prove the original accuracy/goal promotion threshold impossible."
+}
