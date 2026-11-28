@@ -1,0 +1,10 @@
+{
+ "actions": 2576274,
+ "tasks": 254880,
+ "false_rules": 0,
+ "false_facts": 0,
+ "rules_written": 757963,
+ "restored": 5760,
+ "files": 1296,
+ "passed": true
+}
