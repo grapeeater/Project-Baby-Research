@@ -1,0 +1,102 @@
+{
+ "used_rule_sets": 574,
+ "used_lock_sets": 160,
+ "worlds": {
+  "m1": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": true,
+   "closest_overlap": 0.5,
+   "closest_lock_overlap": 0.14,
+   "eligible": true,
+   "sha256": "ff08fb2c20bc1f190b03d1231f868bcf2c5ef9a1f3a4c71dcd5a0c309889759b"
+  },
+  "m2": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": true,
+   "closest_overlap": 0.54,
+   "closest_lock_overlap": 0.09,
+   "eligible": true,
+   "sha256": "c1115a08fd31d1d98308460c40632eb417268e20e98a4236da8abfd50b8a3189"
+  },
+  "m3": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": true,
+   "closest_overlap": 0.56,
+   "closest_lock_overlap": 0.26,
+   "eligible": true,
+   "sha256": "d378c055a0177f6bb00afa2bfb00d59205753f15037e970263b29f288b7e5573"
+  },
+  "m4": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": true,
+   "closest_overlap": 0.28,
+   "closest_lock_overlap": 0.16,
+   "eligible": true,
+   "sha256": "3c2923aa5a1e92eb3c0733ac6922f6690c7b36aeedd216c38cb47d2ea46e22d7"
+  },
+  "m5": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": true,
+   "closest_overlap": 0.76,
+   "closest_lock_overlap": 0.43,
+   "eligible": true,
+   "sha256": "4d95eaf7efcfeb9e9b4b8e6e7c6e83190a8f36929789282b8be4b387740d07d4"
+  },
+  "m6": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": false,
+   "closest_overlap": 0.41,
+   "closest_lock_overlap": 1.0,
+   "eligible": false,
+   "sha256": "4f80fd30d00f8e265e840a1e738de6ff0661b45ef8032b6571a7fbd9f1ef2002"
+  },
+  "m7": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": true,
+   "closest_overlap": 0.26,
+   "closest_lock_overlap": 0.27,
+   "eligible": true,
+   "sha256": "a556298f7bf6ba67e1476d93dea548b358664e430d2bcd1cc44534773465e36b"
+  },
+  "m8": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "tasks": true,
+   "new": true,
+   "closest_overlap": 0.75,
+   "closest_lock_overlap": 0.75,
+   "eligible": true,
+   "sha256": "b50b6366933f89d1856e85fb4e42ef7f767bf5947a4681417caa38bb62e7024f"
+  }
+ }
+}
