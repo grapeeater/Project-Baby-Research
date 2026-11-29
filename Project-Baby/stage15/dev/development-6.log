@@ -1,0 +1,56 @@
+{
+ "child": {
+  "reachable_lifetimes": 48,
+  "with_wrong_belief": 0,
+  "failed_per_episode": 0.9456944444444444,
+  "probe_success": 1.0,
+  "false_knowledge": 0,
+  "testable_decided": 101,
+  "tested_by_third": 0.9900990099009901,
+  "bands": {},
+  "unreachable_proven_probes": {
+   "n": 177,
+   "confident": 0.0,
+   "right": null,
+   "success_all": 1.0
+  }
+ },
+ "new": {
+  "reachable_lifetimes": 48,
+  "with_wrong_belief": 0,
+  "failed_per_episode": 0.4413888888888889,
+  "probe_success": 1.0,
+  "false_knowledge": 0,
+  "testable_decided": 52,
+  "tested_by_third": 0.9807692307692307,
+  "bands": {
+   "0": {
+    "n": 351,
+    "stated": 0.004334220498603738,
+    "actual": 0.0
+   },
+   "1": {
+    "n": 329,
+    "stated": 0.20156230909471326,
+    "actual": 0.425531914893617
+   },
+   "2": {
+    "n": 39,
+    "stated": 0.7588285843921104,
+    "actual": 1.0
+   },
+   "3": {
+    "n": 1921,
+    "stated": 0.9729261530175332,
+    "actual": 0.9979177511712649
+   }
+  },
+  "unreachable_proven_probes": {
+   "n": 134,
+   "confident": 0.22388059701492538,
+   "right": 1.0,
+   "success_all": 1.0
+  }
+ },
+ "commit": null
+}
