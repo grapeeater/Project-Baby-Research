@@ -1,0 +1,53 @@
+{
+ "used_rule_sets": 185,
+ "worlds": {
+  "h1": {
+   "new": true,
+   "closest_overlap": 0.28,
+   "problems": 0,
+   "sha256": "a925ff3be9880d7c48db642a20116edfbc1088b7d939da67a754a46d396286e4"
+  },
+  "h2": {
+   "new": true,
+   "closest_overlap": 0.5,
+   "problems": 0,
+   "sha256": "809002d7cc209f7b3d05c4783e717a86a118c8a4c52da3ed16dcbd6268851b7e"
+  },
+  "h3": {
+   "new": true,
+   "closest_overlap": 0.16,
+   "problems": 0,
+   "sha256": "81afc95ae0cd2ccd9a92b62ae3f34b0b70957f3bf004b64038c518751af457bd"
+  },
+  "h4": {
+   "new": true,
+   "closest_overlap": 0.74,
+   "problems": 0,
+   "sha256": "be760ef715d2d017ba4328babb0fdfc1c7d5c841a07f7c7f2552bbcc4ae93079"
+  },
+  "h5": {
+   "new": false,
+   "closest_overlap": 1.0,
+   "problems": 0,
+   "sha256": "79aa198703b3734f31e4ca15e13a0044ff491525dbc4b1a40d34544cf87f5ada"
+  },
+  "h6": {
+   "new": false,
+   "closest_overlap": 0.95,
+   "problems": 0,
+   "sha256": "01e30655628496d826a34c6b0e2d7c452908149d4d1d77d03094c2b435fca69a"
+  },
+  "h7": {
+   "new": true,
+   "closest_overlap": 0.6,
+   "problems": 0,
+   "sha256": "3eccb5c54507b766d3719a31d4d56ab935cc9be6f71091bb35a2d45a7f2369bd"
+  },
+  "h8": {
+   "new": true,
+   "closest_overlap": 0.17,
+   "problems": 0,
+   "sha256": "10ba58bcc09ace539afc8d698184615f50e0e4b448e424392c9f22bcb2949b59"
+  }
+ }
+}
