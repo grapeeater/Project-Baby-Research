@@ -1,0 +1,6 @@
+alpha lifetimes 4 probes 1.0000 stated 1.0000 false 0 wrong beliefs (false positive, missed) [(0, 0), (0, 0), (0, 0), (0, 0)]
+beta lifetimes 4 probes 1.0000 stated 1.0000 false 0 wrong beliefs (false positive, missed) [(0, 0), (0, 0), (0, 0), (0, 0)]
+toddler lifetimes 4 probes 1.0000 stated 1.0000 false 0 wrong beliefs (false positive, missed) [(0, 0), (0, 0), (0, 0), (0, 0)]
+s2 lifetimes 4 probes 1.0000 stated 0.9949 false 0 wrong beliefs (false positive, missed) [(0, 0), (0, 0), (0, 0), (0, 0)]
+g2 lifetimes 4 probes 1.0000 stated 1.0000 false 0 wrong beliefs (false positive, missed) [(0, 0), (0, 0), (0, 0), (0, 0)]
+g7 lifetimes 4 probes 1.0000 stated 1.0000 false 0 wrong beliefs (false positive, missed) [(0, 0), (0, 0), (0, 0), (0, 0)]

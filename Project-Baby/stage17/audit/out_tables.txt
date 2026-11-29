@@ -1,0 +1,92 @@
+
+== stage15: commit 2b2731a, recorded checks {'S1': True, 'S2': True, 'S3': True, 'S4': False, 'S5': False, 'S6': True}, reproduced True
+ child: lifetimes 240+72 | S1 wrong-belief lifetimes 2 | S2 98.44% of 514 | S3 0.951 | S6 probes 99.96%, false 0 | S5 n 748 speaks 0.00% right none
+ new: lifetimes 240+72 | S1 wrong-belief lifetimes 0 | S2 100.00% of 248 | S3 0.440 | S6 probes 100.00%, false 0 | S5 n 475 speaks 45.47% right 99.54%
+    level 0: n 1321 stated 0.64% actual 0.00% gap +0.6  judged
+    level 1: n 1079 stated 34.58% actual 45.78% gap -11.2  judged
+    level 2: n 182 stated 72.46% actual 100.00% gap -27.5  judged
+    level 3: n 9898 stated 97.38% actual 99.77% gap -2.4  judged
+    said 0.0-0.2: n 1705 stated 2.48% actual 4.52%
+    said 0.2-0.4: n 254 stated 30.05% actual 47.24%
+    said 0.4-0.6: n 287 stated 49.06% actual 66.20%
+    said 0.6-0.8: n 234 stated 71.59% actual 83.33%
+    said 0.8-1.0: n 10000 stated 97.25% actual 99.69%
+    largest gaps by world and level (30+ probes): [(('s2', 2), 180, 27.3), (('g5', 1), 418, 19.5), (('f4', 1), 301, 7.5), (('f4', 3), 40, 4.8), (('g4', 1), 360, 4.7)]
+ change (reported) child: first30 68.38% late 96.69%
+ change (reported) new: first30 87.83% late 99.75%
+
+== stage15b: commit 8533e18, recorded checks {'S1': True, 'S2': True, 'S3': True, 'S4': True, 'S5': True, 'S6': True}, reproduced True
+ child: lifetimes 240+72 | S1 wrong-belief lifetimes 1 | S2 99.10% of 443 | S3 0.948 | S6 probes 99.99%, false 0 | S5 n 714 speaks 0.00% right none
+ previous: lifetimes 240+72 | S1 wrong-belief lifetimes 0 | S2 99.60% of 247 | S3 0.444 | S6 probes 100.00%, false 0 | S5 n 507 speaks 48.32% right 100.00%
+    level 0: n 1390 stated 0.66% actual 0.00% gap +0.7  judged
+    level 1: n 1170 stated 35.19% actual 46.32% gap -11.1  judged
+    level 2: n 214 stated 75.62% actual 100.00% gap -24.4  judged
+    level 3: n 9706 stated 97.30% actual 99.87% gap -2.6  judged
+    said 0.0-0.2: n 1790 stated 2.43% actual 4.36%
+    said 0.2-0.4: n 293 stated 31.26% actual 46.76%
+    said 0.4-0.6: n 282 stated 49.51% actual 68.09%
+    said 0.6-0.8: n 290 stated 71.01% actual 81.03%
+    said 0.8-1.0: n 9825 stated 97.16% actual 99.82%
+    largest gaps by world and level (30+ probes): [(('s2', 2), 211, 24.1), (('g5', 1), 509, 16.6), (('f4', 1), 310, 7.9), (('g4', 1), 351, 6.0), (('f6', 3), 2400, 2.7)]
+ new: lifetimes 240+72 | S1 wrong-belief lifetimes 0 | S2 99.60% of 247 | S3 0.444 | S6 probes 100.00%, false 0 | S5 n 507 speaks 85.40% right 100.00%
+    level 0: n 1390 stated 0.66% actual 0.00% gap +0.7  judged
+    level 1: n 698 stated 16.83% actual 17.19% gap -0.4  judged
+    level 2: n 214 stated 93.51% actual 100.00% gap -6.5  judged
+    level 3: n 9706 stated 100.00% actual 99.87% gap +0.1  judged
+    level 4: n 472 stated 95.73% actual 89.41% gap +6.3  judged
+    said 0.0-0.2: n 1825 stated 1.66% actual 3.07%
+    said 0.2-0.4: n 176 stated 30.77% actual 24.43%
+    said 0.4-0.6: n 87 stated 48.40% actual 24.14%
+    said 0.6-0.8: n 22 stated 76.34% actual 86.36%
+    said 0.8-1.0: n 10370 stated 99.72% actual 99.42%
+    largest gaps by world and level (30+ probes): [(('g5', 4), 396, 7.1), (('s2', 2), 211, 6.4), (('g5', 1), 113, 4.2), (('g5', 3), 317, 4.1), (('g4', 1), 292, 3.7)]
+
+== stage16: commit a447988, judged [], recorded checks {'A0_enough_new_worlds': False, 'A1_first_30': False, 'A2_needed_to_90': False, 'A3_late': False, 'A4_on_return': False, 'A5_unaffected': False, 'A6_no_false_knowledge': True}, reproduced True
+ child all worlds: {'A1': '31.24%', 'A2': None, 'median_own': 999, 'never': 145, 'A3': '57.18%', 'A4': '41.71%', 'n_ret': 1146, 'A5': '76.12%', 'A6': 0, 'stable_first90': '57.81%'}
+ previous all worlds: {'A1': '33.92%', 'A2': None, 'median_own': 999, 'never': 126, 'A3': '62.25%', 'A4': '46.16%', 'n_ret': 1146, 'A5': '78.54%', 'A6': 0, 'stable_first90': '60.14%'}
+    h1: {'A1': '45.23%', 'A2': None, 'median_own': 69, 'never': 10, 'A3': '75.22%', 'A4': '72.22%', 'n_ret': 144, 'A5': '91.67%', 'A6': 0, 'stable_first90': '79.31%'}
+    h2: {'A1': '26.74%', 'A2': None, 'median_own': 999, 'never': 24, 'A3': '37.85%', 'A4': '23.61%', 'n_ret': 144, 'A5': '62.08%', 'A6': 0, 'stable_first90': '38.06%'}
+    h3: {'A1': '25.70%', 'A2': None, 'median_own': 999, 'never': 21, 'A3': '67.05%', 'A4': '65.25%', 'n_ret': 141, 'A5': '83.96%', 'A6': 0, 'stable_first90': '54.17%'}
+    h4: {'A1': '51.76%', 'A2': 38, 'median_own': 25, 'never': 1, 'A3': '90.59%', 'A4': '82.64%', 'n_ret': 144, 'A5': '93.96%', 'A6': 0, 'stable_first90': '82.92%'}
+    h5: {'A1': '29.52%', 'A2': None, 'median_own': 999, 'never': 24, 'A3': '38.12%', 'A4': '36.81%', 'n_ret': 144, 'A5': '67.08%', 'A6': 0, 'stable_first90': '41.39%'}
+    h6: {'A1': '34.70%', 'A2': 50, 'median_own': 33, 'never': 0, 'A3': '90.68%', 'A4': '91.67%', 'n_ret': 144, 'A5': '97.92%', 'A6': 0, 'stable_first90': '94.44%'}
+    h7: {'A1': '26.68%', 'A2': None, 'median_own': 999, 'never': 23, 'A3': '44.41%', 'A4': '42.36%', 'n_ret': 144, 'A5': '57.50%', 'A6': 0, 'stable_first90': '38.89%'}
+    h8: {'A1': '23.36%', 'A2': None, 'median_own': 999, 'never': 23, 'A3': '51.52%', 'A4': '42.55%', 'n_ret': 141, 'A5': '74.17%', 'A6': 0, 'stable_first90': '51.94%'}
+
+== stage16b: commit 2b9928d, judged ['k1', 'k2', 'k3', 'k4', 'k5', 'k6', 'k8'], recorded checks {'A0_enough_new_worlds': True, 'A1_first_30': True, 'A2_needed_to_90': True, 'A3_late': True, 'A4_on_return': True, 'A5_unaffected': True, 'A6_no_false_knowledge': True}, reproduced True
+ child judged: {'A1': '70.02%', 'A2': 27, 'median_own': 18, 'never': 1, 'A3': '97.39%', 'A4': '62.07%', 'n_ret': 1007, 'A5': '99.91%', 'A6': 0, 'stable_first90': '99.05%'}
+ child all worlds: {'A1': '69.92%', 'A2': 27, 'median_own': 18, 'never': 1, 'A3': '97.28%', 'A4': '62.21%', 'n_ret': 1151, 'A5': '99.92%', 'A6': 0, 'stable_first90': '98.61%'}
+ previous judged: {'A1': '84.37%', 'A2': 14, 'median_own': 12, 'never': 0, 'A3': '99.79%', 'A4': '73.39%', 'n_ret': 1007, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+ previous all worlds: {'A1': '84.73%', 'A2': 14, 'median_own': 12, 'never': 0, 'A3': '99.78%', 'A4': '73.41%', 'n_ret': 1151, 'A5': '100.00%', 'A6': 0, 'stable_first90': '99.93%'}
+ new judged: {'A1': '84.37%', 'A2': 14, 'median_own': 12, 'never': 0, 'A3': '99.79%', 'A4': '94.24%', 'n_ret': 1007, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+    k1: {'A1': '76.40%', 'A2': 28, 'median_own': 16, 'never': 0, 'A3': '99.68%', 'A4': '92.36%', 'n_ret': 144, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+    k2: {'A1': '86.27%', 'A2': 13, 'median_own': 11, 'never': 0, 'A3': '99.31%', 'A4': '94.44%', 'n_ret': 144, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+    k3: {'A1': '88.82%', 'A2': 13, 'median_own': 12, 'never': 0, 'A3': '100.00%', 'A4': '93.06%', 'n_ret': 144, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+    k4: {'A1': '90.02%', 'A2': 12, 'median_own': 11, 'never': 0, 'A3': '100.00%', 'A4': '94.44%', 'n_ret': 144, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+    k5: {'A1': '79.24%', 'A2': 17, 'median_own': 16, 'never': 0, 'A3': '99.78%', 'A4': '96.53%', 'n_ret': 144, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+    k6: {'A1': '85.91%', 'A2': 13, 'median_own': 12, 'never': 0, 'A3': '99.75%', 'A4': '93.71%', 'n_ret': 143, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+    k7: {'A1': '87.79%', 'A2': 12, 'median_own': 11, 'never': 0, 'A3': '99.76%', 'A4': '95.83%', 'n_ret': 144, 'A5': '100.00%', 'A6': 0, 'stable_first90': '99.44%'}
+    k8: {'A1': '86.84%', 'A2': 12, 'median_own': 11, 'never': 0, 'A3': '100.00%', 'A4': '95.14%', 'n_ret': 144, 'A5': '100.00%', 'A6': 0, 'stable_first90': '100.00%'}
+ A1 by lifetime: mean 84.14%, 95% lower bound 82.85%, lifetimes under 75%: 21 of 168
+
+== stage17: commit fc053e4, judged ['m1', 'm2', 'm3', 'm4', 'm5', 'm7', 'm8'], reproduced True
+ recorded checks all true: True 18
+ child: lifetimes 168 | short 99.97% | long 46.93% lowest world 13.54% | setback 80.98% (hit 2924) | order 44.76% | route trap 44.02% | shortest route 51.10% | free long 99.88% | free setback 99.97% | ratio 1.0002760524499654 | slowest 0.048
+ previous: lifetimes 168 | short 100.00% | long 46.90% lowest world 13.96% | setback 80.98% (hit 2928) | order 44.91% | route trap 44.20% | shortest route 50.77% | free long 99.91% | free setback 99.97% | ratio 1.0000387897595036 | slowest 0.044
+ new: lifetimes 168 | short 100.00% | long 99.91% lowest world 99.38% | setback 100.00% (hit 3360) | order 99.97% | route trap 99.58% | shortest route 99.88% | free long 99.91% | free setback 99.97% | ratio 1.0000248114331083 | slowest 0.020 | looks needed 99.94% not 0.00% look success 99.97%
+ unlearned: lifetimes 168 | short 100.00% | long 46.82% lowest world 13.96% | setback 81.07% (hit 2927) | order 44.76% | route trap 35.30% | shortest route 92.80% | free long 99.91% | free setback 99.97% | ratio 1.0000388379679974 | slowest 0.067 | looks needed 99.94% not 0.00% look success 99.97%
+ untrained: lifetimes 168 | short 0.00% | long 0.00% lowest world 0.00% | setback 0.00% (hit 267) | order 0.00% | route trap 0.00% | shortest route 7.44% | free long 0.00% | free setback 0.00% | ratio None | slowest 0.155 | looks needed 0.00% not 0.00% look success 0.00%
+ gain order_trap over child: mean 55.2 lower bound 53.4
+ gain route_trap over child: mean 55.6 lower bound 51.7
+ gain route_length over child: mean 48.8 lower bound 47.1
+ gain order_trap over unlearned: mean 55.2 lower bound 53.4
+ gain route_trap over unlearned: mean 64.3 lower bound 59.3
+ gain route_length over unlearned: mean 7.1 lower bound 5.9
+ Z1 false: 0 | Z2 peak bytes 5758966 | locks known mean/min 39.51190476190476 14 | not built 0
+ curve 5: order 5.06% route 1.01%
+ curve 20: order 77.20% route 58.90%
+ curve 50: order 98.69% route 93.78%
+ per world, new: m1 order 100.00% trap 100.00%; m2 order 99.79% trap 97.08%; m3 order 100.00% trap 100.00%; m4 order 100.00% trap 100.00%; m5 order 100.00% trap 100.00%; m7 order 100.00% trap 100.00%; m8 order 100.00% trap 100.00%
+ weakest lifetimes (lowest test kind): [('m2', 97023, 0.3), ('m1', 97001, 1.0), ('m1', 97002, 1.0), ('m1', 97003, 1.0), ('m1', 97004, 1.0)]
+ child per world: m1 order 42.08% long 38.75%; m2 order 46.46% long 44.17%; m3 order 45.42% long 29.17%; m4 order 35.42% long 13.54%; m5 order 51.88% long 67.92%; m7 order 45.00% long 59.58%; m8 order 47.08% long 75.42%
+ unfinished training tasks per lifetime: {'child': 0.8214285714285714, 'previous': 0.7202380952380952, 'new': 0.7083333333333334}

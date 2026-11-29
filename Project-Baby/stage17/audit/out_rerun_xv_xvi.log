@@ -1,0 +1,26 @@
+{'n': 48, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 96, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 144, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 192, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 240, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 288, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 336, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 384, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+TOTAL xvib ['new'] {'n': 384, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 48, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 96, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 144, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 192, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 240, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 288, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+TOTAL xvb ['new'] {'n': 312, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 48, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 96, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+TOTAL xvib ['child', 'previous'] {'n': 128, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 48, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+TOTAL xv ['new'] {'n': 78, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 48, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 96, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+TOTAL xvb ['child', 'previous'] {'n': 104, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+{'n': 48, 'diff': 0, 'false_rules': 0, 'false_ever': 0}
+TOTAL xvi ['new'] {'n': 64, 'diff': 0, 'false_rules': 0, 'false_ever': 0}

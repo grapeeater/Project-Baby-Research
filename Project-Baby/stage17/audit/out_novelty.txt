@@ -1,0 +1,26 @@
+earlier prerequisite relations (distinct): 310
+k1: distinct relations in 24 seeds 3; pairs true 400-400; two-condition form True; closest earlier 0.44 (f6 0.44); closest sibling k7 1.00
+k2: distinct relations in 24 seeds 3; pairs true 284-284; two-condition form True; closest earlier 0.67 (f7 0.67); closest sibling k7 0.31
+k3: distinct relations in 24 seeds 16; pairs true 116-150; two-condition form True; closest earlier 0.18 (s1 0.18); closest sibling k8 0.56
+k4: distinct relations in 24 seeds 10; pairs true 639-710; two-condition form True; closest earlier 0.28 (f6 0.28); closest sibling k7 0.08
+k5: distinct relations in 24 seeds 3; pairs true 400-400; two-condition form True; closest earlier 0.44 (f6 0.44); closest sibling k8 0.14
+k6: distinct relations in 24 seeds 12; pairs true 220-270; two-condition form True; closest earlier 0.24 (s1 0.24); closest sibling k8 0.16
+k7: distinct relations in 24 seeds 3; pairs true 400-400; two-condition form True; closest earlier 0.44 (f6 0.44); closest sibling k1 1.00
+k8: distinct relations in 24 seeds 16; pairs true 220-270; two-condition form True; closest earlier 0.26 (s2 0.26); closest sibling k3 0.56
+m1: distinct relations in 24 seeds 1; pairs true 568-568; two-condition form True; closest earlier 0.50 (f4 0.41); closest sibling m8 0.57
+m2: distinct relations in 24 seeds 1; pairs true 550-550; two-condition form True; closest earlier 0.54 (f4 0.54); closest sibling m4 0.17
+m3: distinct relations in 24 seeds 1; pairs true 536-536; two-condition form True; closest earlier 0.56 (f4 0.56); closest sibling m5 0.76
+m4: distinct relations in 24 seeds 1; pairs true 710-710; two-condition form True; closest earlier 0.28 (f6 0.28); closest sibling m2 0.17
+m5: distinct relations in 24 seeds 3; pairs true 704-704; two-condition form True; closest earlier 0.49 (f4 0.49); closest sibling m3 0.76
+m6: distinct relations in 24 seeds 3; pairs true 465-465; two-condition form True; closest earlier 0.41 (f8 0.41); closest sibling m3 0.41
+m7: distinct relations in 24 seeds 1; pairs true 270-270; two-condition form True; closest earlier 0.23 (oldsealed 0.23); closest sibling m3 0.26
+m8: distinct relations in 24 seeds 1; pairs true 550-550; two-condition form True; closest earlier 0.54 (f4 0.54); closest sibling m5 0.75
+lock relations:
+m1: distinct 1; pairs true 256-256; two-condition form True; closest sibling lock m6 1.00; closest to any prerequisite relation 0.63
+m2: distinct 1; pairs true 264-264; two-condition form True; closest sibling lock m3 0.13; closest to any prerequisite relation 0.46
+m3: distinct 1; pairs true 414-414; two-condition form True; closest sibling lock m2 0.13; closest to any prerequisite relation 0.22
+m4: distinct 1; pairs true 690-690; two-condition form True; closest sibling lock m7 0.24; closest to any prerequisite relation 0.26
+m5: distinct 6; pairs true 384-384; two-condition form True; closest sibling lock m6 0.43; closest to any prerequisite relation 0.54
+m6: distinct 6; pairs true 256-256; two-condition form True; closest sibling lock m1 1.00; closest to any prerequisite relation 0.63
+m7: distinct 1; pairs true 512-512; two-condition form True; closest sibling lock m4 0.24; closest to any prerequisite relation 0.33
+m8: distinct 1; pairs true 512-512; two-condition form True; closest sibling lock m5 0.17; closest to any prerequisite relation 0.33
