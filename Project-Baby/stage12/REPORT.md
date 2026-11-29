@@ -1,5 +1,7 @@
 # Project Baby, Stage XII: Child gate results
 
+> **Update after this report:** An [independent audit](audit/AUDIT.md) confirmed the Stage XII gate outcomes. Baby was later promoted to Child after Stage XIV. The original report below records the status at the time.
+
 **G1, G3, G4 and G5 failed. Child is not earned and no promotion is requested.**
 
 Final lifetimes 60001-60024 on six families, three arms, issued once by the implementation session

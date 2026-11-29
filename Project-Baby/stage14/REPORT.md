@@ -1,5 +1,7 @@
 # Project Baby, Stage XIV: Child gate results
 
+> **Update after this report:** An [independent audit](audit/AUDIT.md) confirmed the registered gates, and the owner approved [Child promotion](PROMOTION.md). The original report below records the status before audit and promotion.
+
 **All nine registered gates passed. Not yet audited; no promotion is declared or requested until the
 owner has Fable's audit.** Read "What this pass does not show" first: on the fresh worlds the change
 made no measurable difference where it was graded, and it cost success where it was not.

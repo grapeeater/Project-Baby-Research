@@ -4,7 +4,7 @@ This document contains the complete contents of all fourteen Phase II research d
 
 ## Contents
 
-- [Explain It to Dave](#explain-it-to-dave)
+- [Intuition and Examples](#intuition-and-examples)
 - [Master Research Report](#master-research-report)
 - [Astra Final Verdict](#astra-final-verdict)
 - [Fundamental Architecture Proposals](#fundamental-architecture-proposals)
@@ -21,9 +21,9 @@ This document contains the complete contents of all fourteen Phase II research d
 
 ---
 
-## Explain It to Dave
+## Intuition and Examples
 
-### Dave, imagine an AI that can learn when to look
+### Learning when to acquire information
 
 Picture a courier carrying a sealed parcel. Green parcels go left. Amber parcels go right. There's a color reader beside the entrance to a one-way corridor. On some days a second reader works at the far end. It's quicker to use that one. If the courier walks past the first reader on a day the second is closed, the parcel is still there, the chutes still work, and the courier has lost the one thing needed to choose correctly.
 
@@ -103,9 +103,9 @@ Give both designs games and code tasks where the hidden answer is withheld from 
 
 For the courier, the deciding comparison is a planner that already remembers conditional routes. For the turntable, it is a program synthesizer that is already allowed to save a history bit. Neither proposed brain earns much by defeating a competitor that was forbidden to use the obvious trick.
 
-Your Ryzen 7 7700X and 32 GB of RAM are a plausible home for small controlled versions. Tables, queues and small programs can live on the CPU. The RX 9060 XT's supplied 16 GB might help if many similar checks can be batched. Three billion 16-bit weights alone occupy about 6 GB; a machine that learns a few thousand rules might still spend much more time searching than a dense model spends predicting. Nobody measured the speed or built a Windows version in this campaign. [Hardware assessment](#feasibility-assessment)
+A Ryzen 7 7700X and 32 GB of RAM are a plausible configuration for small controlled versions. Tables, queues and small programs can live on the CPU. The RX 9060 XT's supplied 16 GB might help if many similar checks can be batched. Three billion 16-bit weights alone occupy about 6 GB; a machine that learns a few thousand rules might still spend much more time searching than a dense model spends predicting. Nobody measured the speed or built a Windows version in this campaign. [Hardware assessment](#feasibility-assessment)
 
-**My call:** test the courier first. Its failure is visible at a single doorway, and an ordinary planner can tell us exactly when a scan was needed. Keep the rotating-ring idea alive because it asks a deeper question about how memory gets invented. A field that transfers to a different operation would make a better research result than a bigger table of remembered moves. For now, both are questions worth asking at small scale. [Verdict](#astra-final-verdict) · [Future comparisons](#future-experiments) · [Full report](#master-research-report)
+**Research priority:** test the courier first. Its failure is visible at a single doorway, and an ordinary planner can tell us exactly when a scan was needed. Keep the rotating-ring idea alive because it asks a deeper question about how memory gets invented. A field that transfers to a different operation would make a better research result than a bigger table of remembered moves. For now, both are questions worth asking at small scale. [Verdict](#astra-final-verdict) · [Future comparisons](#future-experiments) · [Full report](#master-research-report)
 
 ---
 
@@ -164,7 +164,7 @@ A map and a programming interface can both expose typed relations. This gives a 
 
 The independent Astra search comprised 28 query strings after drafting the two mechanisms. The closest attacks came from robotics and replicated data, fields pursuing different objectives with surprisingly similar operations. Timing a sensor and transforming an edit are established. The remaining hypotheses concern *how a learner selects durable state and where that state is used*. The checks that could turn either hypothesis into an ordinary caching or feature-selection result are explicit. Hardware was considered after this challenge. The 16 GB graphics budget gives no evidence on search tractability or knowledge transfer. [Adversarial comparison](#scientific-novelty-assessment) · [Inspection ledger](#source-bibliography) · [Resource analysis](#feasibility-assessment)
 
-For definitions, admissible learning updates and worst cases, read the [mathematical foundations](#mathematical-foundations). The [future experiments](#future-experiments) specify ways to lose, including cases where privileged resets or the adapter do all the work. The [rejected and deferred ideas](#rejected-and-deferred-ideas) preserve alternatives and revival conditions. The [verdict](#astra-final-verdict) gives the ranking and the [explanation for Dave](#explain-it-to-dave) walks through both machines without equations.
+For definitions, admissible learning updates and worst cases, read the [mathematical foundations](#mathematical-foundations). The [future experiments](#future-experiments) specify ways to lose, including cases where privileged resets or the adapter do all the work. The [rejected and deferred ideas](#rejected-and-deferred-ideas) preserve alternatives and revival conditions. The [verdict](#astra-final-verdict) gives the ranking and the [worked examples](#intuition-and-examples) illustrate both machines without equations.
 
 ---
 

@@ -1,5 +1,7 @@
 # Project Baby, Stage XIII: Child gate results
 
+> **Update after this report:** An [independent audit](audit/AUDIT.md) confirmed the Stage XIII gate outcomes. Baby was later promoted to Child after Stage XIV. The original report below records the status at the time.
+
 **Eight of nine gates passed. H5 failed, so Child is not earned and no promotion is requested.**
 
 Final lifetimes 80001-80012, issued once by the implementation session from `31ecd4e` (2026-11-28):

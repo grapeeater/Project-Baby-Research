@@ -55,4 +55,4 @@ The practical ordering would reverse if equally exposed unpaired traces matched 
 - [Architecture proposals](../Proposed-Architectures/ARCHITECTURE_PROPOSALS.md) specify components, causal inputs, label generation and parameter arithmetic.
 - [Novelty assessment](../Scientific-Reviews/NOVELTY_ASSESSMENT.md) compares all six hypotheses with their closest precedents. The [source register](../Sources/SOURCE_BIBLIOGRAPHY.md) records who inspected each source and how deeply.
 - [Future experiments](../Scientific-Reviews/FUTURE_EXPERIMENTS.md) specify matched controls, endpoints, thresholds and resource caps. The [director verdict](RESEARCH_DIRECTOR_VERDICT.md) ranks candidates and states what evidence would change the decision.
-- [Explain it to Dave](EXPLAIN_IT_TO_DAVE.md) walks through a repair, a game decision and what can plausibly fit on the target PC.
+- [Intuition and examples](DAVELM_RESEARCH_LAB_COMPLETE.md#intuition-and-examples) provides worked examples and the scope of the hardware estimates.
