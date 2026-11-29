@@ -1,0 +1,77 @@
+{
+ "used_rule_sets": 382,
+ "worlds": {
+  "k1": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": true,
+   "closest_overlap": 0.44,
+   "eligible": true,
+   "sha256": "c04790af30b74a371ebba4c55695f4c4131f9ad792cbf1d2b96c62a394f90565"
+  },
+  "k2": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": true,
+   "closest_overlap": 0.67,
+   "eligible": true,
+   "sha256": "4a22581bd39acce48459ac79dafec88b39c6c8caedfb1022d1ef7bbb615d9dd7"
+  },
+  "k3": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": true,
+   "closest_overlap": 0.18,
+   "eligible": true,
+   "sha256": "aa162a1b4e6ac5aa7ddba6c4963e4475683871c7ddc7f71a26bdcb8970e5277a"
+  },
+  "k4": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": true,
+   "closest_overlap": 0.28,
+   "eligible": true,
+   "sha256": "0728b154a13ca24f7f38ad462fafd2fdf08207e072e0e8e3f3b7f98bcc889537"
+  },
+  "k5": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": true,
+   "closest_overlap": 0.44,
+   "eligible": true,
+   "sha256": "49a780f259579ee60ad708288716a4037667f3906b93202353b3e788537033cd"
+  },
+  "k6": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": true,
+   "closest_overlap": 0.24,
+   "eligible": true,
+   "sha256": "b9e9efa47bd7849b5128dd5a1ab1e0f18e9251ad95ae030d0381c67223575652"
+  },
+  "k7": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": false,
+   "closest_overlap": 1.0,
+   "eligible": false,
+   "sha256": "a5dd9d399472c18eeabb77f3d8c1a374bb4ecf069418254d224bf390a9683c43"
+  },
+  "k8": {
+   "interface": 0,
+   "prerequisite": true,
+   "choices": true,
+   "new": true,
+   "closest_overlap": 0.56,
+   "eligible": true,
+   "sha256": "d063c50b1be5f353e48af9920e02b2b95cb7aebba18dfbf92105e9d3359095cc"
+  }
+ }
+}
