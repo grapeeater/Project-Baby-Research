@@ -1,0 +1,47 @@
+complete families ['g1', 'g2', 'g3', 'g7', 'g8', 'alpha', 'beta', 'toddler', 's2', 'g4', 'g5', 'g6']
+  g1                     XIV   affected late 0.8632 (n=95) | returning 0.8657 (n=67) | failed affected 120-179 per lifetime 4.25 | affected success 90-119 0.5000 | actions per episode 4.91
+  g1                     XIII  affected late 0.9579 (n=95) | returning 0.8806 (n=67) | failed affected 120-179 per lifetime 3.00 | affected success 90-119 0.5658 | actions per episode 4.44
+     extra failed affected episodes per lifetime, XIV minus XIII: (1.25, 0.583, 2.0)
+  g2                     XIV   affected late 0.9690 (n=258) | returning 1.0000 (n=72) | failed affected 120-179 per lifetime 2.25 | affected success 90-119 0.5939 | actions per episode 5.26
+  g2                     XIII  affected late 0.9845 (n=258) | returning 1.0000 (n=72) | failed affected 120-179 per lifetime 1.25 | affected success 90-119 0.7395 | actions per episode 4.70
+     extra failed affected episodes per lifetime, XIV minus XIII: (1.0, 0.333, 1.75)
+  g3                     XIV   affected late 0.9381 (n=226) | returning 0.9861 (n=72) | failed affected 120-179 per lifetime 7.00 | affected success 90-119 0.4213 | actions per episode 5.42
+  g3                     XIII  affected late 0.9912 (n=226) | returning 0.9861 (n=72) | failed affected 120-179 per lifetime 4.25 | affected success 90-119 0.7617 | actions per episode 4.86
+     extra failed affected episodes per lifetime, XIV minus XIII: (2.75, 1.5, 4.083)
+  g7                     XIV   affected late 0.9013 (n=152) | returning 0.9583 (n=72) | failed affected 120-179 per lifetime 4.92 | affected success 90-119 0.4837 | actions per episode 5.14
+  g7                     XIII  affected late 1.0000 (n=152) | returning 0.9861 (n=72) | failed affected 120-179 per lifetime 1.83 | affected success 90-119 0.8170 | actions per episode 4.54
+     extra failed affected episodes per lifetime, XIV minus XIII: (3.083, 2.25, 3.917)
+  g8                     XIV   affected late 0.9412 (n=153) | returning 0.9583 (n=72) | failed affected 120-179 per lifetime 5.00 | affected success 90-119 0.4872 | actions per episode 5.17
+  g8                     XIII  affected late 1.0000 (n=153) | returning 0.9722 (n=72) | failed affected 120-179 per lifetime 2.83 | affected success 90-119 0.7564 | actions per episode 4.58
+     extra failed affected episodes per lifetime, XIV minus XIII: (2.167, 1.583, 2.75)
+  alpha                  XIV   affected late 1.0000 (n=227) | returning 0.9861 (n=72) | failed affected 120-179 per lifetime 3.50 | affected success 90-119 0.7197 | actions per episode 5.09
+  alpha                  XIII  affected late 1.0000 (n=227) | returning 0.9861 (n=72) | failed affected 120-179 per lifetime 2.67 | affected success 90-119 0.8745 | actions per episode 4.53
+     extra failed affected episodes per lifetime, XIV minus XIII: (0.833, 0.25, 1.5)
+  beta                   XIV   affected late 0.9820 (n=111) | returning 0.9718 (n=71) | failed affected 120-179 per lifetime 1.75 | affected success 90-119 0.7818 | actions per episode 5.01
+  beta                   XIII  affected late 1.0000 (n=111) | returning 0.9718 (n=71) | failed affected 120-179 per lifetime 1.42 | affected success 90-119 0.8636 | actions per episode 4.48
+     extra failed affected episodes per lifetime, XIV minus XIII: (0.333, 0.0, 0.75)
+  toddler                XIV   affected late 1.0000 (n=236) | returning 1.0000 (n=72) | failed affected 120-179 per lifetime 2.08 | affected success 90-119 0.8526 | actions per episode 4.98
+  toddler                XIII  affected late 1.0000 (n=236) | returning 1.0000 (n=72) | failed affected 120-179 per lifetime 1.42 | affected success 90-119 0.9323 | actions per episode 4.36
+     extra failed affected episodes per lifetime, XIV minus XIII: (0.667, 0.167, 1.25)
+  s2                     XIV   affected late 0.9474 (n=152) | returning 0.9296 (n=71) | failed affected 120-179 per lifetime 6.83 | affected success 90-119 0.5886 | actions per episode 5.13
+  s2                     XIII  affected late 0.9934 (n=152) | returning 0.9859 (n=71) | failed affected 120-179 per lifetime 3.92 | affected success 90-119 0.8228 | actions per episode 4.57
+     extra failed affected episodes per lifetime, XIV minus XIII: (2.917, 1.833, 3.917)
+  g4                     XIV   affected late 0.5333 (n=210) | returning 0.8194 (n=72) | failed affected 120-179 per lifetime 17.75 | affected success 90-119 0.2923 | actions per episode 11.73
+  g4                     XIII  affected late 0.5333 (n=210) | returning 0.8194 (n=72) | failed affected 120-179 per lifetime 17.75 | affected success 90-119 0.2923 | actions per episode 11.75
+     extra failed affected episodes per lifetime, XIV minus XIII: (0.0, 0.0, 0.0)
+  g5                     XIV   affected late 0.8936 (n=94) | returning 0.8857 (n=70) | failed affected 120-179 per lifetime 4.83 | affected success 90-119 0.5506 | actions per episode 7.04
+  g5                     XIII  affected late 0.9468 (n=94) | returning 0.9429 (n=70) | failed affected 120-179 per lifetime 3.75 | affected success 90-119 0.5843 | actions per episode 5.46
+     extra failed affected episodes per lifetime, XIV minus XIII: (1.083, -0.25, 2.417)
+  g6                     XIV   affected late 0.9048 (n=210) | returning 0.9861 (n=72) | failed affected 120-179 per lifetime 4.92 | affected success 90-119 0.6968 | actions per episode 7.25
+  g6                     XIII  affected late 0.9667 (n=210) | returning 0.9861 (n=72) | failed affected 120-179 per lifetime 2.25 | affected success 90-119 0.7738 | actions per episode 5.68
+     extra failed affected episodes per lifetime, XIV minus XIII: (2.667, 1.0, 4.417)
+  reachable fresh (H4)   XIV   affected late 0.9333 (n=884) | returning 0.9549 (n=355) | failed affected 120-179 per lifetime 4.68 | affected success 90-119 0.5017 | actions per episode 5.18
+  reachable fresh (H4)   XIII  affected late 0.9887 (n=884) | returning 0.9662 (n=355) | failed affected 120-179 per lifetime 2.63 | affected success 90-119 0.7469 | actions per episode 4.62
+     extra failed affected episodes per lifetime, XIV minus XIII: (2.05, 1.75, 2.383)
+  familiar (H5)          XIV   affected late 0.9965 (n=574) | returning 0.9860 (n=215) | failed affected 120-179 per lifetime 2.44 | affected success 90-119 0.7867 | actions per episode 5.03
+  familiar (H5)          XIII  affected late 1.0000 (n=574) | returning 0.9860 (n=215) | failed affected 120-179 per lifetime 1.83 | affected success 90-119 0.8967 | actions per episode 4.46
+     extra failed affected episodes per lifetime, XIV minus XIII: (0.611, 0.361, 0.889)
+  all graded             XIV   affected late 0.9042 (n=1972) | returning 0.9477 (n=784) | failed affected 120-179 per lifetime 5.30 | affected success 90-119 0.5911 | actions per episode 6.09
+  all graded             XIII  affected late 0.9391 (n=1972) | returning 0.9579 (n=784) | failed affected 120-179 per lifetime 3.86 | affected success 90-119 0.7432 | actions per episode 5.40
+     extra failed affected episodes per lifetime, XIV minus XIII: (1.439, 1.273, 1.614)
+conventional failures 15.666666666666666 XIII-learner failures 3.856060606060606 XIV 5.295454545454546

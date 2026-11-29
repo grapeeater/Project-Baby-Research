@@ -1,0 +1,8 @@
+{"name": "alpha", "seed": 80010, "arm": "xiii", "ok": 24, "fp": 480, "miss": 0, "tier": 1, "sure": 40, "sure_wrong": 16, "train_ok": 124, "fails": 39, "acts": 803, "false_stored": 0, "proven": 6}
+{"name": "alpha", "seed": 80010, "arm": "xiv", "ok": 40, "fp": 0, "miss": 0, "tier": 1, "sure": 40, "sure_wrong": 0, "train_ok": 143, "fails": 115, "acts": 723, "false_stored": 0, "proven": 49}
+{"name": "alpha", "seed": 80012, "arm": "xiii", "ok": 25, "fp": 480, "miss": 0, "tier": 1, "sure": 40, "sure_wrong": 15, "train_ok": 131, "fails": 30, "acts": 772, "false_stored": 0, "proven": 4}
+{"name": "alpha", "seed": 80012, "arm": "xiv", "ok": 40, "fp": 0, "miss": 0, "tier": 1, "sure": 40, "sure_wrong": 0, "train_ok": 145, "fails": 110, "acts": 712, "false_stored": 0, "proven": 47}
+{"name": "f6", "seed": 80001, "arm": "xiii", "ok": 33, "fp": 256, "miss": 0, "tier": 1, "sure": 40, "sure_wrong": 7, "train_ok": 142, "fails": 44, "acts": 752, "false_stored": 0, "proven": 5}
+{"name": "f6", "seed": 80001, "arm": "xiv", "ok": 40, "fp": 0, "miss": 0, "tier": 2, "sure": 40, "sure_wrong": 0, "train_ok": 146, "fails": 137, "acts": 749, "false_stored": 0, "proven": 53}
+{"name": "f6", "seed": 80002, "arm": "xiii", "ok": 31, "fp": 256, "miss": 0, "tier": 1, "sure": 40, "sure_wrong": 9, "train_ok": 136, "fails": 60, "acts": 794, "false_stored": 0, "proven": 5}
+{"name": "f6", "seed": 80002, "arm": "xiv", "ok": 40, "fp": 0, "miss": 0, "tier": 2, "sure": 40, "sure_wrong": 0, "train_ok": 146, "fails": 157, "acts": 771, "false_stored": 0, "proven": 54}

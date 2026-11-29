@@ -1,0 +1,36 @@
+g1 {'prev': 12, 'cur': 12, 'one': 0, 'two': 12, 'look': 0, 't1_anywidth': 12, 't2one': 0, 't2': 0, 't2_anywidth': 12} density 0.0238 0.0238
+g2 {'prev': 0, 'cur': 12, 'one': 0, 'two': 0, 'look': 0, 't1_anywidth': 0, 't2one': 0, 't2': 12, 't2_anywidth': 12} density 0.0516 0.0556
+g3 {'prev': 0, 'cur': 12, 'one': 0, 'two': 0, 'look': 0, 't1_anywidth': 0, 't2one': 0, 't2': 12, 't2_anywidth': 12} density 0.1052 0.1052
+g4 {'prev': 0, 'cur': 0, 'one': 0, 'two': 0, 'look': 0, 't1_anywidth': 0, 't2one': 0, 't2': 0, 't2_anywidth': 12} density 0.0575 0.0833
+g5 {'prev': 0, 'cur': 0, 'one': 0, 'two': 0, 'look': 0, 't1_anywidth': 0, 't2one': 0, 't2': 0, 't2_anywidth': 12} density 0.0149 0.0149
+g6 {'prev': 0, 'cur': 0, 'one': 0, 'two': 0, 'look': 0, 't1_anywidth': 0, 't2one': 0, 't2': 0, 't2_anywidth': 0} density 0.0156 0.0156
+g7 {'prev': 0, 'cur': 12, 'one': 0, 'two': 0, 'look': 0, 't1_anywidth': 0, 't2one': 0, 't2': 12, 't2_anywidth': 12} density 0.0595 0.0595
+g8 {'prev': 12, 'cur': 12, 'one': 12, 'two': 12, 'look': 0, 't1_anywidth': 12, 't2one': 12, 't2': 12, 't2_anywidth': 12} density 0.1354 0.1354
+s2 {'prev': 0, 'cur': 12, 'one': 0, 'two': 0, 'look': 0, 't1_anywidth': 0, 't2one': 0, 't2': 12, 't2_anywidth': 12} density 0.1052 0.1052
+alpha {'prev': 12, 'cur': 12, 'one': 0, 'two': 12, 'look': 0, 't1_anywidth': 12, 't2one': 0, 't2': 12, 't2_anywidth': 12} density 0.0397 0.0397
+beta {'prev': 12, 'cur': 12, 'one': 0, 'two': 12, 'look': 0, 't1_anywidth': 12, 't2one': 0, 't2': 0, 't2_anywidth': 12} density 0.0357 0.0357
+toddler {'prev': 12, 'cur': 12, 'one': 0, 'two': 0, 'look': 12, 't1_anywidth': 0, 't2one': 0, 't2': 12, 't2_anywidth': 12} density 0.127 0.127
+disagreements with recorded reachability 0
+older family f1 distinct relations 6
+older family f2 distinct relations 12
+older family f3 distinct relations 12
+older family f4 distinct relations 8
+older family f5 distinct relations 12
+older family f6 distinct relations 12
+older family f7 distinct relations 9
+older family f8 distinct relations 1
+older family alpha distinct relations 3
+older family beta distinct relations 2
+older family toddler distinct relations 48
+older family s1 distinct relations 6
+older family s2 distinct relations 12
+older family s3 distinct relations 12
+older family oldsealed distinct relations 9
+g1 distinct relations (final 12 / 1500 seeds) 7 12 | final seeds identical to an older family's relation: {'s3': 12} | share of its 1500-seed relations an older family produces {'s3': 1.0}
+g2 distinct relations (final 12 / 1500 seeds) 9 12 | final seeds identical to an older family's relation: {} | share of its 1500-seed relations an older family produces {}
+g3 distinct relations (final 12 / 1500 seeds) 5 6 | final seeds identical to an older family's relation: {'f3': 12, 'f7': 12, 's2': 12} | share of its 1500-seed relations an older family produces {'f3': 1.0, 'f7': 1.0, 's2': 1.0}
+g4 distinct relations (final 12 / 1500 seeds) 10 24 | final seeds identical to an older family's relation: {} | share of its 1500-seed relations an older family produces {}
+g5 distinct relations (final 12 / 1500 seeds) 6 6 | final seeds identical to an older family's relation: {'f5': 12} | share of its 1500-seed relations an older family produces {'f5': 1.0}
+g6 distinct relations (final 12 / 1500 seeds) 6 6 | final seeds identical to an older family's relation: {} | share of its 1500-seed relations an older family produces {}
+g7 distinct relations (final 12 / 1500 seeds) 6 6 | final seeds identical to an older family's relation: {} | share of its 1500-seed relations an older family produces {}
+g8 distinct relations (final 12 / 1500 seeds) 1 1 | final seeds identical to an older family's relation: {'f8': 12} | share of its 1500-seed relations an older family produces {'f8': 1.0}

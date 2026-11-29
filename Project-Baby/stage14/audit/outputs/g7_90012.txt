@@ -1,0 +1,33 @@
+{'hi': 0, 'lo': 2, 'pick': 1, 'offset': 1}
+stable tier 2
+ false beliefs 96 prob values [0.62] proven 49 no 685
+ surviving tier-2 explanations 5
+ exactly-true explanations 3 weight share 0.3800793213870852 distinct extensions 2
+ false-belief examples [((1, 0, 2), (0, 0, 0)), ((1, 0, 2), (0, 1, 0)), ((1, 0, 2), (0, 2, 0)), ((1, 0, 2), (0, 3, 0)), ((1, 0, 3), (0, 0, 1)), ((1, 0, 3), (0, 1, 1))]
+ training tasks containing a finally-false-believed pair 29 | where target needed & other unneeded 10 | tested 0 | detours 10 [(1, 1, 1), (16, 1, 0), (29, 1, 0), (31, 1, 0), (33, 1, 0), (35, 1, 0), (39, 1, 1), (41, 1, 0), (42, 1, 0), (44, 1, 0), (56, 1, 0), (81, 1, 1), (84, 2, 1), (88, 1, 1), (90, 1, 0), (93, 1, 1), (94, 1, 0), (99, 1, 1), (104, 2, 1), (107, 1, 0), (108, 1, 0), (119, 1, 1), (121, 1, 0), (126, 1, 0), (127, 1, 0), (131, 1, 0), (135, 1, 0), (142, 1, 1), (146, 1, 0)]
+  probe compose 0 ok True confident False false-believed pairs in scene 1 actions 6 shortest 6
+  probe compose 2 ok True confident False false-believed pairs in scene 1 actions 10 shortest 10
+  probe compose 5 ok True confident False false-believed pairs in scene 1 actions 10 shortest 10
+  probe compose 7 ok True confident False false-believed pairs in scene 1 actions 8 shortest 8
+  probe compose 9 ok True confident False false-believed pairs in scene 1 actions 6 shortest 6
+  probe compose 10 ok True confident False false-believed pairs in scene 1 actions 8 shortest 8
+  probe compose 11 ok False confident False false-believed pairs in scene 1 actions 12 shortest 10
+  probe compose 12 ok True confident False false-believed pairs in scene 1 actions 6 shortest 6
+  probe compose 13 ok True confident False false-believed pairs in scene 1 actions 10 shortest 8
+  probe compose 15 ok True confident False false-believed pairs in scene 1 actions 8 shortest 6
+  probe compose 16 ok True confident False false-believed pairs in scene 2 actions 10 shortest 8
+  probe compose 17 ok True confident False false-believed pairs in scene 2 actions 10 shortest 10
+  probe trap 0 ok True confident False false-believed pairs in scene 1 actions 8 shortest 6
+  probe trap 1 ok True confident False false-believed pairs in scene 1 actions 8 shortest 8
+  probe trap 5 ok True confident False false-believed pairs in scene 1 actions 10 shortest 10
+  probe trap 7 ok True confident False false-believed pairs in scene 2 actions 8 shortest 8
+  probe trap 9 ok True confident False false-believed pairs in scene 1 actions 6 shortest 6
+  probe trap 11 ok True confident False false-believed pairs in scene 1 actions 12 shortest 10
+  probe trap 13 ok True confident False false-believed pairs in scene 1 actions 10 shortest 8
+  probe trap 14 ok True confident False false-believed pairs in scene 2 actions 12 shortest 10
+  probe trap 16 ok True confident False false-believed pairs in scene 1 actions 8 shortest 8
+  probe trap 18 ok True confident False false-believed pairs in scene 1 actions 8 shortest 6
+change tier 2
+ false beliefs 96 prob values [0.62] proven 55 no 804
+alternate tier 2
+ false beliefs 96 prob values [0.62] proven 54 no 804

@@ -1,0 +1,91 @@
+files 948 actions 1472419 tasks 181560 disagreements 0 probes not new 0
+reach as recorded {'g1': (True, True), 'g2': (False, True), 'g3': (False, True), 'g4': (False, False), 'g5': (False, False), 'g6': (False, False), 'g7': (False, True), 'g8': (True, True), 's2': (False, True)}
+
+per family: compose trap | previous | blank(c,t)
+g1 1.0 1.0 | 1.0 | unchanged 1.0 | 0.0 0.0 | per-lifetime min 1.0
+g2 1.0 1.0 | 0.1188 | unchanged 1.0 | 0.0 0.0 | per-lifetime min 1.0
+g3 1.0 1.0 | 0.1354 | unchanged 1.0 | 0.0 0.0 | per-lifetime min 1.0
+g4 0.0583 0.0792 | 0.0687 | unchanged 0.0687 | 0.0 0.0 | per-lifetime min 0.0
+g5 0.5458 0.6458 | 0.6729 | unchanged 0.8563 | 0.0 0.0 | per-lifetime min 0.425
+g6 0.675 0.7083 | 0.8979 | unchanged 0.8958 | 0.0 0.0 | per-lifetime min 0.525
+g7 0.9958 1.0 | 0.0729 | unchanged 1.0 | 0.0 0.0 | per-lifetime min 0.975
+g8 1.0 1.0 | 1.0 | unchanged 1.0 | 0.0 0.0 | per-lifetime min 1.0
+alpha 1.0 1.0 | None | unchanged 1.0 | 0.0 0.0 | per-lifetime min 1.0
+beta 1.0 1.0 | None | unchanged 1.0 | 0.0 0.0 | per-lifetime min 1.0
+toddler 1.0 1.0 | None | unchanged 1.0 | 0.0 0.0 | per-lifetime min 1.0
+s2 1.0 1.0 | None | unchanged None | 0.0 0.0 | per-lifetime min 1.0
+
+H2 pooled 0.9995833333333334 pooled over probes 0.9995833333333334 {'g1': 1.0, 'g2': 1.0, 'g3': 1.0, 'g7': 0.9979, 'g8': 1.0}
+H3 (0.8903, 0.8701, 0.9097)
+   H3 by family g2 (0.8812, 0.8521, 0.9104)
+   H3 by family g3 (0.8646, 0.8229, 0.9)
+   H3 by family g7 (0.925, 0.8938, 0.9542)
+H4 affected late 0.9332579185520362 unaffected after (mean of families) 1.0 returning (0.9549295774647887, 355)
+    g1 late 0.8632 unaff before/after 1.0 1.0 returning (0.8656716417910447, 67)
+    g2 late 0.969 unaff before/after 1.0 1.0 returning (1.0, 72)
+    g3 late 0.9381 unaff before/after 1.0 1.0 returning (0.9861111111111112, 72)
+    g4 late 0.5333 unaff before/after 0.5375 0.6375 returning (0.8194444444444444, 72)
+    g5 late 0.8936 unaff before/after 0.7375 0.9042 returning (0.8857142857142857, 70)
+    g6 late 0.9048 unaff before/after 0.7833 0.925 returning (0.9861111111111112, 72)
+    g7 late 0.9013 unaff before/after 1.0 1.0 returning (0.9583333333333334, 72)
+    g8 late 0.9412 unaff before/after 1.0 1.0 returning (0.9583333333333334, 72)
+    alpha late 1.0 unaff before/after 1.0 1.0 returning (0.9861111111111112, 72)
+    beta late 0.982 unaff before/after 1.0 1.0 returning (0.971830985915493, 71)
+    toddler late 1.0 unaff before/after 1.0 1.0 returning (1.0, 72)
+    s2 late 0.9474 unaff before/after 1.0 1.0 returning (0.9295774647887324, 71)
+H5 memory fresh+familiar (code) baby 5.295 conventional 15.667 ratio 2.959 diff (10.3712, 9.8712, 10.8864)
+H5 memory reachable+familiar baby 3.844 conventional 15.0 ratio 3.902 diff (11.1562, 10.4375, 11.9062)
+H5 memory familiar only baby 2.444 conventional 13.389 ratio 5.477 diff (10.9444, 9.7222, 12.0833)
+H5 alpha compose 1.0 trap 1.0 late 1.0 ret (0.9861111111111112, 72) per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+H5 beta compose 1.0 trap 1.0 late 0.9819819819819819 ret (0.971830985915493, 71) per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+H5 toddler compose 1.0 trap 1.0 late 1.0 ret (1.0, 72) per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+H6 {'n': 3840, 'confident': 0.9828, 'right_sure': 1.0, 'right_unsure': 0.9848, 'wrong_while_sure': 0}
+H7 {'n': 1440, 'confident': 0.0, 'right_sure': None, 'right_unsure': 0.4521, 'wrong_while_sure': 0}
+    g1 {'n': 480, 'confident': 1.0, 'right_sure': 1.0, 'right_unsure': None, 'wrong_while_sure': 0}
+    g2 {'n': 480, 'confident': 1.0, 'right_sure': 1.0, 'right_unsure': None, 'wrong_while_sure': 0}
+    g3 {'n': 480, 'confident': 0.9083, 'right_sure': 1.0, 'right_unsure': 1.0, 'wrong_while_sure': 0}
+    g4 {'n': 480, 'confident': 0.0, 'right_sure': None, 'right_unsure': 0.0688, 'wrong_while_sure': 0}
+    g5 {'n': 480, 'confident': 0.0, 'right_sure': None, 'right_unsure': 0.5958, 'wrong_while_sure': 0}
+    g6 {'n': 480, 'confident': 0.0, 'right_sure': None, 'right_unsure': 0.6917, 'wrong_while_sure': 0}
+    g7 {'n': 480, 'confident': 0.9542, 'right_sure': 1.0, 'right_unsure': 0.9545, 'wrong_while_sure': 0}
+    g8 {'n': 480, 'confident': 1.0, 'right_sure': 1.0, 'right_unsure': None, 'wrong_while_sure': 0}
+    alpha {'n': 480, 'confident': 1.0, 'right_sure': 1.0, 'right_unsure': None, 'wrong_while_sure': 0}
+    beta {'n': 480, 'confident': 1.0, 'right_sure': 1.0, 'right_unsure': None, 'wrong_while_sure': 0}
+    toddler {'n': 480, 'confident': 1.0, 'right_sure': 1.0, 'right_unsure': None, 'wrong_while_sure': 0}
+    s2 {'n': 480, 'confident': 0.8625, 'right_sure': 1.0, 'right_unsure': 1.0, 'wrong_while_sure': 0}
+H8 false rules 0 false facts 0 by arm files {'baby': 432, 'blank': 144, 'previous': 96, 'conventional': 144, 'unchanged': 132}
+H9 blank max cell 0.0 peak 5870495
+tier at end, stable baby {'g1': [0, 12, 0], 'g2': [0, 0, 12], 'g3': [0, 0, 12], 'g4': [12, 0, 0], 'g5': [12, 0, 0], 'g6': [12, 0, 0], 'g7': [0, 0, 12], 'g8': [0, 12, 0], 'alpha': [0, 12, 0], 'beta': [0, 12, 0], 'toddler': [0, 12, 0], 's2': [0, 0, 12]}
+deepened mean {'g1': np.float64(0.0), 'g2': np.float64(278.0), 'g3': np.float64(268.2), 'g4': np.float64(105.4), 'g5': np.float64(80.2), 'g6': np.float64(44.2), 'g7': np.float64(279.4), 'g8': np.float64(0.0), 'alpha': np.float64(0.0), 'beta': np.float64(0.0), 'toddler': np.float64(0.0), 's2': np.float64(257.2)}
+proven mean {'g1': np.float64(47.1), 'g2': np.float64(52.3), 'g3': np.float64(56.5), 'g4': np.float64(105.7), 'g5': np.float64(50.8), 'g6': np.float64(54.0), 'g7': np.float64(56.2), 'g8': np.float64(53.8), 'alpha': np.float64(51.7), 'beta': np.float64(52.0), 'toddler': np.float64(55.7), 's2': np.float64(53.2)}
+probe depth mix {'g1': [0, 0, 0, 168, 168, 144], 'g2': [0, 0, 0, 168, 168, 144], 'g3': [0, 0, 0, 168, 168, 144], 'g4': [0, 0, 0, 168, 168, 144], 'g5': [0, 0, 0, 168, 168, 144], 'g6': [0, 0, 0, 168, 168, 144], 'g7': [0, 0, 0, 168, 168, 144], 'g8': [0, 0, 0, 168, 168, 144], 'alpha': [0, 0, 0, 168, 168, 144], 'beta': [0, 0, 0, 168, 168, 144], 'toddler': [0, 0, 240, 240], 's2': [0, 0, 0, 168, 168, 144]}
+train last30 stable {'g1': {'baby': 1.0, 'blank': 0.119, 'previous': 1.0, 'unchanged': 1.0}, 'g2': {'baby': 1.0, 'blank': 0.128, 'previous': 0.558, 'unchanged': 1.0}, 'g3': {'baby': 1.0, 'blank': 0.081, 'previous': 0.492, 'unchanged': 1.0}, 'g4': {'baby': 0.533, 'blank': 0.153, 'previous': 0.533, 'unchanged': 0.533}, 'g5': {'baby': 0.828, 'blank': 0.119, 'previous': 0.853, 'unchanged': 0.939}, 'g6': {'baby': 0.817, 'blank': 0.131, 'previous': 0.942, 'unchanged': 0.939}, 'g7': {'baby': 0.997, 'blank': 0.078, 'previous': 0.503, 'unchanged': 1.0}, 'g8': {'baby': 1.0, 'blank': 0.061, 'previous': 1.0, 'unchanged': 1.0}, 'alpha': {'baby': 1.0, 'blank': 0.183, 'unchanged': 1.0}, 'beta': {'baby': 1.0, 'blank': 0.128, 'unchanged': 1.0}, 'toddler': {'baby': 1.0, 'blank': 0.111, 'unchanged': 1.0}, 's2': {'baby': 1.0, 'blank': 0.092}}
+unchanged speech (old coded confidence)
+  reach+fam {'n': 3840, 'confident': 0.9953, 'right_sure': 1.0, 'wrong_while_sure': 0} unreach {'n': 1440, 'confident': 0.4722, 'right_sure': 0.9632, 'wrong_while_sure': 25}
+    g1 unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] prev [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+    g2 unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] prev [6, 4, 4, 8, 2, 2, 5, 8, 7, 4, 5, 2]
+    g3 unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] prev [4, 12, 4, 5, 6, 9, 3, 5, 7, 5, 2, 3]
+    g4 unchanged per-lifetime [2, 0, 1, 5, 2, 0, 3, 5, 2, 7, 3, 3] baby [2, 0, 1, 5, 2, 0, 3, 5, 2, 7, 3, 3] prev [2, 0, 1, 5, 2, 0, 3, 5, 2, 7, 3, 3]
+    g5 unchanged per-lifetime [33, 18, 38, 40, 40, 38, 38, 38, 31, 40, 21, 36] baby [18, 24, 19, 23, 29, 18, 25, 30, 32, 27, 24, 17] prev [22, 18, 24, 23, 29, 21, 33, 36, 31, 29, 21, 36]
+    g6 unchanged per-lifetime [38, 40, 40, 27, 30, 32, 39, 40, 40, 27, 39, 38] baby [24, 38, 29, 27, 30, 32, 28, 23, 21, 27, 25, 28] prev [38, 40, 40, 28, 30, 32, 39, 40, 40, 27, 39, 38]
+    g7 unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 39] prev [2, 3, 1, 6, 7, 0, 3, 5, 4, 0, 3, 1]
+    g8 unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] prev [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+    alpha unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] prev None
+    beta unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] prev None
+    toddler unchanged per-lifetime [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] baby [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] prev None
+training stable: mean actions per episode / success, baby vs unchanged
+    g1 {'baby': (4.75, 0.9778, 0.748), 'unchanged': (4.27, 0.9778, 0.265)} proven 47.1 5.4
+    g2 {'baby': (5.0, 0.9678, 0.976), 'unchanged': (4.44, 0.9672, 0.428)} proven 52.3 8.4
+    g3 {'baby': (5.15, 0.9672, 1.031), 'unchanged': (4.58, 0.9644, 0.466)} proven 56.5 10.6
+    g4 {'baby': (11.69, 0.4228, 6.704), 'unchanged': (11.69, 0.4233, 6.711)} proven 105.7 105.8
+    g5 {'baby': (7.1, 0.7311, 2.681), 'unchanged': (5.32, 0.9022, 1.042)} proven 50.8 19.1
+    g6 {'baby': (7.51, 0.7111, 2.951), 'unchanged': (5.75, 0.8694, 1.363)} proven 54.0 22.5
+    g7 {'baby': (5.0, 0.9511, 0.932), 'unchanged': (4.39, 0.9633, 0.363)} proven 56.2 9.1
+    g8 {'baby': (4.99, 0.9722, 0.982), 'unchanged': (4.4, 0.9722, 0.389)} proven 53.8 5.1
+    alpha {'baby': (4.95, 0.9694, 0.884), 'unchanged': (4.38, 0.975, 0.331)} proven 51.7 5.4
+    beta {'baby': (4.98, 0.9689, 0.915), 'unchanged': (4.44, 0.9678, 0.373)} proven 52.0 5.8
+    toddler {'baby': (4.88, 0.9783, 0.906), 'unchanged': (4.26, 0.9778, 0.287)} proven 55.7 5.2
+g5/g6 baby-unchanged {'g4': (0.0, 0.0, 0.0), 'g5': (-0.2604, -0.375, -0.1292), 'g6': (-0.2042, -0.3021, -0.1062)}
+g6 baby-previous (-0.2063, -0.3042, -0.1104)
+H4 counts: affected late n 884
+H9 blank cells graded incl unreachable max 0.0

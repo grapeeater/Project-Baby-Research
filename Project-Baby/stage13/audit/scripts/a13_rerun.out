@@ -1,0 +1,9 @@
+100 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 100}
+200 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 200}
+300 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 300}
+400 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 400}
+500 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 500}
+600 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 600}
+700 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 700}
+800 {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 800}
+TOTAL {'log_diff': 0, 'task_diff': 0, 'false_rules': 0, 'false_facts_ever': 0, 'conf_diff': 0, 'probe_diff': 0, 'ckpt_diff': 0, 'n': 816}
