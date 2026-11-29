@@ -5,8 +5,14 @@ change remotes). Python: `py -3.12`, CPU only. Commits, all local: registration 
 frozen `fc053e4`, results `f498a72`.
 
 Please audit independently. Treat the implementation session's report as claims to test, not as
-findings. Do not edit existing files; write anything new under `stage17/audit/`. Nobody is asking
-for a promotion decision.
+findings. Do not edit existing files; write anything new under `stage17/audit/`.
+
+**The owner asks you to decide whether Baby should be promoted from Child to Adolescent**, and to
+say why. The bar written down for Adolescent is `stage14/ADOLESCENT_HANDOFF.md`: five abilities,
+Stages XV to XVIII, then a Stage XIX examination on fresh worlds. As of this request Stage XVIII has
+only been measured for feasibility and Stage XIX has not been run. Judge for yourself what that
+means for the decision, and say what would have to be true to change your answer. The owner may
+accept or overrule it.
 
 Read: `stage17/PROTOCOL.md`, then the code (`world.py`, `tasks.py`, `learner.py`, `measure.py`,
 `eligibility.py`, `study.py`), `AUTHOR_BRIEF.md`, `sealed/`, `results/final-1.json`, and only then
@@ -34,7 +40,7 @@ Questions worth answering:
 8. **Preserved abilities.** Without locks, does she behave as the Stage XVI learner did?
 
 Stages XV, XVb and XVI (`stage15/`, `stage15b/`, `stage16/`, `stage16b/`) have not been audited
-either; look at them if time allows. `stage18/FEASIBILITY.md` reports that the current learner stores
-false facts when moved between worlds; please check that claim too.
+either. The promotion decision rests on them too, so include them. `stage18/FEASIBILITY.md` reports
+that the current learner stores false facts when moved between worlds; please check that claim too.
 
 Report each finding with the command or evidence behind it, and say what you did not check.
