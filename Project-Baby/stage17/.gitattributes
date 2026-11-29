@@ -1,4 +1,5 @@
 *.py text eol=lf
 *.json text eol=lf
-dev/** -text
+*.npy binary
 results/** -text
+dev/** -text
