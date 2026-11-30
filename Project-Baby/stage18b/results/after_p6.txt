@@ -1,0 +1,10 @@
+visit 0 in q7: success 111/120, first 20 13/20, acted from ['0'] (memory 0 in 120), memories 1
+visit 1 in q8: success 109/120, first 20 9/20, acted from ['0', '1'] (memory 0 in 2), memories 2
+visit 2 in q9: success 109/120, first 20 12/20, acted from ['1', '2', 'None'] (memory 0 in 0), memories 3
+visit 3 in q7: success 120/120, first 20 20/20, acted from ['0'] (memory 0 in 120), memories 3
+visit 4 in q7+q10: success 101/120, first 20 11/20, acted from ['0', '2'] (memory 0 in 117), memories 3
+   false for A in memory 0 from task 93: ('c', 1, 0, 0, 3, 0, 2); true in D: True
+memory 0 at the end, law 0: 124 established choice rules, false for A 0, false for D 68
+memory 0 at the end, law 1: 4 established choice rules, false for A 1, false for D 0
+
+lifetimes that acted from A's memory in most of D: 1 of 54

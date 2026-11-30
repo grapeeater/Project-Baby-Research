@@ -1,0 +1,43 @@
+lifetime q7+q8+q9+q10 seed 99006: 600 tasks
+  memory 0: choice rule; first at task 573 (visit 4 in q7+q10, task 93), held false for 27 tasks to the end; memory judged to be q7; true in []
+    tasks before it: q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0 q7+q10/m0
+cycle12 q5+q7+q8+q9 seed 99002: 288 tasks
+  memory 1: choice rule; first at task 33 (visit 2 in q8, task 9), held false for 255 tasks to the end; memory judged to be q8; true in ['q7']
+    tasks before it: q7/m1 q7/m1* q7/m1 q7/m1 q7/m1 q8/m0* q8/m1* q8/m1* q8/m1* q8/m1 q8/m1 q8/m1 q8/m1* q8/m1 q8/m1
+  memory 1: prerequisite (is one) (1, 1, 0) with (1, 0, 1); first at task 33 (visit 2 in q8, task 9), held false for 255 tasks to the end; memory judged to be q8; true in ['q7']
+    tasks before it: q7/m1 q7/m1* q7/m1 q7/m1 q7/m1 q8/m0* q8/m1* q8/m1* q8/m1* q8/m1 q8/m1 q8/m1 q8/m1* q8/m1 q8/m1
+cycle6 q8+q9+q10+q11 seed 99006: 288 tasks
+  memory 3: choice rule; first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q8', 'q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: lock (does not) (0, 1, 3) with (1, 2, 1); first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: lock (does) (1, 3, 3) with (0, 3, 2); first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: prerequisite (is one) (1, 1, 3) with (0, 1, 3); first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q8', 'q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: lock (does not) (1, 1, 3) with (1, 2, 1); first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q8', 'q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q8', 'q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 49 (visit 8 in q10, task 1), held false for 239 tasks to the end; memory judged to be q10; true in ['q8', 'q9']
+    tasks before it: q10/m2* q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 50 (visit 8 in q10, task 2), held false for 238 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3* q10/m3*
+  memory 3: lock (does not) (2, 1, 2) with (2, 1, 0); first at task 50 (visit 8 in q10, task 2), held false for 238 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 50 (visit 8 in q10, task 2), held false for 238 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3* q10/m3*
+  memory 3: lock (does not) (2, 1, 2) with (2, 3, 2); first at task 50 (visit 8 in q10, task 2), held false for 238 tasks to the end; memory judged to be q10; true in ['q8', 'q9']
+    tasks before it: q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 50 (visit 8 in q10, task 2), held false for 238 tasks to the end; memory judged to be q10; true in ['q8', 'q9']
+    tasks before it: q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3* q10/m3*
+  memory 3: choice rule; first at task 50 (visit 8 in q10, task 2), held false for 238 tasks to the end; memory judged to be q10; true in ['q9']
+    tasks before it: q8/m2* q8/m2* q8/m2* q8/mNone* q8/m3 q8/m0* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q9/m3* q10/m3* q10/m3* q10/m3*
+
+P6's other half, per lifetime: established knowledge alone under 90% in 6 of 54

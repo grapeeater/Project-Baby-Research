@@ -1,0 +1,2 @@
+P8: 270 runs of the new learner repeated, 0 differ
+P7: largest learned memory, re-measured: 13,967,238 bytes (recorded 13,967,238)
