@@ -1,0 +1,3 @@
+replayed 92160 learning tasks and 255360 examination questions: 0 disagree
+false facts in the new learner's memories at the end of each lifetime: 0
+rows recomputed from the record agree with the saved summary: True

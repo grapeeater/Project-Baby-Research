@@ -1,0 +1,23 @@
+P3 bootstrap, as registered: share of resamples by tasks saved
+  her    none or fewer than none: 4.790%   below zero: 1.520%   median 5   2.5th percentile 0.0
+  truth  none or fewer than none: 0.130%   below zero: 0.010%   median 6   2.5th percentile 2.0
+by set (12 lifetimes each): tasks to 90%, her / truth / new learner
+   p5+p8 [24, 24, 21]
+   p6+p5 [7, 7, 18]
+   p7+p6 [27, 24, 28]
+   p8+p7 [7, 6, None]
+not registered: questions solved over D tasks 0-30, averaged
+  her         70.3%
+  new_learner 59.1%
+  truth       71.6%
+  her minus new learner 11.3%, 95% interval 7.5% to 15.2%; ahead in 39 of 48 lifetimes
+misfiling schedules that ended with false facts in kept memory
+   twin ['p5', 'p6', 'p7'] 98001 peak 91 owners [0, 4, 0, 4] false per memory [14, 76, 0, 0]
+   twin ['p5', 'p6', 'p7'] 98002 peak 3 owners [0, 4] false per memory [3, 0]
+   twin ['p6', 'p7', 'p8'] 98001 peak 14 owners [0, 4] false per memory [14, 0]
+   twin ['p6', 'p7', 'p8'] 98002 peak 30 owners [0, 4] false per memory [22, 8]
+   twin ['p7', 'p8', 'p5'] 98001 peak 23 owners [0, 4] false per memory [6, 17]
+   short ['p7', 'p8', 'p5'] 98002 peak 30 owners [0, 1, 2] false per memory [30, 0, 0]
+   twin ['p8', 'p5', 'p6'] 98001 peak 21 owners [0, 4] false per memory [0, 21]
+   short ['p8', 'p5', 'p6'] 98002 peak 118 owners [0, 1, 0, 2] false per memory [0, 0, 118, 0]
+   twin ['p8', 'p5', 'p6'] 98002 peak 120 owners [0, 4] false per memory [48, 72]
