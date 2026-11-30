@@ -1,7 +1,8 @@
 """Development only: whole lifetimes with lock worlds, as the registered run would be.
-py -3.12 -m stage18.dev_locks [seeds] [first seed]
+py -3.12 -m stage18.dev_locks [seeds] [first seed] [--no-locks]
 
 Sets that eligibility would reject (two choice rules agreeing on half or more) are left out.
+With --no-locks the same worlds, tasks and measures are used with the lock rules removed.
 """
 import json
 import sys
@@ -11,6 +12,7 @@ from itertools import combinations, product
 from pathlib import Path
 
 from stage17.devlocks import locked
+from stage17.world import Lockless
 from stage18.eligibility import AGREE, agreement
 from stage18.measure import checks, summarize
 from stage18.run import Transfer, lifetime
@@ -22,10 +24,12 @@ SETS = (("alpha", "g1", "k1", "beta"), ("beta", "k3", "s2", "g7"), ("s1", "k4", 
 ARMS = ("new", "previous", "wiped")
 
 
-def worlds_for(names, seed):
+def worlds_for(names, seed, lockless=False):
     made = [locked(n, 72001 + (seed % 2)) for n in names]
     if any(w is None for w in made):
         raise RuntimeError(f"No development lock rule for {names}")
+    if lockless:
+        made = [Lockless(w) for w in made]
     return made[:3] + [Transfer(made[0], made[3])]
 
 
@@ -35,10 +39,10 @@ def distinct(names, seed):
 
 
 def run(task):
-    names, seed, arm = task
+    names, seed, arm, lockless = task
     started = time.process_time()
     labels = list(names[:3]) + [f"{names[0]}+{names[3]}"]
-    out = lifetime(worlds_for(names, seed), labels, seed, arm, curves=arm != "previous")
+    out = lifetime(worlds_for(names, seed, lockless), labels, seed, arm, curves=arm != "previous")
     from accounting import resident_bytes
     from stage12.learner import library_bytes
     from stage13.learner import term_bytes
@@ -64,18 +68,21 @@ def report(rows):
 
 
 def main(argv):
+    lockless = "--no-locks" in argv
+    argv = [a for a in argv if a != "--no-locks"]
     count = int(argv[0]) if argv else 1
     first = int(argv[1]) if len(argv) > 1 else 74001
-    work = [(names, seed, arm)
+    work = [(names, seed, arm, lockless)
             for names, seed, arm in product(SETS, range(first, first + count), ARMS)
             if distinct(names, seed)]
     with ProcessPoolExecutor(max_workers=8) as pool:
         rows = list(pool.map(run, work, chunksize=1))
+    kind = "nolocks" if lockless else "locks"
     stamp = 1
-    while (HERE / "dev" / f"locks-{stamp}.json").exists():
+    while (HERE / "dev" / f"{kind}-{stamp}.json").exists():
         stamp += 1
-    (HERE / "dev" / f"locks-{stamp}.json").write_text(json.dumps(rows))
-    print("raw", f"dev/locks-{stamp}.json")
+    (HERE / "dev" / f"{kind}-{stamp}.json").write_text(json.dumps(rows))
+    print("raw", f"dev/{kind}-{stamp}.json")
     report(rows)
 
 

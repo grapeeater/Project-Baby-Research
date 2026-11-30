@@ -53,6 +53,7 @@ FRESH_UNBLOCKED = 0.8
 RATE = 0.1         # chance that a pair is a prerequisite under a rule she knows nothing about
 VETTED = 16        # shared settled choices before two laws in one memory are compared
 APART = 0.4        # share of them agreeing below which they are two worlds, not one changed law
+CLEARLY = 0.9      # share of belief at which one known world stands out
 
 KNOWLEDGE = ("relations", "locking", "contexts", "current", "tests", "streak", "record", "shared")
 
@@ -73,9 +74,11 @@ class Borrowing(Broad):
         self.weighed = None
         self.follow = None     # while learning with no proof yet: the one known rule being tried
         self.turns = 0
+        self.partner = None    # the same memory's other relation, with donors in the same order
 
     def __getstate__(self):
-        return dict(super().__getstate__(), donors=self.donors,
+        return dict(super().__getstate__(), donors=self.donors, partner=self.partner,
+                    turns=self.turns, follow=self.follow,
                     said=[{} for _ in self.donors], weighed=None)
 
     def _donor(self, index, pair):
@@ -84,23 +87,35 @@ class Borrowing(Broad):
             value = self.said[index][pair] = self.donors[index].probability(*unpair(pair))
         return value
 
+    def foreseen(self, index):
+        """How much better one known rule foresaw this relation's proofs than an unknown rule
+        would, or None if one of her facts contradicts it."""
+        if (any(self._donor(index, p) <= 0.5 for p in self.yes)
+                or any(self._donor(index, p) > 0.5 for p in self.no)):
+            return None
+        total = sum(log(min(0.97, self._donor(index, p)) / RATE) for p in self.yes)
+        # and of "at least one of these is needed", shown by a choice that later worked
+        for group in self.some:
+            held = min(0.97, max(0.01, max(self._donor(index, p) for p in group)))
+            total += log(held / (1.0 - (1.0 - RATE) ** len(group)))
+        return total
+
     def weights(self):
-        """Share of belief on each known rule and, last, on a rule of its own."""
-        stamp = len(self.yes), len(self.no), len(self.some)
+        """Share of belief on each known rule and, last, on a rule of its own. A world's
+        prerequisites and locks travel together, so a known world that foresaw the other
+        relation's proofs gains here too; failing there does not count against it here."""
+        partner = self.partner
+        stamp = (len(self.yes), len(self.no), len(self.some))
+        if partner is not None:
+            stamp += (len(partner.yes), len(partner.no), len(partner.some))
         if self.weighed is not None and self.weighed[0] == stamp:
             return self.weighed[1]
         scores = []
         for index in range(len(self.donors)):
-            if (any(self._donor(index, p) <= 0.5 for p in self.yes)
-                    or any(self._donor(index, p) > 0.5 for p in self.no)):
-                scores.append(None)
-            else:
-                foreseen = sum(log(min(0.97, self._donor(index, p)) / RATE) for p in self.yes)
-                # and of "at least one of these is needed", shown by a choice that later worked
-                for group in self.some:
-                    held = min(0.97, max(0.01, max(self._donor(index, p) for p in group)))
-                    foreseen += log(held / (1.0 - (1.0 - RATE) ** len(group)))
-                scores.append(min(30.0, foreseen))
+            score = self.foreseen(index)
+            if score is not None and partner is not None:
+                score += max(0.0, partner.foreseen(index) or 0.0)
+            scores.append(None if score is None else min(30.0, score))
         scores.append(0.0)
         top = max(v for v in scores if v is not None)
         share = [0.0 if v is None else exp(v - top) for v in scores]
@@ -123,9 +138,10 @@ class Borrowing(Broad):
         if not self.donors:
             return own
         share = self.weights()
-        if not self.yes and not self.some:
-            # No proof yet. Learning, she follows one known rule at a time, so that a wrong one
-            # leads her to attempts that disprove it. Not learning, she heeds them all.
+        if not self.yes and not self.some and max(share[:-1]) < CLEARLY:
+            # No proof yet and no known world stands out. Learning, she follows one known rule at
+            # a time, so that a wrong one leads her to attempts that disprove it. Not learning,
+            # she heeds them all.
             if self.follow is not None and share[self.follow]:
                 return min(0.96, max(0.01, max(own, self._donor(self.follow, pair))))
             live = [self._donor(i, pair) for i in range(len(self.donors)) if share[i]]
@@ -146,6 +162,14 @@ def fork_relation(relation):
         out.said, out.weighed = [dict(d) for d in relation.said], relation.weighed
         out.follow = None
     return out
+
+
+def partnered(memory):
+    """Let a borrowing memory's two relations see each other's evidence about known worlds."""
+    relations, locking = memory["relations"], memory["locking"]
+    if isinstance(relations, Borrowing) and isinstance(locking, Borrowing) and relations.donors:
+        relations.partner, locking.partner = locking, relations
+    return memory
 
 
 def fork_choices(choices):
@@ -187,12 +211,11 @@ def vetted(memory, confirmed):
 
 
 def fork(memory):
-    return dict(relations=fork_relation(memory["relations"]),
-                locking=fork_relation(memory["locking"]),
-                contexts=[fork_choices(c) for c in memory["contexts"]],
-                current=memory["current"], tests=dict(memory["tests"]),
-                streak=memory["streak"], record={k: list(v) for k, v in memory["record"].items()},
-                shared=memory["shared"])
+    return partnered(dict(
+        relations=fork_relation(memory["relations"]), locking=fork_relation(memory["locking"]),
+        contexts=[fork_choices(c) for c in memory["contexts"]], current=memory["current"],
+        tests=dict(memory["tests"]), streak=memory["streak"],
+        record={k: list(v) for k, v in memory["record"].items()}, shared=memory["shared"]))
 
 
 class Persisting(Planning):
@@ -222,11 +245,11 @@ class Persisting(Planning):
             setattr(self, name, memory[name])
 
     def _new_memory(self):
-        donors = [w["relations"] for w in self.worlds if w["relations"].yes]
-        lock_donors = [w["locking"] for w in self.worlds if w["locking"].yes]
-        return dict(relations=Borrowing(donors), locking=Borrowing(lock_donors),
-                    contexts=[Choices()], current=0, tests={}, streak=0,
-                    record={k: [] for k in (0, 1, 2, 3, CLEAR)}, shared=None)
+        known = [w for w in self.worlds if w["relations"].yes or w["locking"].yes]
+        return partnered(dict(
+            relations=Borrowing([w["relations"] for w in known]),
+            locking=Borrowing([w["locking"] for w in known]), contexts=[Choices()], current=0,
+            tests={}, streak=0, record={k: [] for k in (0, 1, 2, 3, CLEAR)}, shared=None))
 
     def _memory(self, index):
         """The memory to act from. While searching, the one just left is used with what it had
@@ -415,7 +438,8 @@ class Persisting(Planning):
         action = super().choose(dials, locked)
         if action is None or len(self.worlds) == 1:
             return action
-        action = self._try_elsewhere(dials, action)
+        if not self.frozen:         # in an examination, spare actions are too few to spend so
+            action = self._try_elsewhere(dials, action)
         others = self._others()
         targets = self.scene.targets
 
@@ -615,6 +639,9 @@ class Persisting(Planning):
     def _stay_or_leave(self, task):
         home = self.home
         value = self.fit[home]
+        # A young memory's failures are mostly what it has yet to learn, so they raise no doubt:
+        # it is left only on a contradiction (see _refutes) or for a memory clearly better.
+        young = self._verified(self.worlds[home]) < MATURE
         self.doubt = min(0.0, self.doubt + value)
         if self.acting == home and self._clash(self._collect(), self.worlds[home]):
             self.broken[home] = True
@@ -631,7 +658,7 @@ class Persisting(Planning):
             self._settle(others[0][1], [task])
             return
         mixed = two_worlds(self._collect() if self.acting == home else self.worlds[home])
-        if mixed or self.broken[home] or self.doubt <= -ALARM:
+        if mixed or self.broken[home] or (self.doubt <= -ALARM and not young):
             earlier_doubts, departed = self.doubtful, self.worlds[home]
             if mixed and self.confirmed is not None and not two_worlds(self.confirmed):
                 departed = fork(self.confirmed)
@@ -653,6 +680,8 @@ class Persisting(Planning):
             self._search_on(task)
             return
         # still here
+        if young:
+            self.doubt = 0.0
         if self.doubt == 0.0:
             self.doubtful = []
         else:

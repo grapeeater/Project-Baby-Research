@@ -32,9 +32,21 @@ from stage18.run import (ORDER, TRANSFER, VISIT, Transfer, Truth, probe, probe_s
 HERE = Path(__file__).resolve().parent
 
 
+def drawn(count):
+    """Four-world lifetimes drawn from the used worlds, all eligible: [(names, seed)]."""
+    rng = Random("xviii-wide")
+    out = []
+    while len(out) < count:
+        names = tuple(rng.sample(NAMES, 4))
+        seed = 76001 + len(out)
+        if all(locked(n, 72001 + (seed % 2)) for n in names) and distinct(names, seed):
+            out.append((names, seed))
+    return out
+
+
 def state(task):
     directory, k, seed = task
-    names = SETS[k]
+    names = SETS[k] if isinstance(k, int) else k
     worlds = worlds_for(names, seed)
     labels = list(names[:3]) + [f"{names[0]}+{names[3]}"]
     learner = Persisting("baby")
@@ -45,7 +57,8 @@ def state(task):
             train(learner, worlds[w], scene_for(worlds[w], labels[w], seed, visit, index), seen[w])
         if visit == 0:
             after_a = deepcopy((learner.relations, learner.locking))
-    Path(directory, f"{k}-{seed}.pkl").write_bytes(pickle.dumps((learner, seen, after_a)))
+    label = k if isinstance(k, int) else "+".join(k)
+    Path(directory, f"{label}-{seed}.pkl").write_bytes(pickle.dumps((learner, seen, after_a)))
 
 
 def curve(learner, worlds, labels, seed, seen):
@@ -59,8 +72,9 @@ def curve(learner, worlds, labels, seed, seen):
 
 def curves(task):
     path, arms = task
-    k, seed = map(int, Path(path).stem.split("-"))
-    names = SETS[k]
+    label, seed = Path(path).stem.rsplit("-", 1)
+    seed = int(seed)
+    names = SETS[int(label)] if label.isdigit() else tuple(label.split("+"))
     worlds = worlds_for(names, seed)
     labels = list(names[:3]) + [f"{names[0]}+{names[3]}"]
     learner, seen, (relations, locking) = pickle.loads(Path(path).read_bytes())
@@ -145,11 +159,14 @@ def main(argv):
     mode, directory = argv[0], Path(argv[1])
     directory.mkdir(parents=True, exist_ok=True)
     with ProcessPoolExecutor(max_workers=8) as pool:
-        if mode == "states":
+        if mode in ("states", "wide"):
             count = int(argv[2]) if len(argv) > 2 else 3
-            work = [(str(directory), k, seed)
-                    for k, seed in product(range(len(SETS)), range(74001, 74001 + count))
-                    if distinct(SETS[k], seed)]
+            if mode == "wide":
+                work = [(str(directory), names, seed) for names, seed in drawn(count)]
+            else:
+                work = [(str(directory), k, seed)
+                        for k, seed in product(range(len(SETS)), range(74001, 74001 + count))
+                        if distinct(SETS[k], seed)]
             list(pool.map(state, work))
             print("saved", len(work))
             return
@@ -162,6 +179,13 @@ def main(argv):
         pooled = [sum(r[arm][k][0] for r in rows) / len(rows) for k in range(TRANSFER + 1)]
         reach = next((k for k, v in enumerate(pooled) if v >= 0.9 - 1e-9), None)
         print(f"{arm:6} reaches 90% at {reach}  ", " ".join(f"{v * 100:.0f}" for v in pooled[:21]))
+    records = {arm: [dict(visits=[None] * 4 + [dict(curve=[c[0] for c in r[arm]])]) for r in rows]
+               for arm in arms}
+    for arm in arms:
+        if arm != "new" and "new" in arms:
+            result = transfer(records[arm], records["new"])
+            print(f"{arm} against new: saved {result['saved']:.3f}, "
+                  f"95% lower bound {result['saved_low']:.3f}")
 
 
 if __name__ == "__main__":
