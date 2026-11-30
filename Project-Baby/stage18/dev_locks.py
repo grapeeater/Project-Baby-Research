@@ -14,14 +14,14 @@ from pathlib import Path
 from stage17.devlocks import locked
 from stage17.world import Lockless
 from stage18.eligibility import AGREE, agreement
-from stage18.measure import checks, summarize
-from stage18.run import Transfer, lifetime
+from stage18.measure import checks, summarize, transfer_original
+from stage18.run import Transfer, ceiling, lifetime
 
 HERE = Path(__file__).resolve().parent
 SETS = (("alpha", "g1", "k1", "beta"), ("beta", "k3", "s2", "g7"), ("s1", "k4", "alpha", "k5"),
         ("g1", "s2", "k6", "alpha"), ("k1", "g8", "f6", "s1"), ("k3", "alpha", "g7", "k8"),
         ("s2", "k5", "beta", "g1"), ("k4", "f7", "k2", "s2"))
-ARMS = ("new", "previous", "wiped")
+ARMS = ("new", "previous", "wiped", "truth")
 
 
 def worlds_for(names, seed, lockless=False):
@@ -42,15 +42,16 @@ def run(task):
     names, seed, arm, lockless = task
     started = time.process_time()
     labels = list(names[:3]) + [f"{names[0]}+{names[3]}"]
-    out = lifetime(worlds_for(names, seed, lockless), labels, seed, arm, curves=arm != "previous")
-    from accounting import resident_bytes
-    from stage12.learner import library_bytes
-    from stage13.learner import term_bytes
-    from stage18.forms import atom_bytes
-    out["bytes"] = int(resident_bytes(out.pop("learner")) + library_bytes() + term_bytes()
-                       + atom_bytes())
-    for visit in out["visits"]:
-        del visit["logs"]
+    worlds = worlds_for(names, seed, lockless)
+    out = ceiling(worlds, labels, seed) if arm == "truth" else lifetime(worlds, labels, seed, arm)
+    # development keeps the measurements, not the action logs
+    out.pop("curve_logs", None)
+    out.pop("curve_training", None)
+    out.pop("final", None)
+    for visit in out.get("visits", []):
+        for key in [k for k in visit if k.endswith("logs") or k.endswith("training")
+                    or k.endswith("trace") and not k.startswith("false_working")]:
+            del visit[key]
     out["seconds"] = time.process_time() - started
     return out
 
@@ -61,10 +62,8 @@ def report(rows):
         print(arm, {k: (round(v, 4) if isinstance(v, float) else v) for k, v in entry.items()})
     if "new" in out and "transfer" in out:
         print({k: bool(v) for k, v in checks(out).items()})
-    mine = [r for r in rows if r["arm"] == "new"]
-    print("return success by task position",
-          [round(sum(r["visits"][3]["success"][i] for r in mine) / len(mine), 2) for i in range(12)])
-    print("seconds per lifetime", round(sum(r["seconds"] for r in rows) / len(rows)))
+        print("original transfer target met:", transfer_original(out["transfer"]))
+    print("mean seconds per lifetime", round(sum(r["seconds"] for r in rows) / len(rows)))
 
 
 def main(argv):

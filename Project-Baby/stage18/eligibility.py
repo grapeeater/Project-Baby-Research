@@ -8,9 +8,10 @@ supports the lock tasks; new), where "used" now includes the Stage XVII worlds.
 
 Lifetimes: over eligible worlds in name order w0, w1, ..., lifetime set i is
 (w_i, w_i+1, w_i+2, w_i+3) taken around the circle: A, B, C and the choice donor X of D. A set is
-used if, on every seed, no two of its four choice rules agree on half or more of the choices (a
-changed law keeps at least half, so such worlds are not distinct to her) and D passes the interface
-check.
+used if, on every seed that could be run, no two of its four choice rules agree on half or more of
+the choices (a changed law keeps at least half, so such worlds are not distinct to her) and D passes
+the interface check. Seeds: from 98001, as many as give at least 48 lifetimes over the usable sets
+and never fewer than 6 (8 sets: 6 seeds; 4 sets: 12).
 """
 import hashlib
 import importlib
@@ -18,6 +19,7 @@ import json
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from itertools import combinations
+from math import ceil
 from pathlib import Path
 
 import numpy as np
@@ -30,7 +32,8 @@ from stage18.run import Transfer
 
 HERE = Path(__file__).resolve().parent
 FRESH = tuple(f"p{i}" for i in range(1, 9))
-SEEDS = tuple(range(98001, 98007))                  # lifetime seeds of the registered run
+SEEDS = tuple(range(98001, 98013))                  # every lifetime seed that could be run
+FEWEST_SEEDS, LIFETIMES = 6, 48
 CHECK_SEEDS = tuple(range(98001, 98025))
 AGREE = 0.5
 MIN_SETS = 4
@@ -91,6 +94,11 @@ def examine(name, prerequisites, lock_sets, pool):
 
 def agreement(a, b):
     return sum(a.right(False, s, t) == b.right(False, s, t) for s in (0, 1) for t in TUPLES) / 128
+
+
+def seeds_for(sets):
+    """The seeds of the registered run for this many usable sets."""
+    return SEEDS[:max(FEWEST_SEEDS, ceil(LIFETIMES / sets))]
 
 
 def sets_of(eligible, loader):

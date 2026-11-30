@@ -26,8 +26,8 @@ from stage18.dev_locks import SETS, distinct, worlds_for
 from stage18.eligibility import AGREE, agreement
 from stage18.learner import Persisting
 from stage18.measure import transfer
-from stage18.run import (ORDER, TRANSFER, VISIT, Transfer, Truth, probe, probe_scenes,
-                         scene_for, train)
+from stage18.run import (ORDER, TRANSFER, VISIT, Transfer, Truth, knowing, probe,
+                         probe_scenes, scene_for, train)
 
 HERE = Path(__file__).resolve().parent
 
@@ -63,10 +63,10 @@ def state(task):
 
 def curve(learner, worlds, labels, seed, seen):
     scenes = probe_scenes(worlds[3], labels[3], seed, seen)
-    out = [probe(learner, worlds[3], scenes)]
+    out = [probe(learner, worlds[3], scenes)[:2]]
     for index in range(TRANSFER):
         train(learner, worlds[3], scene_for(worlds[3], labels[3], seed, "curve", index), seen)
-        out.append(probe(learner, worlds[3], scenes))
+        out.append(probe(learner, worlds[3], scenes)[:2])
     return out
 
 
@@ -106,14 +106,15 @@ NAMES = ("alpha", "beta", "g1", "g7", "g8", "k1", "k2", "k3", "k4", "k5", "k6", 
          "s2", "f6", "f7")
 
 
-def knowing(rules):
-    """A one-memory learner that holds the true prerequisite and lock rule for every pair."""
-    who = Planning("baby")
-    truth = Truth(rules)
-    for kind, real in ((who.relations, truth.relations), (who.locking, truth.locking)):
-        kind.yes = set(real)
-        kind.no = {p for p in range(4096) if p % 65 and p not in real}
-    return who
+def compare(rows, mine):
+    """measure.transfer on curves drawn here: `mine` against new, with truth as the ceiling."""
+    def records(arm, name):
+        return [dict(sets=(), seed=i, arm=name, curve=[c[0] for c in r[arm]],
+                     visits=[None] * 4 + [dict(curve=[c[0] for c in r[arm]])])
+                for i, r in enumerate(rows)]
+
+    ceiling_arm = "truth" if "truth" in rows[0] else mine
+    return transfer(records(mine, "new"), records("new", "wiped"), records(ceiling_arm, "truth"))
 
 
 def ceiling_curve(task):
@@ -139,9 +140,7 @@ def ceiling(count, out):
     with ProcessPoolExecutor(max_workers=8) as pool:
         rows = list(pool.map(ceiling_curve, tasks_))
     out.write_text(json.dumps(dict(tasks=tasks_, curves=rows)))
-    records = {arm: [dict(visits=[None] * 4 + [dict(curve=[c[0] for c in r[arm]])]) for r in rows]
-               for arm in ("new", "truth")}
-    result = transfer(records["truth"], records["new"])
+    result = compare(rows, "truth")
     print("lifetimes", len(rows), "| tasks to 90%: handed the true rules", result["tasks"],
           "new learner", result["tasks_new_learner"], "| saved", round(result["saved"], 3),
           "95% lower bound", round(result["saved_low"], 3))
@@ -179,11 +178,9 @@ def main(argv):
         pooled = [sum(r[arm][k][0] for r in rows) / len(rows) for k in range(TRANSFER + 1)]
         reach = next((k for k, v in enumerate(pooled) if v >= 0.9 - 1e-9), None)
         print(f"{arm:6} reaches 90% at {reach}  ", " ".join(f"{v * 100:.0f}" for v in pooled[:21]))
-    records = {arm: [dict(visits=[None] * 4 + [dict(curve=[c[0] for c in r[arm]])]) for r in rows]
-               for arm in arms}
     for arm in arms:
         if arm != "new" and "new" in arms:
-            result = transfer(records[arm], records["new"])
+            result = compare(rows, arm)
             print(f"{arm} against new: saved {result['saved']:.3f}, "
                   f"95% lower bound {result['saved_low']:.3f}")
 

@@ -5,6 +5,7 @@ from stage17 import tasks
 from stage17.devlocks import locked
 from stage17.learner import Planning
 from stage17.world import run_episode
+from stage18 import measure
 from stage18.learner import Persisting, fork
 from stage18.run import Truth, false_in, frozen, scene_for, train
 
@@ -92,6 +93,36 @@ class Stage18(unittest.TestCase):
             known = mine.keep_context()
         self.assertEqual(known, 0)                   # the questions are all from the first world
         self.assertEqual(before, state())
+
+
+    def test_transfer_rows(self):
+        """The registered transfer rule, on drawn curves: tasks to 90% are set by hand."""
+        def rows(arm, tasks):
+            curve = [0.0 if tasks is None or k < tasks else 1.0 for k in range(31)]
+            out = []
+            for seed in range(48):
+                row = dict(sets=["a", "b", "c", "a+x"], seed=seed, arm=arm)
+                if arm == "truth":
+                    row["curve"] = curve
+                else:
+                    row["visits"] = [None] * 4 + [dict(curve=curve)]
+                out.append(row)
+            return out
+
+        def judged(mine, new, truth):
+            moved = measure.transfer(rows("new", mine), rows("wiped", new), rows("truth", truth))
+            return measure.transfer_revised(moved), measure.transfer_original(moved)
+
+        self.assertEqual(judged(8, 14, 8), (True, False))      # the ceiling, short of half
+        self.assertEqual(judged(10, 20, 10), (True, True))
+        self.assertEqual(judged(11, 15, 10), (True, False))    # saves 4 of 5: exactly 80%
+        self.assertEqual(judged(12, 15, 10), (False, False))   # saves 3 of 5
+        self.assertEqual(judged(6, 14, 8), (True, True))       # more than the ceiling saves
+        self.assertEqual(judged(14, 14, 8), (False, False))    # saves nothing
+        self.assertEqual(judged(8, 14, 14), (False, False))    # nothing to save: not measurable
+        self.assertEqual(judged(8, 14, None), (False, False))  # the ceiling never gets there
+        self.assertEqual(judged(8, None, 8)[0], False)         # nor the new learner
+        self.assertEqual(judged(None, 14, 8), (False, False))  # nor she
 
 
 if __name__ == "__main__":

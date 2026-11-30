@@ -1,7 +1,7 @@
 # Stage XVIII development, on used worlds only
 
-**Nothing is registered and no fresh worlds exist.** One development target still fails (transfer to
-D), so the formal evaluation has not been run. Raw files are in `dev/`.
+This is the record of development before registration. The transfer target as first written fails in
+development; the owner replaced it (see "The transfer target"). Raw files are in `dev/`.
 
 | Script | What it measures |
 |---|---|
@@ -75,10 +75,11 @@ knows the true rules. (The same test two small code changes earlier gave a lower
 `dev/transfer-wide-1.json`: the bound sits close to the 25% line and moves with the draw.) On the 22
 the lower bound is below zero.
 
-**Open decision for the owner.** A replacement proposed but not adopted: she saves at least 80% as
-many tasks as `truth` saves on the same worlds, and the 95% lower bound of her saving over a new
-learner is above zero, on at least 48 lifetimes. It was thought of after seeing the written target
-fail.
+**Decided by the owner, 29 November 2026** ("Option 1 approved"): she saves at least 80% as many
+tasks as `truth` saves on the same worlds, and the 95% lower bound of her saving over a new learner
+is above zero, on at least 48 lifetimes. It was thought of after seeing the written target fail. The
+exact rule and the fallbacks are in `PROTOCOL.md`; the original target is still computed and
+reported.
 
 Without lock rules the same worlds, tasks and measure give 8 against 11: missed as well
 (`dev/nolocks-1.json`). The earlier "8 against 18, met" used a different task generator
