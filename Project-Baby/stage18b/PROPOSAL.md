@@ -164,7 +164,7 @@ every row recomputed equal; 220 runs repeated with 0 differences. The rehearsal 
   completable, or no trap), and warns against passing world text on a command line.
 - Eligibility as before, plus: no fresh world may overlap an earlier fresh one by 70% or more in
   prerequisite or lock pairs. This catches copies, not a shared style.
-- Sets: rotations over the eligible worlds. At least 8 usable sets. Seeds from 99001: 6 per set
+- Sets: one per eligible world (see `PROTOCOL.md`). At least 8 usable sets. Seeds from 99001: 6 per set
   for 8 sets, never fewer than 48 lifetimes.
 
 ## 8. Fallbacks

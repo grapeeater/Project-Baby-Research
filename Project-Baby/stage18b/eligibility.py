@@ -8,8 +8,11 @@ supports the lock tasks, now reported as two requirements; new against every use
 worlds must also be distinct from each other: in name order, a world whose prerequisite pairs or
 lock pairs overlap an already accepted one by `ALIKE` or more is not used.
 
-Sets are formed as in Stage XVIII (rotations over eligible worlds in name order). At least
-`MIN_SETS` sets are needed, so at least eight distinct worlds, each the source of one D world.
+Sets: one for each eligible world A, in name order. B, C and X are the next eligible worlds
+around the circle after A, skipping any whose choice rule agrees on `AGREE` (half) or more of the
+choices, on any seed, with one already in the set; X is also skipped if D (A's prerequisites and
+locks with X's choices) fails the interface check. At least `MIN_SETS` sets are needed, so at least
+eight distinct worlds, each the source of one D world.
 """
 import hashlib
 import importlib
@@ -27,6 +30,7 @@ from stage16b import eligibility as xvi
 from stage17 import eligibility as xvii
 from stage17 import tasks
 from stage18 import eligibility as xviii
+from stage18.run import Transfer
 
 HERE = Path(__file__).resolve().parent
 FRESH = tuple(f"q{i}" for i in range(1, 13))
@@ -106,6 +110,35 @@ def examine(name, prerequisites, lock_sets, pool):
     return result, mine, mine_locks
 
 
+def sets_of(eligible, loader):
+    """(sets, worlds A for which no set can be formed)."""
+    made = {n: [loader(n)(s) for s in SEEDS] for n in eligible}
+
+    def alike(a, b):
+        return max(xviii.agreement(x, y) for x, y in zip(made[a], made[b])) >= xviii.AGREE
+
+    good, bad = [], []
+    for i, first_name in enumerate(eligible):
+        names = [first_name]
+        for other in eligible[i + 1:] + eligible[:i]:
+            if len(names) == 4:
+                break
+            if any(alike(other, n) for n in names):
+                continue
+            if len(names) == 3:
+                def transfer(seed, a=names[0], x=other):
+                    return Transfer(loader(a)(seed), loader(x)(seed))
+
+                if check_family(transfer, SEEDS):
+                    continue
+            names.append(other)
+        if len(names) == 4:
+            good.append(names)
+        else:
+            bad.append(first_name)
+    return good, bad
+
+
 def main(argv):
     if argv[:1] not in (["check"], ["record"]):
         raise SystemExit(__doc__)
@@ -132,8 +165,7 @@ def main(argv):
                     accepted.append((name, mine, mine_locks))
             report["worlds"][name] = result
     names = [name for name, _, _ in accepted]
-    xviii.SEEDS = SEEDS                       # the set rule of Stage XVIII, on this run's seeds
-    report["sets"], report["rejected_sets"] = xviii.sets_of(names, load)
+    report["sets"], report["worlds_without_a_set"] = sets_of(names, load)
     (HERE / "eligibility.json").write_text(json.dumps(report, indent=1) + "\n", newline="\n")
     print(json.dumps(report, indent=1))
 

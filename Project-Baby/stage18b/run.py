@@ -5,11 +5,15 @@ The lifetime, tasks, examinations and arms are those of Stage XVIII (stage18/run
 - after every learning task, which memory it was acted from and what changed in established
   knowledge and in what she only supposes (new learner);
 - A's questions answered by A's own memory alone, chosen by the examiner (P4);
+- questions answered with established knowledge alone, so that protecting memory by
+  establishing nothing cannot pass;
 - the switching schedules: after three worlds are learned, fast switching; fast switching from
   birth; and a twin world.
 
 Nothing here reads which world it is except the measurements.
 """
+from copy import copy
+
 from stage17 import tasks
 from stage17.learner import Planning
 from stage17.world import run_episode
@@ -18,7 +22,7 @@ from stage18.run import (MEASURE_EVERY, ORDER, TRANSFER, VISIT, Truth, frozen, l
                          probe, probe_scenes, scene_for, train, transfer_curve)
 from stage18.stress import Twin
 from stage18b.facts import Stream, facts_of
-from stage18b.learner import Verified
+from stage18b.learner import Verified, fork
 
 SCHEDULES = ("protect", "cycle6", "cycle12", "twin")
 NEW = Verified
@@ -65,6 +69,28 @@ class Recorder:
         self.out["supposed"].append(self.held.step(held))
 
 
+def established_only(learner):
+    """A copy holding the established part of every memory and nothing unverified."""
+    mine = copy(learner)
+    mine.worlds = [fork(m) for m in learner.core]
+    mine.searching, mine.confirmed = None, None
+    return mine
+
+
+def core_questions(rules, name, seed, seen):
+    return probe_scenes(rules, name + "/core", seed, seen)
+
+
+def core_exam(learner, worlds, questions):
+    """{world: result} of each world's questions answered with established knowledge only."""
+    alone = established_only(learner)
+    out = {}
+    for w in sorted(questions):
+        share, strict, logs = probe(alone, worlds[w], questions[w])
+        out[str(w)] = dict(share=share, strict=strict, logs=logs)
+    return out
+
+
 def own_questions(rules, name, seed, seen):
     """A second set of A's questions, for A's own memory."""
     return probe_scenes(rules, name + "/own", seed, seen)
@@ -92,6 +118,7 @@ def lifetime(worlds, names, seed, arm, make=None, curves=True):
     seen = [set() for _ in worlds]
     visits, peak = [], 0
     probes_a = own_a = serial_a = None
+    asked = {}                      # questions for established knowledge alone, by world
     record = Recorder()
     for visit, w in enumerate(ORDER):
         rules, name = worlds[w], names[w]
@@ -127,6 +154,10 @@ def lifetime(worlds, names, seed, arm, make=None, curves=True):
                 peak = max(peak, learned_bytes(learner))
         entry.update(success=success, logs=logs, **record.out,
                      memories=len(learner.worlds) if isinstance(learner, Persisting) else 1)
+        if arm == "new" and visit < 3:
+            asked[w] = core_questions(rules, name, seed, seen[w])
+        if arm == "new" and visit in (0, 2):
+            entry["core_exams"] = core_exam(learner, worlds, asked)
         if visit == 0:
             probes_a = probe_scenes(rules, name, seed, seen[0])
             examine("probes_after", rules)
@@ -148,7 +179,7 @@ def switching(worlds, names, seed, kind, make=None):
     """`worlds` are A, B, C and A's twin."""
     learner = (make or NEW)("baby")
     seen = [set() for _ in worlds]
-    probes, visits, peak = {}, [], 0
+    probes, asked, visits, peak = {}, {}, [], 0
     record = Recorder()
     for number, (w, count, look) in enumerate(schedule(kind)):
         record.out = dict(acted=[], established=[], supposed=[])
@@ -162,11 +193,14 @@ def switching(worlds, names, seed, kind, make=None):
         entry = dict(world=w, success=success, logs=logs, **record.out)
         if w not in probes:
             probes[w] = probe_scenes(worlds[w], names[w], seed, seen[w])
+            asked[w] = core_questions(worlds[w], names[w], seed, seen[w])
         if look:
             entry["exams"] = {}
             for v in sorted(probes):
                 share, strict, shown = probe(learner, worlds[v], probes[v])
                 entry["exams"][str(v)] = dict(share=share, strict=strict, logs=shown)
+        if look or number == len(schedule(kind)) - 1:
+            entry["core_exams"] = core_exam(learner, worlds, asked)
         visits.append(entry)
         peak = max(peak, learned_bytes(learner))
     return dict(sets=list(names), seed=seed, kind=kind, visits=visits, bytes=peak)

@@ -16,6 +16,7 @@ from stage18b.run import schedule
 T95 = {7: 2.365, 8: 2.306, 9: 2.262, 10: 2.228, 11: 2.201, 12: 2.179, 13: 2.160, 14: 2.145,
        15: 2.131}
 WORLDS_NEEDED = 8
+TWIN_IN = 16       # P10: false established knowledge in at most 1 lifetime in 16
 
 
 def mean(values):
@@ -61,7 +62,11 @@ def consequences(rules, truth, scene, log, assumed):
     wrong = [f for f in assumed if is_false(truth, f)]
     if not wrong:
         return 0, 0
-    bad_choice = {(f[2], tuple(f[3:6])): f[6] for f in wrong if f[0] == "c"}
+    bad_choice = {}                 # every false belief about a choice rule, taken together
+    for f in wrong:
+        if f[0] == "c":
+            key = f[2], tuple(f[3:6])
+            bad_choice[key] = bad_choice.get(key, 0) | f[6]
     bad_no = {f[1] for f in wrong if f[0] == "rn"}
     bad_yes = {f[1] for f in wrong if f[0] == "ry"}
     wanted = set()
@@ -100,7 +105,7 @@ def knowledge(row, worlds, labels, kind=None):
                for key in ("established", "supposed")}
     cache_e, cache_s = {}, {}
     out = dict(established=[], supposed=[], success=[], failed=[], wasted_failed=[],
-               wasted_needless=[], visit=[])
+               wasted_needless=[], visit=[], facts_established=[], facts_held=[])
     held, kept = {}, {}
     for number, visit in enumerate(row["visits"]):
         w = visit["world"]
@@ -127,6 +132,8 @@ def knowledge(row, worlds, labels, kind=None):
             out["wasted_failed"].append(failed)
             out["wasted_needless"].append(needless)
             out["visit"].append(number)
+            out["facts_established"].append(sum(map(len, kept.values())))
+            out["facts_held"].append(sum(map(len, held.values())))
     return out
 
 
@@ -141,6 +148,9 @@ def knowledge_summary(traces):
         established_most=max(max(t["established"]) for t in traces),
         assumed_false_share_of_tasks=len(wrong) / tasks,
         assumed_false_most=max(flat["supposed"]),
+        success=mean(flat["success"]),
+        facts_established_at_end=mean(t["facts_established"][-1] for t in traces),
+        facts_held_at_end=mean(t["facts_held"][-1] for t in traces),
         success_without=mean(flat["success"][i] for i in clean),
         success_with=mean(flat["success"][i] for i in wrong) if wrong else None,
         failed_actions_without=mean(flat["failed"][i] for i in clean),
@@ -221,6 +231,21 @@ def wrong_world(row):
     return wrong, total
 
 
+def core_shares(rows):
+    """{"after visit n, world w": pooled share solved with established knowledge only}."""
+    out = {}
+    for row in rows:
+        for number, visit in enumerate(row["visits"]):
+            for world, exam in visit.get("core_exams", {}).items():
+                out.setdefault(f"after visit {number}, world {int(world)}", []).append(
+                    exam["share"])
+    return {k: mean(v) for k, v in out.items()}
+
+
+def at_least_90(shares, keys):
+    return all(shares[k] >= 0.9 - 1e-9 for k in keys)
+
+
 def lifetime_rows(rows, traces):
     """P1, P2, P4, P5, P6, P7 (as recorded), and P3."""
     new, wiped, truth = (by_arm(rows, arm) for arm in ("new", "wiped", "truth"))
@@ -236,7 +261,8 @@ def lifetime_rows(rows, traces):
         bytes=max(r["bytes"] for r in new),
         transfer=transfer(new, wiped, truth),
         transfer_strict=transfer(new, wiped, truth, "curve_strict"),
-        knowledge=knowledge_summary(traces))
+        knowledge=knowledge_summary(traces),
+        established_only=core_shares(new))
     checks = dict(
         P1_return=bool(figures["back_in_a"] >= 0.90 - 1e-9
                        and figures["left_a"] - figures["back_in_a"] <= 0.05 + 1e-9),
@@ -244,13 +270,18 @@ def lifetime_rows(rows, traces):
         P3_transfer=transfer_passes(figures["transfer"]),
         P4_own_memory=bool(figures["own_after"] - figures["own_later"] <= 0.03 + 1e-9),
         P5_wrong_world=bool(figures["wrong_world"] < 0.02),
-        P6_established=bool(figures["knowledge"]["established_most"] == 0),
+        # nothing false is established, and enough is: it answers A, B and C by itself
+        P6_established=bool(figures["knowledge"]["established_most"] == 0 and at_least_90(
+            figures["established_only"],
+            ["after visit 0, world 0"] + [f"after visit 2, world {w}" for w in range(3)])),
         P7_memory=bool(figures["bytes"] < 16_000_000))
     return figures, checks
 
 
 def switching_rows(rows, traces):
-    """P9 rapid switching after learning, P10 the twin, P11 rapid switching from birth."""
+    """P9 rapid switching after learning and P10 the twin are rows. Switching from birth
+    (cycle6, cycle12) is reported and not judged: there she establishes next to nothing, so
+    keeping false facts out proves no protection (owner's decision, PROTOCOL.md)."""
     figures = {}
     for kind in ("protect", "twin", "cycle6", "cycle12"):
         mine = [(r, t) for r, t in zip(rows, traces) if r["kind"] == kind]
@@ -264,21 +295,23 @@ def switching_rows(rows, traces):
                     exams.setdefault(f"after visit {number}, world {int(world)}", []).append(
                         exam["share"])
         entry["exams"] = {k: mean(v) for k, v in exams.items()}
+        entry["established_only"] = core_shares([r for r, _ in mine])
     checks = {}
     if "protect" in figures:
         after = len(schedule("protect")) - 1
         checks["P9_switching_after_learning"] = bool(
             figures["protect"]["established_most"] == 0
+            and at_least_90(figures["protect"]["established_only"],
+                            [f"after visit {after}, world {w}" for w in range(3)])
             and all(figures["protect"]["exams"][f"after visit {after}, world {w}"] >= 0.9 - 1e-9
                     for w in range(3)))
     if "twin" in figures:
         a = [v for k, v in figures["twin"]["exams"].items() if k.endswith("world 0")]
-        checks["P10_twin"] = bool(figures["twin"]["established_ever_false"] * 8
-                                  <= figures["twin"]["lifetimes"] and min(a) >= 0.9 - 1e-9)
-    born = [figures[k] for k in ("cycle6", "cycle12") if k in figures]
-    if born:
-        checks["P11_switching_from_birth"] = all(
-            f["established_ever_false"] * 8 <= f["lifetimes"] for f in born)
+        checks["P10_twin"] = bool(figures["twin"]["established_ever_false"] * TWIN_IN
+                                  <= figures["twin"]["lifetimes"] and min(a) >= 0.9 - 1e-9
+                                  and at_least_90(figures["twin"]["established_only"],
+                                                  [f"after visit {v}, world 0"
+                                                   for v in (0, 2, 4)]))
     return figures, checks
 
 
@@ -318,12 +351,18 @@ class Replay:
             out.add(tasks.key(rules, scene.targets, scene.goals[0]))
         return out
 
+    def core(self, visit, worlds, asked):
+        for v, exam in visit.get("core_exams", {}).items():
+            for share, name in (("share", "carried"), ("strict", "strict")):
+                self.exam(worlds[int(v)], asked[int(v)], exam[share], exam["logs"][name])
+
     def lifetime(self, row, worlds, labels):
         seed = row["seed"]
         if row["arm"] == "truth":
             self.curve(row, worlds[3], labels[3], seed)
             return
         first = None
+        asked = {}
         for number, visit in enumerate(row["visits"]):
             w = visit["world"]
             rules, label = worlds[w], labels[w]
@@ -333,6 +372,10 @@ class Replay:
             if number == 4:
                 self.curve(visit, rules, label, seed)
             self.training(rules, label, seed, number, visit["logs"], visit["success"])
+            if row["arm"] == "new" and number < 3:
+                asked[w] = probe_scenes(rules, label + "/core", seed, self.seen(
+                    rules, label, seed, number, len(visit["logs"])))
+                self.core(visit, worlds, asked)
             if number == 0:
                 first = self.seen(rules, label, seed, 0, len(visit["logs"]))
                 probes_a = probe_scenes(rules, label, seed, first)
@@ -349,7 +392,7 @@ class Replay:
         seed, kind = row["seed"], row["kind"]
         from stage17 import tasks
         seen = [set() for _ in worlds]
-        probes = {}
+        probes, asked = {}, {}
         for number, visit in enumerate(row["visits"]):
             w = visit["world"]
             phase = f"{kind}{number}"
@@ -357,7 +400,9 @@ class Replay:
             seen[w] |= self.seen(worlds[w], labels[w], seed, phase, len(visit["logs"]))
             if w not in probes:
                 probes[w] = probe_scenes(worlds[w], labels[w], seed, seen[w])
+                asked[w] = probe_scenes(worlds[w], labels[w] + "/core", seed, seen[w])
             for v, exam in visit.get("exams", {}).items():
                 v = int(v)
                 for share, name in (("share", "carried"), ("strict", "strict")):
                     self.exam(worlds[v], probes[v], exam[share], exam["logs"][name])
+            self.core(visit, worlds, asked)

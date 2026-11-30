@@ -1,6 +1,4 @@
-# Brief for each world author (proposed; given verbatim, only the file name differs)
-
-Not used yet: no author is started until the owner approves `PROPOSAL.md`.
+# Brief given to each world author (verbatim; only the file name differs)
 
 You are writing one small hidden-rule "world" for a learning experiment. The experiment is only
 valid if nobody else sees your rules before it runs.

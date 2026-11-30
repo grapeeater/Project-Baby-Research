@@ -69,6 +69,25 @@ class Stage18b(unittest.TestCase):
         self.assertFalse(measure.transfer_passes(dict(base, her_low=0.0)))
         self.assertFalse(measure.transfer_passes(dict(base, measurable=False)))
 
+    def test_approved_thresholds(self):
+        """The registered numbers, applied by the code that judges the run."""
+        def traces(bad, total):
+            clean = {key: [0] for key in ("established", "supposed", "failed", "wasted_failed",
+                                          "wasted_needless", "facts_established", "facts_held")}
+            clean.update(success=[1], visit=[0])
+            return [dict(clean, established=[int(i < bad)]) for i in range(total)]
+
+        def rows(total):
+            exam = dict(share=1.0)
+            visits = [dict(exams={"0": exam}, core_exams={"0": exam}) for _ in range(5)]
+            return [dict(kind="twin", visits=visits) for _ in range(total)]
+
+        for bad, passes in ((3, True), (4, False)):          # of 48: 3 is within 1 in 16
+            checks = measure.switching_rows(rows(48), traces(bad, 48))[1]
+            self.assertEqual(checks["P10_twin"], passes)
+        self.assertEqual(measure.WORLDS_NEEDED, 8)
+        self.assertNotIn("P11_switching_from_birth", checks)
+
 
 if __name__ == "__main__":
     unittest.main()
