@@ -63,9 +63,21 @@ def probe_scenes(rules, name, seed, seen):
 
 
 def probe(learner, rules, scenes):
-    """Share solved, each scene by a separate frozen copy, and the action logs."""
-    rows = [run_episode(frozen(learner), rules, scene, False, 0) for scene in scenes]
-    return sum(r["success"] for r in rows) / len(rows)
+    """(share solved in persistent context, share solved strictly). Strictly, a separate frozen
+    copy answers each question. In persistent context each question also gets a separate frozen
+    copy, which is told only which of her memories earlier questions showed to be this world."""
+    strict = carried = 0
+    known = None
+    for scene in scenes:
+        strict += run_episode(frozen(learner), rules, scene, False, 0)["success"]
+        if isinstance(learner, Persisting):
+            mine = frozen(learner)
+            mine.identified = known
+            carried += run_episode(mine, rules, scene, False, 0)["success"]
+            known = mine.keep_context()
+    if not isinstance(learner, Persisting):
+        carried = strict
+    return carried / len(scenes), strict / len(scenes)
 
 
 # ---- what is stored, checked against the truth ----------------------------------------
@@ -120,7 +132,7 @@ def lifetime(worlds, names, seed, arm, curves=True):
     make = Persisting if arm in ("new", "wiped") else Planning
     learner = make("baby")
     seen = [set() for _ in worlds]
-    owner, visits, left, probes_a = {}, [], None, None
+    owner, visits, probes_a = {}, [], None
     for visit, w in enumerate(ORDER):
         rules, name = worlds[w], names[w]
         visited = [truths[i] for i in sorted(set(ORDER[:visit + 1]))]
@@ -128,9 +140,11 @@ def lifetime(worlds, names, seed, arm, curves=True):
             learner = make("baby")
         entry = dict(world=w)
         if visit == 3:                              # back in A, before any practice
-            entry["probes_before"] = probe(learner, rules, probes_a)
+            entry["probes_before"], entry["probes_before_strict"] = probe(learner, rules,
+                                                                          probes_a)
         if visit == 4 and curves:
-            entry["curve"] = transfer_curve(learner, worlds, names, seed, arm, seen)
+            both = transfer_curve(learner, worlds, names, seed, arm, seen)
+            entry["curve"], entry["curve_strict"] = map(list, zip(*both))
         row_success, logs, wrong, actions, kept, working = [], [], 0, 0, 0, 0
         stayed = {}
         for index in range(VISIT):
@@ -157,15 +171,15 @@ def lifetime(worlds, names, seed, arm, curves=True):
                      memories=len(learner.worlds) if isinstance(learner, Persisting) else 1)
         if visit == 0:
             probes_a = probe_scenes(rules, name, seed, seen[0])
-            entry["probes_after"] = left = probe(learner, rules, probes_a)
+            entry["probes_after"], entry["probes_after_strict"] = probe(learner, rules, probes_a)
         if visit == 2:                              # A's probes after learning B and C
-            entry["a_probes"] = probe(learner, worlds[0], probes_a)
+            entry["a_probes"], entry["a_probes_strict"] = probe(learner, worlds[0], probes_a)
         visits.append(entry)
     return dict(sets=list(names), seed=seed, arm=arm, visits=visits, learner=learner)
 
 
 def transfer_curve(learner, worlds, names, seed, arm, seen):
-    """Success on D's probes after 0..TRANSFER learning tasks in D."""
+    """probe() on D's questions after 0..TRANSFER learning tasks in D."""
     mine = deepcopy(learner) if arm == "new" else Persisting("baby")
     mine_seen = set(seen[3])
     scenes = probe_scenes(worlds[3], names[3], seed, mine_seen)

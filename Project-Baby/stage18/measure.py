@@ -21,11 +21,11 @@ def reaches(curve):
     return next((k for k, v in enumerate(curve) if v >= REACH - 1e-9), None)
 
 
-def transfer(new, wiped):
+def transfer(new, wiped, key="curve"):
     """Pooled over lifetimes: tasks to 90% for each, and the share saved with a 95% lower bound
     from resampling lifetimes."""
-    mine = np.array([r["visits"][4]["curve"] for r in new])
-    other = np.array([r["visits"][4]["curve"] for r in wiped])
+    mine = np.array([r["visits"][4][key] for r in new])
+    other = np.array([r["visits"][4][key] for r in wiped])
     beyond = mine.shape[1]
 
     def count(table):
@@ -74,10 +74,16 @@ def summarize(rows):
             false_at_visit_end=sum(v["false_at_end"] for r in mine for v in r["visits"]),
             false_working_peak=max(v["false_working"] for r in mine for v in r["visits"]),
             memories=sorted(r["visits"][-1]["memories"] for r in mine),
-            peak_bytes=max(r.get("bytes", 0) for r in mine))
+            peak_bytes=max(r.get("bytes", 0) for r in mine),
+            strict=dict(left_a=mean(v["probes_after_strict"] for v in visit(0)),
+                        back_in_a=mean(v["probes_before_strict"] for v in visit(3)),
+                        a_after_b_c=mean(v["a_probes_strict"] for v in visit(2))))
         entry["a_drop"] = entry["left_a"] - entry["a_after_b_c"]
+        entry["strict"]["a_drop"] = entry["strict"]["left_a"] - entry["strict"]["a_after_b_c"]
     if by_arm(rows, "new") and by_arm(rows, "wiped"):
         out["transfer"] = transfer(by_arm(rows, "new"), by_arm(rows, "wiped"))
+        out["transfer_strict"] = transfer(by_arm(rows, "new"), by_arm(rows, "wiped"),
+                                          "curve_strict")
     return out
 
 

@@ -20,6 +20,7 @@ another world, weighed by how well each predicts its own proofs. Nothing is copi
 
 With a single memory and no doubt she acts exactly as the Stage XVII learner.
 """
+from itertools import combinations
 from math import exp, log
 
 from stage12.learner import TOP, TUPLES, Choices, pair_id
@@ -50,6 +51,8 @@ MATURE = 40        # verified choices after which a memory can be ruled out
 MAX_WORLDS = 6
 FRESH_UNBLOCKED = 0.8
 RATE = 0.1         # chance that a pair is a prerequisite under a rule she knows nothing about
+VETTED = 16        # shared settled choices before two laws in one memory are compared
+APART = 0.4        # share of them agreeing below which they are two worlds, not one changed law
 
 KNOWLEDGE = ("relations", "locking", "contexts", "current", "tests", "streak", "record", "shared")
 
@@ -151,6 +154,38 @@ def fork_choices(choices):
     return out
 
 
+def shared(one, other):
+    """(keys on which both choice laws have settled, and agree; keys on which both have)."""
+    same = total = 0
+    for key, mask in one.own.items():
+        theirs = other.own.get(key, 0)
+        if theirs and not mask & (mask - 1) and not theirs & (theirs - 1):
+            total += 1
+            same += mask == theirs
+    return same, total
+
+
+def two_worlds(memory):
+    """Does one memory hold two choice laws that cannot be one world's? A changed law keeps half
+    its choices or more; another world's keeps about one in four."""
+    for a, b in combinations(memory["contexts"], 2):
+        same, total = shared(a, b)
+        if total >= VETTED and same < APART * total:
+            return True
+    return False
+
+
+def vetted(memory, confirmed):
+    """May this state become the confirmed one? A law not confirmed before must first have been
+    seen to agree with an earlier law of the same memory."""
+    for index in range(len(confirmed["contexts"]), len(memory["contexts"])):
+        if not any(total >= VETTED and same >= APART * total
+                   for same, total in (shared(memory["contexts"][index], earlier)
+                                       for earlier in memory["contexts"][:index])):
+            return False
+    return not two_worlds(memory)
+
+
 def fork(memory):
     return dict(relations=fork_relation(memory["relations"]),
                 locking=fork_relation(memory["locking"]),
@@ -167,6 +202,7 @@ class Persisting(Planning):
         self.searching = None           # while she does not know where she is: cum, tasks, scratch
         self.home = 0                   # the memory she believes describes where she is
         self.acting = 0                 # the memory in use (None: the scratch)
+        self.identified = None          # only in an examination: the world a question showed
         super().__init__(arm)
         self.relations, self.locking = Broad(), Broad()
         self.worlds = [self._collect()]
@@ -312,9 +348,27 @@ class Persisting(Planning):
         self.held = [[0, 0] for _ in self.worlds]   # per memory: verified choices that held, judged
         self.task_scene = scene
         self.log = []
-        self._take(self._preferred() if self.searching else self.home)
+        if self.frozen and self.identified is not None:
+            self._take(self.identified)
+        else:
+            self._take(self._preferred() if self.searching else self.home)
         self._turn(self._memory(self.acting))
         super().start(scene)
+
+    def _unsure(self):
+        """Does she not know which world she is in?"""
+        return bool(self.searching) and not (self.frozen and self.identified is not None)
+
+    def keep_context(self):
+        """After an examination question: which stored memory it showed to describe this world.
+        Nothing else is carried to the next question (see CLARIFICATION.md)."""
+        known = self.identified
+        if known is not None and self.broken[known]:
+            known = None
+        here = self.acting
+        if here is not None and not self.broken[here] and self.fit[here] > 0:
+            known = here
+        return known
 
     def _others(self):
         """The other memories still plausible in this task."""
@@ -348,7 +402,7 @@ class Persisting(Planning):
         """While she does not know which world she is in, once an action has failed, a
         prerequisite believed by any plausible memory counts."""
         chance = super()._needs(i, j)
-        if self.log is None or len(self.worlds) == 1 or not self.missed or not self.searching:
+        if self.log is None or len(self.worlds) == 1 or not self.missed or not self._unsure():
             return chance
         targets = self.scene.targets
         for memory in self._others():
@@ -361,6 +415,7 @@ class Persisting(Planning):
         action = super().choose(dials, locked)
         if action is None or len(self.worlds) == 1:
             return action
+        action = self._try_elsewhere(dials, action)
         others = self._others()
         targets = self.scene.targets
 
@@ -387,6 +442,40 @@ class Persisting(Planning):
                     return i, max(range(4), key=scores.__getitem__)
         return action
 
+    def _try_elsewhere(self, dials, action):
+        """Something has just failed on this target: before guessing, do what another memory
+        would do about it (its prerequisite first, then the choice it has seen work). It may be
+        that she is in that world. Only this action changes; nothing is stored."""
+        i = action[0]
+        done = tuple(d == TOP for d in dials)
+        if not self.tried.get((i, dials[i], done), 0):
+            return action
+        if self.challenge is not None and self.challenge[0] == i:
+            return action
+        targets = self.scene.targets
+        others = sorted((k for k in range(len(self.worlds))
+                         if k != self.acting and not self.broken[k]),
+                        key=lambda k: -self._standing(k))
+        for k in others:
+            memory = self.worlds[k]
+            t, path = i, {i}
+            while dials[t] == 0:                     # what that memory says must come first
+                chance, j = max(((memory["relations"].probability(targets[t], targets[j]), j)
+                                 for j in range(len(dials))
+                                 if j != t and j not in path and dials[j] < TOP), default=(0, 0))
+                if chance <= 0.5 or j in self.locked:
+                    break
+                t = j
+                path.add(j)
+            failed = self.tried.get((t, dials[t], done), 0)
+            key = dials[t], targets[t]
+            for context in [memory["contexts"][memory["current"]]] + memory["contexts"]:
+                mask = context.own.get(key, 0)
+                if mask and not mask & (mask - 1) and not failed & mask:
+                    self.challenge = None
+                    return t, mask.bit_length() - 1
+        return action
+
     def _turn(self, stored):
         """Pick which borrowed rule this task follows."""
         relations = self.relations
@@ -402,13 +491,36 @@ class Persisting(Planning):
             relations.follow = live[stored["relations"].turns % len(live)]
         relations.cache = {}
 
+    def _refutes(self, memory, before, action, advanced):
+        """Does this outcome show the memory's own facts cannot be facts about this world? Pure
+        logic, so it never happens while the memory describes the world she is in:
+        - a choice that failed now works, and every target finished in between is one it has as
+          proven not to be needed;
+        - a memory still too young to be judged by its predictions has a choice it has seen work
+          contradicted (a law is not taken to change before the world has been learned)."""
+        if not advanced or self.frozen:
+            return False
+        i, choice = action
+        step, attrs = before[i], self.scene.targets[i]
+        if self._verified(memory) < MATURE:
+            shown = {c.own[step, attrs] for c in memory["contexts"] if (step, attrs) in c.own}
+            single = {m for m in shown if not m & (m - 1)}
+            if single and (1 << choice) not in single:
+                return True
+        if step:
+            return False
+        now = {pair_id(attrs, other) for j, other in enumerate(self.scene.targets)
+               if j != i and before[j] < TOP}
+        no = memory["relations"].no
+        return any(earlier - now <= no for earlier in self.failures.get((i, step, choice), []))
+
     def observe(self, before, action, advanced):
         self.missed |= not advanced
         for index in range(len(self.worlds)):
-            value, impossible = self._predicts(index, self._judge(index), self.scene, before,
-                                               action, advanced)
+            memory = self._judge(index)
+            value, impossible = self._predicts(index, memory, self.scene, before, action, advanced)
             self.fit[index] += value
-            self.broken[index] |= impossible
+            self.broken[index] |= impossible or self._refutes(memory, before, action, advanced)
         if self.searching:
             self.scratch_fit += self._predicts("scratch", self.searching["scratch"],
                                                self.scene, before, action, advanced)[0]
@@ -428,7 +540,7 @@ class Persisting(Planning):
         """Inside a task: act from the memory that predicts it best."""
         if len(self.worlds) == 1:
             return
-        if self.searching:
+        if self._unsure():
             wanted = self._preferred()
         else:
             here = self.acting
@@ -518,9 +630,12 @@ class Persisting(Planning):
             self._depart()
             self._settle(others[0][1], [task])
             return
-        if self.broken[home] or self.doubt <= -ALARM:
+        mixed = two_worlds(self._collect() if self.acting == home else self.worlds[home])
+        if mixed or self.broken[home] or self.doubt <= -ALARM:
             earlier_doubts, departed = self.doubtful, self.worlds[home]
-            if self.acting != home or self.broken[home]:
+            if mixed and self.confirmed is not None and not two_worlds(self.confirmed):
+                departed = fork(self.confirmed)
+            elif self.acting != home or self.broken[home]:
                 departed = fork(departed)
             self._depart()
             self.searching = dict(cum=[0.0] * len(self.worlds), tasks=[], scratch_cum=0.0,
@@ -553,7 +668,7 @@ class Persisting(Planning):
         for entry in self.history:
             entry[1] += value
         for index in range(len(self.history) - 1, -1, -1):
-            if self.history[index][1] >= CONFIRM:
+            if self.history[index][1] >= CONFIRM and vetted(self.history[index][0], self.confirmed):
                 self.confirmed = self.history[index][0]
                 del self.history[:index + 1]
                 break

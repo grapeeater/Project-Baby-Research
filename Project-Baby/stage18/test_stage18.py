@@ -68,5 +68,31 @@ class Stage18(unittest.TestCase):
         self.assertEqual(before, (stored(), learner.home, len(learner.worlds)))
 
 
+    def test_persistent_context_carries_only_which_world(self):
+        first, second = locked("alpha", 72001), locked("k1", 72001)
+        learner = Persisting("baby")
+        lifetime(learner, first, "alpha", 5, 40)
+        lifetime(learner, second, "k1", 5, 40, phase=1)
+
+        def stored():
+            return [(sorted(m["relations"].yes), sorted(m["relations"].no),
+                     sorted(m["locking"].yes), sorted(m["locking"].no),
+                     [dict(c.own) for c in m["contexts"]], dict(m["tests"]),
+                     {k: list(v) for k, v in m["record"].items()}) for m in learner.worlds]
+
+        def state():
+            return stored(), learner.home, len(learner.worlds), learner.identified
+
+        before, known = state(), None
+        for index in range(10):
+            scene = tasks.short(first, Random(f"carry/{index}"), set(), index)
+            mine = frozen(learner)
+            mine.identified = known
+            run_episode(mine, first, scene, False, 0)
+            known = mine.keep_context()
+        self.assertEqual(known, 0)                   # the questions are all from the first world
+        self.assertEqual(before, state())
+
+
 if __name__ == "__main__":
     unittest.main()
