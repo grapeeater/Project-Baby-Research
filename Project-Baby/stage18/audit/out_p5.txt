@@ -1,0 +1,4 @@
+8 lifetimes, actions after each visit's first 5 tasks: 19963
+  counted by the memory in use at the end of the task (as registered, owners as finally claimed): 96 (0.4809%)
+  counted action by action, from a memory another world owns: 112 (0.5610%)
+  actions taken from unfinished notes: 28 (0.1403%); from a memory no world claimed: 0

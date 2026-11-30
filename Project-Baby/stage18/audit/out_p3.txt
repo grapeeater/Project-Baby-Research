@@ -1,0 +1,32 @@
+persistent and strict D curves identical: her False new True truth True
+largest difference her persistent - strict: 0.100; mean -0.0003
+pooled curves at k = 15..30 (her / truth / new):
+  k 15: 0.8031 0.8260 0.7115
+  k 16: 0.8281 0.8448 0.7469
+  k 17: 0.8490 0.8729 0.7750
+  k 18: 0.8719 0.8927 0.8115
+  k 19: 0.8937 0.9156 0.8333
+  k 20: 0.9146 0.9313 0.8385
+  k 21: 0.9198 0.9385 0.8688
+  k 22: 0.9219 0.9385 0.8781
+  k 23: 0.9250 0.9406 0.8729
+  k 24: 0.9437 0.9604 0.8937
+  k 25: 0.9542 0.9656 0.9083
+  k 26: 0.9542 0.9656 0.9125
+  k 27: 0.9635 0.9708 0.9250
+  k 28: 0.9656 0.9729 0.9292
+  k 29: 0.9667 0.9729 0.9271
+  k 30: 0.9677 0.9729 0.9281
+set D=p5+p8: tasks to 90% her 24 truth 24 new 21 (31 = never) | mean over k her 0.596 truth 0.603 new 0.585 | at k=30 her 0.942 truth 0.950 new 0.954 | lifetimes where truth's mean is below new's: 5 of 12
+set D=p6+p5: tasks to 90% her 7 truth 7 new 18 (31 = never) | mean over k her 0.848 truth 0.848 new 0.677 | at k=30 her 1.000 truth 1.000 new 0.987 | lifetimes where truth's mean is below new's: 0 of 12
+set D=p7+p6: tasks to 90% her 27 truth 24 new 28 (31 = never) | mean over k her 0.524 truth 0.559 new 0.490 | at k=30 her 0.929 truth 0.942 new 0.900 | lifetimes where truth's mean is below new's: 2 of 12
+set D=p8+p7: tasks to 90% her 7 truth 6 new 31 (31 = never) | mean over k her 0.846 truth 0.855 new 0.610 | at k=30 her 1.000 truth 1.000 new 0.871 | lifetimes where truth's mean is below new's: 0 of 12
+leave one lifetime out, tasks to 90%: her [19, 20] truth [18, 19] new [24, 25]
+bootstrap of tasks to 90%: her 2.5-97.5% [17. 24.] truth [17. 21.] new [21. 31.]; new never reaches 90% in 0.042 of resamples
+mean share solved over D tasks 1-30: her gain over new +0.1165 [+0.0764, +0.1565], truth's +0.1297 [+0.0948, +0.1656], ratio 0.90 [0.75, 1.00]; ahead of new in 39, behind in 9; per set her [0.012, 0.176, 0.034, 0.244] truth [0.019, 0.176, 0.071, 0.253]
+share solved after 10 D tasks: her gain over new +0.1823 [+0.1188, +0.2490], truth's +0.2031 [+0.1396, +0.2708], ratio 0.90 [0.75, 1.01]; ahead of new in 35, behind in 8; per set her [0.075, 0.229, 0.067, 0.358] truth [0.083, 0.242, 0.133, 0.354]
+share solved after 20 D tasks: her gain over new +0.0760 [+0.0177, +0.1385], truth's +0.0927 [+0.0427, +0.1500], ratio 0.82 [0.37, 1.01]; ahead of new in 21, behind in 9; per set her [-0.062, 0.096, 0.062, 0.208] truth [-0.033, 0.096, 0.1, 0.208]
+leave one lifetime out: the '80% of truth' condition fails in 1 of 48
+this run (48 lifetimes, 4 D worlds): tasks to 90% her 20 truth 19 new 25; mean share over tasks 1-30 her 0.727 truth 0.740 new 0.610; share of resampled runs that pass, registered rule / paired rule: 24 lifetimes 0.18 / 0.89, 48 lifetimes 0.28 / 0.93
+development transfer-wide-1 (48 lifetimes, 48 world sets): tasks to 90% her 8 truth 8 new 14; mean share over tasks 1-30 her 0.882 truth 0.887 new 0.752; share of resampled runs that pass, registered rule / paired rule: 24 lifetimes 0.81 / 0.98, 48 lifetimes 0.99 / 1.00
+development transfer-wide-2 (48 lifetimes, 48 world sets): tasks to 90% her 8 truth 8 new 14; mean share over tasks 1-30 her 0.879 truth 0.887 new 0.752; share of resampled runs that pass, registered rule / paired rule: 24 lifetimes 0.62 / 0.99, 48 lifetimes 0.86 / 1.00

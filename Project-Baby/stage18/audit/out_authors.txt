@@ -1,0 +1,28 @@
+== agent-a2cf21df5fd482292: files ['p3', 'p4']; brief text found verbatim in the prompt: False; first 2026-11-30T02:03:42.600Z last 2026-11-30T02:43:15.131Z
+   tool calls 53; eligibility checks run 24; results showing overlap numbers 0
+   files and project modules named in calls: Bash command: stage18/sealed/p3.py; Bash command: stage18/sealed/p4.py; Edit: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p3.py; Edit: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p4.py; PowerShell command: stage18/sealed/p3.py; PowerShell command: stage18/sealed/p4.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage11/env.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p3.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p4.py
+   tracebacks naming project files: [[], []]
+   results (not its own Read/Write) that contain world-like code: 3
+      ('PowerShell', '{"command": "Get-Date; Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like \'*stage18.eligibility*\' } | S', ['p7'], 18790)
+      ('TaskStop', '{"task_id": "bwh8ftfh2"}', [], 1820)
+      ('TaskStop', '{"task_id": "bwh8ftfh2"}', [], 1820)
+   final reply: 'Waiting for the eligibility check to finish.'
+== agent-a73e44403997d5ec0: files ['p5', 'p6']; brief text found verbatim in the prompt: False; first 2026-11-30T02:03:42.612Z last 2026-11-30T02:15:08.405Z
+   tool calls 18; eligibility checks run 6; results showing overlap numbers 0
+   files and project modules named in calls: Bash command: stage18/sealed/p5.py; Bash command: stage18/sealed/p6.py; Read: C:/Users/jdman/AppData/Local/Temp/claude/c87daa9ceeaa6efa/e5987a5c-6f95-4ef8-90d5-071ae98b0efa/scratchpad/sweep.py; Read: C:/Users/jdman/AppData/Local/Temp/claude/c87daa9ceeaa6efa/e5987a5c-6f95-4ef8-90d5-071ae98b0efa/tasks/b3qlws49e.output; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage11/env.py; Write: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p5.py; Write: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p6.py
+   tracebacks naming project files: []
+   results (not its own Read/Write) that contain world-like code: 1
+      ('Bash', '{"command": "cd \\"C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby\\" && py -3.12 - <<\'EOF\'\\nimport re\\ndef body', [], 2284)
+   final reply: 'Waiting for the variant runs to finish.'
+== agent-ab8ce934ffb4f5e24: files ['p1', 'p2']; brief text found verbatim in the prompt: False; first 2026-11-30T02:03:42.586Z last 2026-11-30T02:29:43.701Z
+   tool calls 34; eligibility checks run 4; results showing overlap numbers 0
+   files and project modules named in calls: Bash command: stage18/sealed/p1.py; Bash command: stage18/sealed/p2.py; Read: C:/Users/jdman/AppData/Local/Temp/claude/c87daa9ceeaa6efa/e5987a5c-6f95-4ef8-90d5-071ae98b0efa/tasks/b648e1ry0.output; Read: C:/Users/jdman/AppData/Local/Temp/claude/c87daa9ceeaa6efa/e5987a5c-6f95-4ef8-90d5-071ae98b0efa/tasks/b7lp9pchf.output; Read: C:/Users/jdman/AppData/Local/Temp/claude/c87daa9ceeaa6efa/e5987a5c-6f95-4ef8-90d5-071ae98b0efa/tasks/bb09r9z01.output; Read: C:/Users/jdman/AppData/Local/Temp/claude/c87daa9ceeaa6efa/e5987a5c-6f95-4ef8-90d5-071ae98b0efa/tasks/bdhufzryz.output; Read: C:/Users/jdman/AppData/Local/Temp/claude/c87daa9ceeaa6efa/e5987a5c-6f95-4ef8-90d5-071ae98b0efa/tasks/bvlc12jdy.output; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage11/env.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p1.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p2.py; Write: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p1.py; Write: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p2.py
+   tracebacks naming project files: []
+   results (not its own Read/Write) that contain world-like code: 0
+   final reply: 'Waiting on the broader batch.'
+== agent-ac27d7dbe4767f78f: files ['p7', 'p8']; brief text found verbatim in the prompt: False; first 2026-11-30T02:03:42.627Z last 2026-11-30T02:44:17.477Z
+   tool calls 49; eligibility checks run 22; results showing overlap numbers 0
+   files and project modules named in calls: Bash command: stage18/sealed/; Bash command: stage18/sealed/p7.py; Bash command: stage18/sealed/p8.py; Edit: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p7.py; Edit: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p8.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage11/env.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p7.py; Read: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p8.py; Write: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p7.py; Write: C:/Users/jdman/Documents/DaveLM-Research-Lab/Project-Baby/stage18/sealed/p8.py
+   tracebacks naming project files: [['stage17\\env.py', 'stage17\\tasks.py', 'stage18\\eligibility.py']]
+   results (not its own Read/Write) that contain world-like code: 0
+   no final text

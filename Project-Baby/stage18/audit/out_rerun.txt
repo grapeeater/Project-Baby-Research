@@ -1,0 +1,4 @@
+lifetimes 48 {'diff': 0, 'diff_wiped_curve': 0, 'diff_truth_curve': 0, 'mutated': 0, 'kept_registered_max': 0, 'wrong_actions': 400, 'actions': 119682, 'wrong_saved': 400, 'actions_saved': 119682}
+kept memory against its owning world at each visit's end, summed: [0, 0, 0, 0, 0]
+working notes with false facts at each visit's end, summed: [0, 0, 0, 0, 0]
+largest in working notes: 39

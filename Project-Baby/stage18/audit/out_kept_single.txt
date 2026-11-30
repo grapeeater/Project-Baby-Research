@@ -1,0 +1,2 @@
+inside one Stage XVII world, Persisting against Planning: 14 lifetimes of 150 tasks
+  with a different learning action: 0; with different stored facts: 0; different frozen answers: 0 of 840; with more than one memory: 0

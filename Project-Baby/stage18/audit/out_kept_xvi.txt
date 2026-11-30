@@ -1,0 +1,9 @@
+Stage XVIb lifetimes rerun with the Stage XVIII learner: 112 (every 3th of 336)
+  Stage XVI learner, saved rows, same lifetimes: {'lifetimes': 112, 'A1_first30': 0.8486, 'A2_to_90': 15, 'A3_late': 0.9981, 'A4_return': 0.9256, 'A5_unaffected': 1.0, 'stable_before': 0.9952}
+  Stage XVIII learner:                          {'lifetimes': 112, 'A1_first30': 0.8615, 'A2_to_90': 14, 'A3_late': 0.9981, 'A4_return': 0.9226, 'A5_unaffected': 1.0, 'stable_before': 0.9952}
+  lifetimes identical episode for episode: 91; false stored facts: 0
+  lifetimes ending with more than one memory: 20 (change 11, alternate 9); searches opened 138, false alarms 105
+  change, one memory: 45 lifetimes, affected first 30 0.874, late 0.998
+  change, more than one memory: 11 lifetimes, affected first 30 0.822, late 1.000
+  alternate, one memory: 47 lifetimes, affected first 30 0.995, late 0.978
+  alternate, more than one memory: 9 lifetimes, affected first 30 1.000, late 0.990

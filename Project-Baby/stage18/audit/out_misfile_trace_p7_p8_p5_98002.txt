@@ -1,0 +1,289 @@
+t   0 world A task  0 ok  acted 0 home 0     memories 1 events [] | m0:0/0/0
+t   1 world A task  1 bad acted 0 home 0     memories 1 events [] | m0:0/0/0
+t   2 world A task  2 ok  acted 0 home 0     memories 1 events [] | m0:0/0/0
+t   3 world A task  3 bad acted 0 home 0     memories 1 events [] | m0:0/0/0
+t   4 world A task  4 bad acted 0 home 0     memories 1 events [] | m0:0/0/0
+t   5 world A task  5 bad acted 0 home 0     memories 1 events [] | m0:0/0/0
+t   6 world A task  6 bad acted 0 home 0     memories 1 events [] | m0:0/27/26
+t   7 world A task  7 bad acted 0 home 0     memories 1 events [] | m0:0/27/26
+t   8 world A task  8 ok  acted 0 home 0     memories 1 events [] | m0:0/33/36
+t   9 world A task  9 ok  acted 0 home 0     memories 1 events [] | m0:0/39/39
+t  10 world A task 10 ok  acted 0 home 0     memories 1 events [] | m0:0/46/46
+t  11 world A task 11 ok  acted 0 home 0     memories 1 events [] | m0:0/50/50
+t  12 world B task  0 bad acted 0 searching  memories 1 events ['search'] | m0:0/50/50
+t  13 world B task  1 bad acted 0 searching  memories 1 events [] | m0:0/50/50
+t  14 world B task  2 bad acted 0 home 1     memories 2 events ['new'] | m0:0/50/50
+t  15 world B task  3 bad acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:25/0/24
+t  16 world B task  4 ok  acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:25/0/24
+t  17 world B task  5 bad acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:30/0/28
+t  18 world B task  6 bad acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:33/0/31
+t  19 world B task  7 ok  acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:34/0/34
+t  20 world B task  8 ok  acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:34/0/34
+t  21 world B task  9 bad acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:34/0/34
+t  22 world B task 10 bad acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:37/0/40
+t  23 world B task 11 ok  acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  24 world C task  0 bad acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  25 world C task  1 bad acted 1 home 1     memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  26 world C task  2 bad acted 0 home 0     memories 2 events ['settle'] | m0:0/50/50 m1:48/0/52
+t  27 world C task  3 bad acted 0 home 0     memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  28 world C task  4 bad acted 0 searching  memories 2 events ['search'] | m0:0/50/50 m1:48/0/52
+t  29 world C task  5 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  30 world C task  6 ok  acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  31 world C task  7 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  32 world C task  8 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  33 world C task  9 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  34 world C task 10 ok  acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  35 world C task 11 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  36 world A task  0 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  37 world A task  1 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  38 world A task  2 bad acted 0 searching  memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  39 world A task  3 bad acted 0 home 0     memories 2 events ['false alarm', 'settle'] | m0:0/50/50 m1:48/0/52
+t  40 world A task  4 bad acted 0 home 0     memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  41 world A task  5 bad acted 0 home 0     memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  42 world A task  6 ok  acted 0 home 0     memories 2 events [] | m0:0/50/50 m1:48/0/52
+t  43 world A task  7 ok  acted 0 home 0     memories 2 events [] | m0:30/120/79 m1:48/0/52
+t  44 world A task  8 ok  acted 0 home 0     memories 2 events [] | m0:30/118/77 m1:48/0/52
+t  45 world A task  9 ok  acted 0 home 0     memories 2 events [] | m0:30/118/77 m1:48/0/52
+t  46 world A task 10 ok  acted 0 home 0     memories 2 events [] | m0:30/118/77 m1:48/0/52
+t  47 world A task 11 bad acted 0 home 0     memories 2 events [] | m0:30/127/84 m1:48/0/52
+t  48 world B task  0 bad acted 1 home 0     memories 2 events [] | m0:30/127/84 m1:48/0/52
+t  49 world B task  1 bad acted 1 home 1     memories 2 events ['settle'] | m0:30/127/84 m1:48/0/52
+t  50 world B task  2 bad acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:48/0/52
+t  51 world B task  3 bad acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:53/0/56
+t  52 world B task  4 ok  acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:53/0/56
+t  53 world B task  5 ok  acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:65/0/69
+t  54 world B task  6 ok  acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:65/0/69
+t  55 world B task  7 ok  acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:65/0/69
+t  56 world B task  8 bad acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:67/0/73
+t  57 world B task  9 ok  acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:71/0/78
+t  58 world B task 10 ok  acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:82/0/85
+t  59 world B task 11 ok  acted 1 home 1     memories 2 events [] | m0:30/127/84 m1:83/0/92
+t  60 world C task  0 bad acted 0 home 0     memories 2 events ['settle'] | m0:30/127/84 m1:83/0/92
+t  61 world C task  1 bad acted 0 home 0     memories 2 events [] | m0:30/127/84 m1:83/0/92
+t  62 world C task  2 bad acted 0 home 2     memories 3 events ['search', 'new'] | m0:30/127/84 m1:83/0/92
+t  63 world C task  3 bad acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:15/12/0
+t  64 world C task  4 bad acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:15/12/0
+t  65 world C task  5 bad acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:19/18/0
+t  66 world C task  6 ok  acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:28/22/0
+t  67 world C task  7 ok  acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:33/28/0
+t  68 world C task  8 ok  acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:33/28/0
+t  69 world C task  9 ok  acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:33/28/0
+t  70 world C task 10 bad acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:36/33/0
+t  71 world C task 11 ok  acted 2 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:38/35/0
+t  72 world A task  0 bad acted 0 home 2     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:38/35/0
+t  73 world A task  1 bad acted 0 searching  memories 3 events ['search'] | m0:30/127/84 m1:83/0/92 m2:38/35/0
+t  74 world A task  2 bad acted 0 home 0     memories 3 events ['settle'] | m0:30/127/84 m1:83/0/92 m2:38/35/0
+t  75 world A task  3 bad acted 0 home 0     memories 3 events [] | m0:30/127/84 m1:83/0/92 m2:38/35/0
+t  76 world A task  4 ok  acted 0 home 0     memories 3 events [] | m0:30/146/99 m1:83/0/92 m2:38/35/0
+t  77 world A task  5 ok  acted 0 home 0     memories 3 events [] | m0:30/146/99 m1:83/0/92 m2:38/35/0
+t  78 world A task  6 ok  acted 0 home 0     memories 3 events [] | m0:30/156/107 m1:83/0/92 m2:38/35/0
+t  79 world A task  7 bad acted 0 home 0     memories 3 events [] | m0:30/156/105 m1:83/0/92 m2:38/35/0
+t  80 world A task  8 ok  acted 0 home 0     memories 3 events [] | m0:30/157/107 m1:83/0/92 m2:38/35/0
+t  81 world A task  9 ok  acted 0 home 0     memories 3 events [] | m0:30/157/107 m1:83/0/92 m2:38/35/0
+t  82 world A task 10 bad acted 0 home 0     memories 3 events [] | m0:30/163/112 m1:83/0/92 m2:38/35/0
+t  83 world A task 11 bad acted 0 home 0     memories 3 events [] | m0:30/163/111 m1:83/0/92 m2:38/35/0
+t  84 world B task  0 bad acted 1 home 0     memories 3 events [] | m0:30/163/111 m1:83/0/92 m2:38/35/0
+t  85 world B task  1 bad acted 1 home 1     memories 3 events ['settle'] | m0:30/163/111 m1:83/0/92 m2:38/35/0
+t  86 world B task  2 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:83/0/92 m2:38/35/0
+t  87 world B task  3 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:88/0/93 m2:38/35/0
+t  88 world B task  4 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:94/0/98 m2:38/35/0
+t  89 world B task  5 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:94/0/98 m2:38/35/0
+t  90 world B task  6 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:97/0/102 m2:38/35/0
+t  91 world B task  7 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:103/0/110 m2:38/35/0
+t  92 world B task  8 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:103/0/110 m2:38/35/0
+t  93 world B task  9 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:103/0/110 m2:38/35/0
+t  94 world B task 10 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:107/0/113 m2:38/35/0
+t  95 world B task 11 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:38/35/0
+t  96 world C task  0 bad acted 2 home 2     memories 3 events ['settle'] | m0:30/163/111 m1:108/0/114 m2:38/35/0
+t  97 world C task  1 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:38/35/0
+t  98 world C task  2 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:41/40/0
+t  99 world C task  3 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:46/43/0
+t 100 world C task  4 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:47/45/0
+t 101 world C task  5 bad acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:47/45/0
+t 102 world C task  6 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:54/51/0
+t 103 world C task  7 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:58/57/0
+t 104 world C task  8 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:61/62/0
+t 105 world C task  9 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:61/62/0
+t 106 world C task 10 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:65/65/0
+t 107 world C task 11 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 108 world A task  0 bad acted 0 home 2     memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 109 world A task  1 bad acted 0 searching  memories 3 events ['search'] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 110 world A task  2 bad acted 2 searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 111 world A task  3 ok  acted 0 searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 112 world A task  4 bad acted None searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 113 world A task  5 bad acted 0 searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 114 world A task  6 bad acted 0 searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 115 world A task  7 bad acted 0 searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 116 world A task  8 bad acted 0 searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 117 world A task  9 ok  acted None searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 118 world A task 10 ok  acted 0 searching  memories 3 events [] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 119 world A task 11 ok  acted 0 home 0     memories 3 events ['settle'] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 120 world B task  0 ok  acted 1 home 1     memories 3 events ['settle'] | m0:30/163/111 m1:108/0/114 m2:76/76/0
+t 121 world B task  1 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:112/0/118 m2:76/76/0
+t 122 world B task  2 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:112/0/118 m2:76/76/0
+t 123 world B task  3 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:116/0/123 m2:76/76/0
+t 124 world B task  4 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:116/0/123 m2:76/76/0
+t 125 world B task  5 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:119/0/126 m2:76/76/0
+t 126 world B task  6 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:120/0/128 m2:76/76/0
+t 127 world B task  7 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:124/0/136 m2:76/76/0
+t 128 world B task  8 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:127/0/136 m2:76/76/0
+t 129 world B task  9 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:127/0/136 m2:76/76/0
+t 130 world B task 10 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:76/76/0
+t 131 world B task 11 ok  acted 1 home 1     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:76/76/0
+t 132 world C task  0 ok  acted 2 home 1     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:76/76/0
+t 133 world C task  1 ok  acted 2 home 2     memories 3 events ['settle'] | m0:30/163/111 m1:128/0/142 m2:76/76/0
+t 134 world C task  2 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:76/76/0
+t 135 world C task  3 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:80/80/0
+t 136 world C task  4 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:82/82/0
+t 137 world C task  5 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:82/82/0
+t 138 world C task  6 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:84/85/0
+t 139 world C task  7 ok  acted 0 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:90/89/0
+t 140 world C task  8 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:90/96/0
+t 141 world C task  9 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:90/96/0
+t 142 world C task 10 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:92/98/0
+t 143 world C task 11 ok  acted 2 home 2     memories 3 events [] | m0:30/163/111 m1:128/0/142 m2:95/100/0
+t 144 world A task  0 bad acted 0 searching  memories 3 events ['search'] | m0:30/163/111 m1:128/0/142 m2:95/100/0
+t 145 world A task  1 bad acted 0 home 0     memories 3 events ['settle'] | m0:30/163/111 m1:128/0/142 m2:95/100/0
+t 146 world A task  2 bad acted 0 home 0     memories 3 events [] | m0:30/171/117 m1:128/0/142 m2:95/100/0
+t 147 world A task  3 ok  acted 0 home 0     memories 3 events [] | m0:30/171/117 m1:128/0/142 m2:95/100/0
+t 148 world A task  4 bad acted 0 home 0     memories 3 events [] | m0:30/171/117 m1:128/0/142 m2:95/100/0
+t 149 world A task  5 bad acted 0 home 0     memories 3 events [] | m0:30/175/122 m1:128/0/142 m2:95/100/0
+t 150 world A task  6 ok  acted 2 home 0     memories 3 events [] | m0:30/175/122 m1:128/0/142 m2:95/100/0
+t 151 world A task  7 bad acted 0 home 0     memories 3 events [] | m0:30/187/134 m1:128/0/142 m2:95/100/0
+t 152 world A task  8 ok  acted 0 home 0     memories 3 events [] | m0:30/187/134 m1:128/0/142 m2:95/100/0
+t 153 world A task  9 ok  acted 0 home 0     memories 3 events [] | m0:30/197/139 m1:128/0/142 m2:95/100/0
+t 154 world A task 10 ok  acted 0 home 0     memories 3 events [] | m0:30/200/143 m1:128/0/142 m2:95/100/0
+t 155 world A task 11 bad acted 1 home 0     memories 3 events [] | m0:30/200/143 m1:128/0/142 m2:95/100/0
+t 156 world B task  0 bad acted 1 home 1     memories 3 events ['settle'] | m0:30/200/143 m1:128/0/142 m2:95/100/0
+t 157 world B task  1 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:128/0/142 m2:95/100/0
+t 158 world B task  2 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:130/0/145 m2:95/100/0
+t 159 world B task  3 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:138/0/151 m2:95/100/0
+t 160 world B task  4 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:140/0/154 m2:95/100/0
+t 161 world B task  5 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:140/0/154 m2:95/100/0
+t 162 world B task  6 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:144/0/161 m2:95/100/0
+t 163 world B task  7 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:144/0/161 m2:95/100/0
+t 164 world B task  8 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:144/0/161 m2:95/100/0
+t 165 world B task  9 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:147/0/162 m2:95/100/0
+t 166 world B task 10 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:147/0/163 m2:95/100/0
+t 167 world B task 11 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:95/100/0
+t 168 world C task  0 ok  acted 1 home 1     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:95/100/0
+t 169 world C task  1 ok  acted 2 home 2     memories 3 events ['settle'] | m0:30/200/143 m1:150/0/168 m2:95/100/0
+t 170 world C task  2 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:95/100/0
+t 171 world C task  3 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:96/101/0
+t 172 world C task  4 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:98/102/0
+t 173 world C task  5 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:98/102/0
+t 174 world C task  6 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:99/107/0
+t 175 world C task  7 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:99/107/0
+t 176 world C task  8 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:101/109/0
+t 177 world C task  9 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:102/110/0
+t 178 world C task 10 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:102/110/0
+t 179 world C task 11 ok  acted 2 home 2     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:108/113/0
+t 180 world A task  0 ok  acted 0 searching  memories 3 events ['search'] | m0:30/200/143 m1:150/0/168 m2:108/113/0
+t 181 world A task  1 bad acted 0 searching  memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:108/113/0
+t 182 world A task  2 bad acted 0 home 0     memories 3 events ['settle'] | m0:30/200/143 m1:150/0/168 m2:108/113/0
+t 183 world A task  3 bad acted 0 home 0     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:108/113/0
+t 184 world A task  4 bad acted 0 home 0     memories 3 events [] | m0:30/200/143 m1:150/0/168 m2:108/113/0
+t 185 world A task  5 bad acted 0 home 0     memories 3 events [] | m0:30/205/149 m1:150/0/168 m2:108/113/0
+t 186 world A task  6 ok  acted 0 home 0     memories 3 events [] | m0:30/214/158 m1:150/0/168 m2:108/113/0
+t 187 world A task  7 bad acted 0 home 0     memories 3 events [] | m0:30/214/158 m1:150/0/168 m2:108/113/0
+t 188 world A task  8 bad acted 0 home 0     memories 3 events [] | m0:30/214/158 m1:150/0/168 m2:108/113/0
+t 189 world A task  9 ok  acted 0 home 0     memories 3 events [] | m0:30/218/163 m1:150/0/168 m2:108/113/0
+t 190 world A task 10 bad acted 0 home 0     memories 3 events [] | m0:30/222/165 m1:150/0/168 m2:108/113/0
+t 191 world A task 11 bad acted 0 home 0     memories 3 events [] | m0:30/221/165 m1:150/0/168 m2:108/113/0
+t 192 world B task  0 ok  acted 1 home 0     memories 3 events [] | m0:30/221/165 m1:150/0/168 m2:108/113/0
+t 193 world B task  1 ok  acted 1 home 1     memories 3 events ['settle'] | m0:30/221/165 m1:150/0/168 m2:108/113/0
+t 194 world B task  2 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:150/0/168 m2:108/113/0
+t 195 world B task  3 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:151/0/169 m2:108/113/0
+t 196 world B task  4 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:155/0/177 m2:108/113/0
+t 197 world B task  5 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:155/0/177 m2:108/113/0
+t 198 world B task  6 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:159/0/179 m2:108/113/0
+t 199 world B task  7 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:164/0/184 m2:108/113/0
+t 200 world B task  8 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:164/0/184 m2:108/113/0
+t 201 world B task  9 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:164/0/187 m2:108/113/0
+t 202 world B task 10 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:164/0/187 m2:108/113/0
+t 203 world B task 11 ok  acted 1 home 1     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:108/113/0
+t 204 world C task  0 ok  acted 2 home 1     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:108/113/0
+t 205 world C task  1 ok  acted 2 home 2     memories 3 events ['settle'] | m0:30/221/165 m1:165/0/188 m2:108/113/0
+t 206 world C task  2 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:108/113/0
+t 207 world C task  3 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:112/118/0
+t 208 world C task  4 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:112/118/0
+t 209 world C task  5 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:116/120/0
+t 210 world C task  6 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:116/120/0
+t 211 world C task  7 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:117/121/0
+t 212 world C task  8 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:117/121/0
+t 213 world C task  9 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:118/122/0
+t 214 world C task 10 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:119/123/0
+t 215 world C task 11 ok  acted 2 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:119/123/0
+t 216 world A task  0 ok  acted 0 home 2     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:119/123/0
+t 217 world A task  1 bad acted 0 home 0     memories 3 events ['settle'] | m0:30/221/165 m1:165/0/188 m2:119/123/0
+t 218 world A task  2 bad acted 0 home 0     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:119/123/0
+t 219 world A task  3 ok  acted 0 home 0     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:119/123/0
+t 220 world A task  4 bad acted 0 home 0     memories 3 events [] | m0:30/221/165 m1:165/0/188 m2:119/123/0
+t 221 world A task  5 ok  acted 0 home 0     memories 3 events [] | m0:30/228/174 m1:165/0/188 m2:119/123/0
+t 222 world A task  6 ok  acted 0 home 0     memories 3 events [] | m0:30/230/177 m1:165/0/188 m2:119/123/0
+t 223 world A task  7 ok  acted 0 home 0     memories 3 events [] | m0:30/230/177 m1:165/0/188 m2:119/123/0
+t 224 world A task  8 bad acted 0 home 0     memories 3 events [] | m0:30/232/179 m1:165/0/188 m2:119/123/0
+t 225 world A task  9 ok  acted 0 home 0     memories 3 events [] | m0:30/233/180 m1:165/0/188 m2:119/123/0
+t 226 world A task 10 ok  acted 0 home 0     memories 3 events [] | m0:30/233/180 m1:165/0/188 m2:119/123/0
+t 227 world A task 11 bad acted 0 home 0     memories 3 events [] | m0:30/239/182 m1:165/0/188 m2:119/123/0
+t 228 world B task  0 ok  acted 1 home 1     memories 3 events ['settle'] | m0:30/239/182 m1:165/0/188 m2:119/123/0
+t 229 world B task  1 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:165/0/188 m2:119/123/0
+t 230 world B task  2 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:166/0/192 m2:119/123/0
+t 231 world B task  3 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:166/0/193 m2:119/123/0
+t 232 world B task  4 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:166/0/193 m2:119/123/0
+t 233 world B task  5 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:166/0/193 m2:119/123/0
+t 234 world B task  6 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:168/0/196 m2:119/123/0
+t 235 world B task  7 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:169/0/198 m2:119/123/0
+t 236 world B task  8 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:169/0/198 m2:119/123/0
+t 237 world B task  9 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:171/0/202 m2:119/123/0
+t 238 world B task 10 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:171/0/202 m2:119/123/0
+t 239 world B task 11 ok  acted 1 home 1     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:119/123/0
+t 240 world C task  0 ok  acted 2 home 1     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:119/123/0
+t 241 world C task  1 ok  acted 2 home 2     memories 3 events ['settle'] | m0:30/239/182 m1:172/0/202 m2:119/123/0
+t 242 world C task  2 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:119/123/0
+t 243 world C task  3 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:119/123/0
+t 244 world C task  4 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:121/126/0
+t 245 world C task  5 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:123/127/0
+t 246 world C task  6 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:123/127/0
+t 247 world C task  7 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:125/130/0
+t 248 world C task  8 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:126/131/0
+t 249 world C task  9 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 250 world C task 10 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 251 world C task 11 ok  acted 2 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 252 world A task  0 ok  acted 1 home 2     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 253 world A task  1 bad acted 0 home 0     memories 3 events ['settle'] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 254 world A task  2 bad acted 0 home 0     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 255 world A task  3 bad acted 2 home 0     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 256 world A task  4 bad acted 0 home 0     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 257 world A task  5 ok  acted 0 home 0     memories 3 events [] | m0:30/239/182 m1:172/0/202 m2:131/136/0
+t 258 world A task  6 ok  acted 0 home 0     memories 3 events [] | m0:30/247/186 m1:172/0/202 m2:131/136/0
+t 259 world A task  7 ok  acted 0 home 0     memories 3 events [] | m0:30/253/188 m1:172/0/202 m2:131/136/0
+t 260 world A task  8 ok  acted 0 home 0     memories 3 events [] | m0:30/252/188 m1:172/0/202 m2:131/136/0
+t 261 world A task  9 bad acted 0 home 0     memories 3 events [] | m0:30/252/189 m1:172/0/202 m2:131/136/0
+t 262 world A task 10 bad acted 0 home 0     memories 3 events [] | m0:30/252/189 m1:172/0/202 m2:131/136/0
+t 263 world A task 11 bad acted 0 home 0     memories 3 events [] | m0:30/253/196 m1:172/0/202 m2:131/136/0
+t 264 world B task  0 ok  acted 1 home 1     memories 3 events ['settle'] | m0:30/253/196 m1:172/0/202 m2:131/136/0
+t 265 world B task  1 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:172/0/202 m2:131/136/0
+t 266 world B task  2 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:176/0/206 m2:131/136/0
+t 267 world B task  3 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:176/0/206 m2:131/136/0
+t 268 world B task  4 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:178/0/207 m2:131/136/0
+t 269 world B task  5 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:178/0/208 m2:131/136/0
+t 270 world B task  6 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:178/0/209 m2:131/136/0
+t 271 world B task  7 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:178/0/209 m2:131/136/0
+t 272 world B task  8 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:178/0/211 m2:131/136/0
+t 273 world B task  9 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:178/0/211 m2:131/136/0
+t 274 world B task 10 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:131/136/0
+t 275 world B task 11 ok  acted 1 home 1     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:131/136/0
+t 276 world C task  0 ok  acted 2 home 2     memories 3 events ['settle'] | m0:30/253/196 m1:181/0/213 m2:131/136/0
+t 277 world C task  1 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:131/136/0
+t 278 world C task  2 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:131/136/0
+t 279 world C task  3 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:133/139/0
+t 280 world C task  4 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:136/143/0
+t 281 world C task  5 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:136/143/0
+t 282 world C task  6 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:138/145/0
+t 283 world C task  7 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:138/145/0
+t 284 world C task  8 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:138/145/0
+t 285 world C task  9 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:141/149/0
+t 286 world C task 10 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:141/150/0
+t 287 world C task 11 ok  acted 2 home 2     memories 3 events [] | m0:30/253/196 m1:181/0/213 m2:141/150/0
+{"task": [["p7", "p8", "p5", "p6"], 98002, 12], "adopted_across_switch": 0, "kept_mixed_tasks": 245, "p6_would_see": 245, "first_bad": 43, "born": [[0, 0, null], [14, 1, [12, 1]], [62, 2, [62, 2]]], "memories": 3, "final": [[[5, 3, 22], [82, 34, 137], [50, 41, 105]], [[52, 43, 86], [0, 0, 0], [87, 48, 78]], [[41, 30, 72], [50, 33, 70], [0, 0, 0]]], "ends_mixed": 1, "ends_false_against_birth_world": 1, "events": {"settle": 22, "false alarm": 1, "new": 2, "search": 7}}

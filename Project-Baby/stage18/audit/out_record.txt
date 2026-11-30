@@ -1,0 +1,14 @@
+P1 and P4: lifetimes where the examination after B and C and the one on return are action for action identical: 48 of 48
+strict reading on return: failed questions by position 1-20, of 48 lifetimes: [4, 2, 1, 4, 2, 4, 1, 2, 2, 1, 2, 0, 3, 4, 4, 1, 3, 1, 5, 0] (total 46)
+persistent reading on return: failed questions by position: [4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 4)
+first tasks back in A, share solved in time, by task 1-10: 0.792 0.979 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+visit 0: first 10 tasks 0.383, tasks 11-30 0.881, last 30 1.000; wrong-world actions 0 of 24508; tasks with false working notes 0, of which after task 10: 0; memories at end [1]
+visit 1: first 10 tasks 0.369, tasks 11-30 0.881, last 30 1.000; wrong-world actions 100 of 24563; tasks with false working notes 91, of which after task 10: 0; memories at end [2]
+visit 2: first 10 tasks 0.321, tasks 11-30 0.874, last 30 1.000; wrong-world actions 112 of 25158; tasks with false working notes 93, of which after task 10: 0; memories at end [3]
+visit 3: first 10 tasks 0.977, tasks 11-30 1.000, last 30 1.000; wrong-world actions 0 of 21958; tasks with false working notes 10, of which after task 10: 0; memories at end [3]
+visit 4: first 10 tasks 0.427, tasks 11-30 0.918, last 30 1.000; wrong-world actions 188 of 23495; tasks with false working notes 136, of which after task 10: 5; memories at end [4, 5]
+D learning tasks (sampled lifetimes) whose needed set is also a D question: 0 of 360
+stress plain: 8 lifetimes, ended with false kept facts 0, memories [4, 4, 4, 4, 4, 4, 4, 4]
+stress short: 8 lifetimes, ended with false kept facts 2, memories [3, 3, 3, 3, 3, 3, 3, 4]
+stress flicker: 8 lifetimes, ended with false kept facts 0, memories [2, 2, 2, 2, 2, 2, 2, 2]
+stress twin: 8 lifetimes, ended with false kept facts 7, memories [2, 2, 2, 2, 2, 2, 3, 4]

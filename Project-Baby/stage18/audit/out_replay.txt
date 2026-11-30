@@ -1,0 +1,11 @@
+learner-free replay on audit physics: 92160 learning tasks, 255360 questions, 0 disagreements, 0 invalid
+false facts in memories at the end of lifetimes, by arm (no single world accounts for them): {'new': 0, 'previous': 27415, 'wiped': 0}
+new: n 48 | left A 1.0000 | on return 0.9958 strict 0.9521 | after B,C 0.9958 strict 0.9521 | first 10 back 0.9771 first task back 0.7917 | late per visit 1.000 1.000 1.000 1.000 1.000
+previous: n 48 | left A 1.0000 | on return 0.0000 strict 0.0000 | after B,C 0.0000 strict 0.0000 | first 10 back 0.3500 first task back 0.2292 | late per visit 1.000 0.401 0.393 0.428 0.434
+wiped: n 48 | left A 1.0000 | on return 0.0000 strict 0.0000 | after B,C 0.0000 strict 0.0000 | first 10 back 0.3854 first task back 0.1250 | late per visit 1.000 1.000 1.000 1.000 1.000
+P3 persistent: tasks to 90% her 20 truth 19 new learner 25 | her saving lower bound 0.0000 truth's 0.0952 | share of resamples with her saving <= 0: 0.0479 | passes as registered: False
+   lower bound under 20 other generator seeds: min 0.0000 max 0.0000, above zero in 0
+P3 strict: tasks to 90% her 20 truth 19 new learner 25 | her saving lower bound 0.0000 truth's 0.0952 | share of resamples with her saving <= 0: 0.0479 | passes as registered: False
+   lower bound under 20 other generator seeds: min 0.0000 max 0.0000, above zero in 0
+saved summary: {"tasks": 20, "tasks_truth": 19, "tasks_new_learner": 25, "saved_low": 0.0, "truth_saved_low": 0.09523809523809523} | new {"left_a": 1.0, "back_in_a": 0.9958333333333332, "a_after_b_c": 0.9958333333333332, "return_first_10": 0.9770833333333333}
+D questions per lifetime: [20]
