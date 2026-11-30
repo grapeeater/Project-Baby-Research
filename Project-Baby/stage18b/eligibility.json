@@ -1,0 +1,203 @@
+{
+ "worlds": {
+  "q1": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "490c40bff7460a72396df786dce0bc299e4219220e94c820512a5022a75a552f",
+   "closest_fresh_overlap": 0.0
+  },
+  "q2": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": false,
+   "new": true,
+   "eligible": false,
+   "sha256": "c190f7886ca6f864d901e70e8ab5384011665cae78fd862f36185b8e15a76622"
+  },
+  "q3": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "340f40e3524c462971ff3d1dc926278d4c931e6db7f6cf0a119992519ffd11ac",
+   "closest_fresh_overlap": 0.24
+  },
+  "q4": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": false,
+   "traps": false,
+   "new": true,
+   "eligible": false,
+   "sha256": "ce351475c3328e31f273be41c8358a7efa6859064b62d0c48d05cc25d9af77e0"
+  },
+  "q5": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "06df217978e9d29956b6414c4dfaaea6dfa24990ebaf44c91b1a5047a3b10207",
+   "closest_fresh_overlap": 0.38
+  },
+  "q6": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": false,
+   "sha256": "d6a5098dd1eeffe30bd58ee4238edd226ca1924e88e4ba1e4256be126d108ab7",
+   "closest_fresh_overlap": 1.0
+  },
+  "q7": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "c91a5be0e47a58ae2893449a16b6dd9fa3e95f31a58c6b043047901c7d91f191",
+   "closest_fresh_overlap": 0.62
+  },
+  "q8": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "7cb30475bf40a04faa750a9c18592a5a3f5d32699d01aeb139d9207359e57d81",
+   "closest_fresh_overlap": 0.51
+  },
+  "q9": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "c6d014f2c29cf36cd4f220c6cedeea895ccbdc4a31b211187fb7b89fc846a40e",
+   "closest_fresh_overlap": 0.59
+  },
+  "q10": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "219c85fffeab7e76cc9ef84adfcef925d0140d8846c65d5bf4637e61271f32b7",
+   "closest_fresh_overlap": 0.24
+  },
+  "q11": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "89ab9df24d6b7dd59d3234ae18d2c03af8c1bb308583bc122b4beab9fdfe585f",
+   "closest_fresh_overlap": 0.54
+  },
+  "q12": {
+   "interface": true,
+   "prerequisite": true,
+   "choices": true,
+   "locks": true,
+   "long_chains": true,
+   "traps": true,
+   "new": true,
+   "eligible": true,
+   "sha256": "37881b5702d89f318cd04915336f6d424026ccf3f5d4b0b4f9553d0585c9ee22",
+   "closest_fresh_overlap": 0.41
+  }
+ },
+ "sets": [
+  [
+   "q1",
+   "q3",
+   "q5",
+   "q7"
+  ],
+  [
+   "q3",
+   "q5",
+   "q7",
+   "q8"
+  ],
+  [
+   "q5",
+   "q7",
+   "q8",
+   "q9"
+  ],
+  [
+   "q7",
+   "q8",
+   "q9",
+   "q10"
+  ],
+  [
+   "q8",
+   "q9",
+   "q10",
+   "q11"
+  ],
+  [
+   "q9",
+   "q10",
+   "q11",
+   "q12"
+  ],
+  [
+   "q10",
+   "q11",
+   "q12",
+   "q1"
+  ],
+  [
+   "q11",
+   "q12",
+   "q1",
+   "q3"
+  ],
+  [
+   "q12",
+   "q1",
+   "q3",
+   "q5"
+  ]
+ ],
+ "worlds_without_a_set": []
+}
