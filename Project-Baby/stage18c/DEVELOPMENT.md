@@ -258,7 +258,8 @@ stand as recorded.
 ## Commands
 
     py -3.12 -m stage18c.dev_branch failed
-    py -3.12 -m stage18c.dev_branch single 3`n    py -3.12 -m stage18c.dev_branch donly 6
+    py -3.12 -m stage18c.dev_branch single 3
+    py -3.12 -m stage18c.dev_branch donly 6
     py -3.12 -m stage18c.dev_branch back 6 5
     py -3.12 -m stage18c.dev_branch xvi 1 6 branch
     py -3.12 -m stage18c.dev_branch xvi 2 6 branch 72002
