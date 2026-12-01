@@ -90,3 +90,10 @@ q1-q12 are now used. A new attempt needs development on used worlds, a registrat
 approves and new fresh worlds. The specific gap: a second law should not become established in a
 memory unless it can be told apart from a different world sharing that memory's prerequisites.
 No such change has been made or tried.
+
+## Correction added after the run (30 November 2026, documentation only)
+
+`PROPOSAL.md` section 1, which the owner approved, says the confirming run is "4 tasks, or 8 while
+the memory is young". The registered and tested code uses 8 in both cases (`STREAK = 8`,
+`YOUNG_STREAK = 8`): the value was raised during development (`DEVELOPMENT.md`, protect-25) and
+that sentence was not updated. No code, result or verdict changes.
