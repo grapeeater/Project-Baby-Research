@@ -1,15 +1,18 @@
 """Stage XVIII-c development runs and checks. Used worlds only: nothing here is a formal result.
 
-py -3.12 -m stage18c.study compare <dir> [workers]
+py -3.12 -m stage18c.study compare <dir> [workers] [learner]
                                             the same lifetimes, schedules and seeds as the Stage
-                                            XVIII-b formal run, with the new learner, judged by
-                                            Stage XVIII-b's rows. Each finished run is
+                                            XVIII-b formal run, judged by Stage XVIII-b's rows.
+                                            learner: `c` (stage18c/learner.py) or `branch`
+                                            (stage18c/learner_branch.py). Each finished run is
                                             kept, so running it again resumes
 py -3.12 -m stage18c.study replay <dir>     every row but P7 and P8 again, without the learner
 py -3.12 -m stage18c.study verify <dir>     runs every new-learner lifetime and schedule again
 
 The `previous` and `truth` rows are read from the Stage XVIII-b formal record: the first learner
 and the worlds are unchanged, and the second needs no learner of hers.
+
+Workers default to three: the owner's operational limit for development runs on this computer.
 """
 import gzip
 import json
@@ -21,23 +24,25 @@ from pathlib import Path
 from stage18b import measure, study as xviiib
 from stage18b.run import SCHEDULES, lifetime, switching
 from stage18c.learner import Contextual
+from stage18c.learner_branch import Branching
 
 HERE = Path(__file__).resolve().parent
-WORKERS = 7
+WORKERS = 3
 REUSED = ("previous", "truth")
+LEARNERS = dict(c=Contextual, branch=Branching)
 
 
 def run_life(task):
-    source, key, seed, arm = task
+    source, key, seed, arm, name = task
     worlds, labels, _, _ = xviiib.four(source, key, seed)
-    row = lifetime(worlds, labels, seed, arm, make=Contextual)
+    row = lifetime(worlds, labels, seed, arm, make=lambda _="baby": LEARNERS[name]("baby"))
     return dict(row, source=source, key=key)
 
 
 def run_switch(task):
-    source, key, seed, kind = task
+    source, key, seed, kind, name = task
     _, _, worlds, labels = xviiib.four(source, key, seed)
-    row = switching(worlds, labels, seed, kind, make=Contextual)
+    row = switching(worlds, labels, seed, kind, make=lambda _="baby": LEARNERS[name]("baby"))
     return dict(row, source=source, key=key)
 
 
@@ -64,33 +69,37 @@ def collect(pool, parts, tasks):
     return out
 
 
-def compare(directory, workers=WORKERS):
+def compare(directory, workers=WORKERS, name="c"):
+    if name not in LEARNERS:
+        raise SystemExit(f"unknown learner {name}: {sorted(LEARNERS)}")
     parts = directory / "parts"
     parts.mkdir(parents=True, exist_ok=True)
     formal = xviiib.load(xviiib.HERE / "results")
-    lives = [task for task in formal["lives"] if task[3] not in REUSED]
+    lives = [tuple(task) + (name,) for task in formal["lives"] if task[3] not in REUSED]
+    switches = [tuple(task) + (name,) for task in formal["switches"]]
     with ProcessPoolExecutor(max_workers=workers) as pool:
         rows = collect(pool, parts, lives)
-        switched = collect(pool, parts, formal["switches"])
+        switched = collect(pool, parts, switches)
         rows += [r for r in formal["rows"] if r["arm"] in REUSED]
-        xviiib.save(directory, dict(source="sealed", rows=rows, switched=switched))
+        xviiib.save(directory, dict(learner=name, source="sealed", rows=rows, switched=switched))
         record = xviiib.load(directory)
         figures, checks = xviiib.judge(record["rows"], record["switched"], pool)
-    summary = dict(note="development on used worlds", figures=figures, checks=checks)
+    summary = dict(note="development on used worlds", learner=name, figures=figures, checks=checks)
     (directory / "summary.json").write_text(json.dumps(summary, indent=1) + chr(10))
     shutil.rmtree(parts)                    # everything in it is now in the record
     print(json.dumps(summary, indent=1))
 
 
-def verify(directory):
+def verify(directory, workers=WORKERS):
     record = xviiib.load(directory)
+    name = record.get("learner", "c")
     lives = [(r["source"], r["key"], r["seed"], r["arm"]) for r in record["rows"]
              if r["arm"] not in REUSED]
     switches = [(r["source"], r["key"], r["seed"], r["kind"]) for r in record["switched"]]
     saved = [r for r in record["rows"] if r["arm"] not in REUSED] + record["switched"]
-    with ProcessPoolExecutor(max_workers=WORKERS) as pool:
-        again = list(pool.map(run_life, lives, chunksize=1))
-        again += list(pool.map(run_switch, switches, chunksize=1))
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        again = list(pool.map(run_life, [t + (name,) for t in lives], chunksize=1))
+        again += list(pool.map(run_switch, [t + (name,) for t in switches], chunksize=1))
     # memory size is measured, not part of what she did
     strip = lambda r: {k: v for k, v in json.loads(json.dumps(r)).items() if k != "bytes"}
     same = sum(strip(a) == strip(b) for a, b in zip(again, saved))
@@ -98,14 +107,33 @@ def verify(directory):
           f" {max(r['bytes'] for r in again):,} bytes")
 
 
+def replay(directory, workers=WORKERS):
+    """Stage XVIII-b's replay row, with a worker count this computer's owner allows."""
+    record = xviiib.load(directory)
+    if record["source"] == "sealed":
+        xviiib.sealed_unchanged(json.loads((xviiib.HERE / "eligibility.json").read_text()))
+    saved = json.loads((directory / "summary.json").read_text())
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        done = list(pool.map(xviiib.check_row, record["rows"] + record["switched"]))
+        figures, checks = xviiib.judge(record["rows"], record["switched"], pool)
+    tasks, questions, wrong = map(sum, zip(*done))
+    again = json.loads(json.dumps(dict(figures=figures, checks=checks)))
+    saved = {key: saved[key] for key in again}
+    print(f"replayed {tasks} learning tasks and {questions} questions: {wrong} disagree")
+    print(f"rows and figures recomputed from the record equal the saved summary: {again == saved}")
+    print("not covered by this replay: P7 (memory) and P8 (rerun); see verify")
+
+
 def main(argv):
     mode, directory = argv[0], Path(argv[1])
     if mode == "compare":
-        compare(directory, *map(int, argv[2:3]))
+        workers = int(argv[2]) if len(argv) > 2 else WORKERS
+        name = argv[3] if len(argv) > 3 else "c"
+        compare(directory, workers, name)
     elif mode == "verify":
         verify(directory)
     elif mode == "replay":
-        xviiib.replay(directory)
+        replay(directory)
     else:
         raise SystemExit(__doc__)
 
