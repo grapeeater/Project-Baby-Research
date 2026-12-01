@@ -1,0 +1,21 @@
+learner-free replay on audit physics: 180144 learning tasks, 358560 questions, 0 disagreements, 0 invalid
+new: n 54 | left A 1.0000 | on return 0.9787 strict 0.9231 | after B,C 0.9787 | first 10 back 0.9815 | task success 0.9532
+previous: n 54 | left A 1.0000 | on return 0.9954 strict 0.9537 | after B,C 0.9954 | first 10 back 0.9870 | task success 0.9533
+P4: own memory after A 1.0000, after B and C 0.9833; lifetimes below 100% later: 3; P4 questions that differ from P1's, per lifetime (of 20): min 20; lifetimes where the P4 answers equal P1's action for action: 0
+P5: 815 of 132908 = 0.6132% (saved 0.6132%)
+P6: lifetimes with a false established fact 1 of 54: {(('q7', 'q8', 'q9', 'q10'), 99006): 1}; tasks with one 27; established facts at end, mean 5266
+P6 established alone, pooled (visit/world): 0/0 0.9843, 2/0 0.9815, 2/1 0.9861, 2/2 1.0000 | lifetimes with any under 90%: 6
+P7 (recorded only): largest 13,967,238
+P3 persistent: D worlds 9 | her 0.1725 [0.1281, 0.2169] | ceiling 0.1909 [0.1472, 0.2346] | ratio 0.9036 | Stage XVIII learner 0.1755 | passes True
+   per D world her/ceiling: q1+q7 0.275/0.292, q10+q1 0.205/0.207, q11+q3 0.176/0.188, q12+q5 0.131/0.152, q3+q8 0.196/0.203, q5+q9 0.073/0.098, q7+q10 0.140/0.211, q8+q11 0.209/0.231, q9+q12 0.147/0.136
+   one D world left out (8 left): passes in 9 of 9; ratios [0.896, 0.892, 0.9, 0.908, 0.895, 0.913, 0.937, 0.904, 0.888]
+   lifetimes ahead of the new learner 49, behind 5, level 0
+P3 strict: D worlds 9 | her 0.1724 [0.1279, 0.2169] | ceiling 0.1909 [0.1472, 0.2346] | ratio 0.9030 | Stage XVIII learner 0.1753 | passes True
+protect: n 54 | false established in 0: {} | success 0.9450 | established facts at end 3533
+   as she acts: 2/0 0.981, 2/1 0.987, 2/2 0.997, 32/0 0.982, 32/1 0.988, 32/2 0.993 | established alone: 2/0 0.976, 2/1 0.988, 2/2 0.993, 32/0 0.979, 32/1 0.993, 32/2 0.993
+twin: n 54 | false established in 0: {} | success 0.8878 | established facts at end 1465
+   as she acts: 0/0 1.000, 2/0 0.994, 2/3 0.529, 4/0 0.981, 4/3 0.724 | established alone: 0/0 1.000, 2/0 0.989, 2/3 0.522, 4/0 0.980, 4/3 0.746
+cycle12: n 54 | false established in 1: {'q5+q7+q8+q9/99002': 2} | success 0.7712 | established facts at end 351
+   as she acts:  | established alone: 23/0 0.162, 23/1 0.240, 23/2 0.161
+cycle6: n 54 | false established in 1: {'q8+q9+q10+q11/99006': 16} | success 0.6406 | established facts at end 3
+   as she acts:  | established alone: 47/0 0.000, 47/1 0.000, 47/2 0.003

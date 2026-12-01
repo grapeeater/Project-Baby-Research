@@ -1,0 +1,4 @@
+b     : n 36 | affected tasks: last 5 before leaving 0.994 | first 5 back 0.633 | all affected back 0.848 | all 30 back 0.881 | lifetimes with a fact false for both worlds (changed law counted false) 23 | memories 2.31 | branches 0
+c     : n 36 | affected tasks: last 5 before leaving 0.994 | first 5 back 0.511 | all affected back 0.822 | all 30 back 0.858 | lifetimes with a fact false for both worlds (changed law counted false) 0 | memories 2.42 | branches 0
+branch: n 36 | affected tasks: last 5 before leaving 1.000 | first 5 back 0.961 | all affected back 0.991 | all 30 back 0.991 | lifetimes with a fact false for both worlds (changed law counted false) 0 | memories 3.00 | branches 25
+

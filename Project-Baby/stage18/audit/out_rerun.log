@@ -1,0 +1,53 @@
+1 [['p5', 'p6', 'p7', 'p8'], 98001] diff 0 0 0 mutated 0 kept 0 working 9
+2 [['p5', 'p6', 'p7', 'p8'], 98002] diff 0 0 0 mutated 0 kept 0 working 9
+3 [['p5', 'p6', 'p7', 'p8'], 98003] diff 0 0 0 mutated 0 kept 0 working 11
+4 [['p5', 'p6', 'p7', 'p8'], 98004] diff 0 0 0 mutated 0 kept 0 working 39
+5 [['p5', 'p6', 'p7', 'p8'], 98005] diff 0 0 0 mutated 0 kept 0 working 15
+6 [['p5', 'p6', 'p7', 'p8'], 98006] diff 0 0 0 mutated 0 kept 0 working 12
+7 [['p5', 'p6', 'p7', 'p8'], 98007] diff 0 0 0 mutated 0 kept 0 working 7
+8 [['p5', 'p6', 'p7', 'p8'], 98008] diff 0 0 0 mutated 0 kept 0 working 11
+9 [['p5', 'p6', 'p7', 'p8'], 98009] diff 0 0 0 mutated 0 kept 0 working 13
+10 [['p5', 'p6', 'p7', 'p8'], 98010] diff 0 0 0 mutated 0 kept 0 working 9
+11 [['p5', 'p6', 'p7', 'p8'], 98011] diff 0 0 0 mutated 0 kept 0 working 11
+12 [['p5', 'p6', 'p7', 'p8'], 98012] diff 0 0 0 mutated 0 kept 0 working 8
+13 [['p6', 'p7', 'p8', 'p5'], 98001] diff 0 0 0 mutated 0 kept 0 working 11
+14 [['p6', 'p7', 'p8', 'p5'], 98002] diff 0 0 0 mutated 0 kept 0 working 9
+15 [['p6', 'p7', 'p8', 'p5'], 98003] diff 0 0 0 mutated 0 kept 0 working 13
+16 [['p6', 'p7', 'p8', 'p5'], 98004] diff 0 0 0 mutated 0 kept 0 working 10
+17 [['p6', 'p7', 'p8', 'p5'], 98005] diff 0 0 0 mutated 0 kept 0 working 8
+18 [['p6', 'p7', 'p8', 'p5'], 98006] diff 0 0 0 mutated 0 kept 0 working 17
+19 [['p6', 'p7', 'p8', 'p5'], 98007] diff 0 0 0 mutated 0 kept 0 working 13
+20 [['p6', 'p7', 'p8', 'p5'], 98008] diff 0 0 0 mutated 0 kept 0 working 16
+21 [['p6', 'p7', 'p8', 'p5'], 98009] diff 0 0 0 mutated 0 kept 0 working 12
+22 [['p6', 'p7', 'p8', 'p5'], 98010] diff 0 0 0 mutated 0 kept 0 working 11
+23 [['p6', 'p7', 'p8', 'p5'], 98011] diff 0 0 0 mutated 0 kept 0 working 11
+24 [['p6', 'p7', 'p8', 'p5'], 98012] diff 0 0 0 mutated 0 kept 0 working 12
+25 [['p7', 'p8', 'p5', 'p6'], 98001] diff 0 0 0 mutated 0 kept 0 working 11
+26 [['p7', 'p8', 'p5', 'p6'], 98002] diff 0 0 0 mutated 0 kept 0 working 32
+27 [['p7', 'p8', 'p5', 'p6'], 98003] diff 0 0 0 mutated 0 kept 0 working 20
+28 [['p7', 'p8', 'p5', 'p6'], 98004] diff 0 0 0 mutated 0 kept 0 working 9
+29 [['p7', 'p8', 'p5', 'p6'], 98005] diff 0 0 0 mutated 0 kept 0 working 15
+30 [['p7', 'p8', 'p5', 'p6'], 98006] diff 0 0 0 mutated 0 kept 0 working 10
+31 [['p7', 'p8', 'p5', 'p6'], 98007] diff 0 0 0 mutated 0 kept 0 working 9
+32 [['p7', 'p8', 'p5', 'p6'], 98008] diff 0 0 0 mutated 0 kept 0 working 8
+33 [['p7', 'p8', 'p5', 'p6'], 98009] diff 0 0 0 mutated 0 kept 0 working 18
+34 [['p7', 'p8', 'p5', 'p6'], 98010] diff 0 0 0 mutated 0 kept 0 working 15
+35 [['p7', 'p8', 'p5', 'p6'], 98011] diff 0 0 0 mutated 0 kept 0 working 8
+36 [['p7', 'p8', 'p5', 'p6'], 98012] diff 0 0 0 mutated 0 kept 0 working 18
+37 [['p8', 'p5', 'p6', 'p7'], 98001] diff 0 0 0 mutated 0 kept 0 working 13
+38 [['p8', 'p5', 'p6', 'p7'], 98002] diff 0 0 0 mutated 0 kept 0 working 9
+39 [['p8', 'p5', 'p6', 'p7'], 98003] diff 0 0 0 mutated 0 kept 0 working 19
+40 [['p8', 'p5', 'p6', 'p7'], 98004] diff 0 0 0 mutated 0 kept 0 working 9
+41 [['p8', 'p5', 'p6', 'p7'], 98005] diff 0 0 0 mutated 0 kept 0 working 5
+42 [['p8', 'p5', 'p6', 'p7'], 98006] diff 0 0 0 mutated 0 kept 0 working 16
+43 [['p8', 'p5', 'p6', 'p7'], 98007] diff 0 0 0 mutated 0 kept 0 working 9
+44 [['p8', 'p5', 'p6', 'p7'], 98008] diff 0 0 0 mutated 0 kept 0 working 9
+45 [['p8', 'p5', 'p6', 'p7'], 98009] diff 0 0 0 mutated 0 kept 0 working 17
+46 [['p8', 'p5', 'p6', 'p7'], 98010] diff 0 0 0 mutated 0 kept 0 working 15
+47 [['p8', 'p5', 'p6', 'p7'], 98011] diff 0 0 0 mutated 0 kept 0 working 9
+48 [['p8', 'p5', 'p6', 'p7'], 98012] diff 0 0 0 mutated 0 kept 0 working 10
+lifetimes 48 {'diff': 0, 'diff_wiped_curve': 0, 'diff_truth_curve': 0, 'mutated': 0, 'kept_registered_max': 0, 'wrong_actions': 400, 'actions': 119682, 'wrong_saved': 400, 'actions_saved': 119682}
+kept memory against its owning world at each visit's end, summed: [0, 0, 0, 0, 0]
+working notes with false facts at each visit's end, summed: [0, 0, 0, 0, 0]
+largest in working notes: 39
+

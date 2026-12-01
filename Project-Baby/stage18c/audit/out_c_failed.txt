@@ -1,0 +1,4 @@
+the lifetime that failed P6 (q7+q8+q9+q10, seed 99006), on audit physics
+{"arm": "b", "success": [111, 109, 109, 120, 101], "false_tasks": 27, "most": 1, "first": 573, "memories": 3, "facts": 4234, "events": {"new": 2, "search": 6, "false alarm": 4, "settle": 5}, "d_alone": 0.05, "d_acting": 1.0}
+{"arm": "c", "success": [111, 109, 109, 120, 101], "false_tasks": 0, "most": 0, "first": null, "memories": 3, "facts": 4226, "events": {"new": 2, "search": 6, "false alarm": 4, "settle": 5}, "d_alone": 0.0, "d_acting": 1.0}
+{"arm": "branch", "success": [111, 109, 109, 120, 104], "false_tasks": 0, "most": 0, "first": null, "memories": 4, "facts": 4610, "events": {"new": 2, "search": 5, "false alarm": 3, "branch": 1, "settle": 4}, "d_alone": 1.0, "d_acting": 1.0}
