@@ -1,10 +1,18 @@
 # Project Baby
 
-**Developmental classification: Child · Stage XIV independently audited · Adolescent is the next research target.**
+**Developmental classification: Child · Stage XVIII-c in development, not registered · Adolescent remains a research target.**
 
 Project Baby is a local, CPU-first research program on learning from interaction. Its agents start with task interfaces and explicit inductive biases, but without the answers to the particular worlds they encounter. They learn from the observable outcomes of priced tests and actions, retain selected evidence across episodes, and are evaluated on whether that experience supports better decisions under change and on unfamiliar tasks. The project is not a pretrained language model, a general-purpose agent, or a single integrated architecture. The developmental labels are project-specific milestones, not comparisons to human cognition.
 
 [Infant promotion](Project-Baby/stage9/PROMOTION.md) · [Toddler promotion](Project-Baby/stage10/PROMOTION.md) · [Stage XI report and corrections](Project-Baby/stage11/REPORT.md#corrections-after-the-independent-audit) · [Stage XI independent audit](Project-Baby/stage11/audit/AUDIT.md) · [Child promotion](Project-Baby/stage14/PROMOTION.md) · [Stage XIV audit](Project-Baby/stage14/audit/AUDIT.md) · [Adolescent recommendations](Project-Baby/stage14/ADOLESCENT_HANDOFF.md)
+
+## Current research status (1 December 2026)
+
+Baby remains **Child**. The owner approved Child after Stage XIV; Stage XIX, the fresh Adolescent examination, has not been run. Stage XVIII and XVIII-b did not pass their registered evaluations. XVIII-b failed P6 with one false established fact in one of 54 lifetimes. Stage XVIII-c is unfinished, uses previously seen worlds, and has not been registered for formal evaluation. Its development results are not promotion evidence.
+
+DeepSeek's [branching learner](Project-Baby/stage18c/learner_branch.py), preserved at tag `stage18c-branch-checkpoint`, keeps disputed laws in separate related memories. Sonnet's subsequent [development record](Project-Baby/stage18c/DEVELOPMENT.md) reports no false established fact on the reused 54-lifetime comparison and improved changed-law retention, but Stage XVI's old-law-return row regressed: 0.764 versus the 0.85 requirement, compared with 0.917 for XVIII-b on the initial three-seeds comparison. A faster-switching variant pooled about 0.83 across usable tuning seeds and also failed; it has not received the full comparison, replay, repeat run, or unit tests. Look-alike worlds show a performance cost and switching-from-birth remains a weakness.
+
+Fable's [latest audit](Project-Baby/stage18c/audit/AUDIT_2.md) proposes that the regression stems largely from missing rules in the memory used for a returning law, because tasks are learned only into the settled memory. This diagnosis is based on one seed per learner and 48 swaps each; its XVIII-b trace stopped on an out-of-memory error. The [current development handoff](Project-Baby/DEVELOPMENT_STATUS.md) gives the proposed next implementation and validation sequence. These are hypotheses and recommendations, not implemented fixes or a registration.
 
 ## How Baby is intended to learn
 
@@ -103,7 +111,7 @@ Baby is currently a **Child**. The blue Adolescent box is the next proposed rese
 
 ### Current evidence
 
-In small text worlds Baby learns which targets depend on others and which actions advance them. She can use those relationships on short unseen tasks and recognize a returning law within a tested lifetime. Stage XIV's independently audited gates passed and the owner approved Child. The audit also found one reachable lifetime with 96 wrong beliefs, repeated rule forms among the fresh families, slower adaptation after a change and weaker performance in some worlds outside her supplied rule language. Her learned knowledge is not yet carried between different worlds. [Child promotion and limitations](Project-Baby/stage14/PROMOTION.md) · [Independent audit](Project-Baby/stage14/audit/AUDIT.md)
+In small text worlds Baby learns which targets depend on others and which actions advance them. She can use those relationships on short unseen tasks and recognize a returning law within a tested lifetime. Stage XIV's independently audited gates passed and the owner approved Child. The audit also found one reachable lifetime with 96 wrong beliefs, repeated rule forms among the fresh families, slower adaptation after a change and weaker performance in some worlds outside her supplied rule language. Later experiments investigate carrying knowledge across worlds, but neither Stage XVIII nor XVIII-b passed its registered evaluation and XVIII-c remains development work. [Child promotion and limitations](Project-Baby/stage14/PROMOTION.md) · [Independent audit](Project-Baby/stage14/audit/AUDIT.md)
 
 ## Research question and foundations
 
@@ -212,7 +220,7 @@ The audit and [dated report corrections](Project-Baby/stage11/REPORT.md#correcti
 
 ## Reproducibility and evidence map
 
-From the repository root, the experiment source is under [Project-Baby](Project-Baby/). Foundations are in [Research](Research/), [Phase-II](Phase-II/), [Proposed-Architectures](Proposed-Architectures/) and [Scientific-Reviews](Scientific-Reviews/). Each stage keeps its own protocol, driver, outcome records and relevant verification code. Start with the archived reports and JSON summaries before running anything. The final panels through XIV are consumed evidence, not untouched holdouts for tuning or for a new advancement attempt.
+From the repository root, the experiment source is under [Project-Baby](Project-Baby/). Foundations are in [Research](Research/), [Phase-II](Phase-II/), [Proposed-Architectures](Proposed-Architectures/) and [Scientific-Reviews](Scientific-Reviews/). Each stage keeps its own protocol, driver, outcome records and relevant verification code. Start with the archived reports and JSON summaries before running anything. Previously used formal panels and development worlds, including those used in Stages XV–XVIII-c, are consumed evidence, not untouched holdouts for a new advancement attempt.
 
 | Scope | Entry points and records |
 | --- | --- |
@@ -224,6 +232,8 @@ From the repository root, the experiment source is under [Project-Baby](Project-
 | XII | [Protocol](Project-Baby/stage12/PROTOCOL.md), [report](Project-Baby/stage12/REPORT.md), [independent audit](Project-Baby/stage12/audit/AUDIT.md) and [results](Project-Baby/stage12/results/). |
 | XIII | [Protocol](Project-Baby/stage13/PROTOCOL.md), [report](Project-Baby/stage13/REPORT.md), [independent audit](Project-Baby/stage13/audit/AUDIT.md) and [results](Project-Baby/stage13/results/). |
 | XIV | [Protocol](Project-Baby/stage14/PROTOCOL.md), [report](Project-Baby/stage14/REPORT.md), [independent audit](Project-Baby/stage14/audit/AUDIT.md), [promotion record](Project-Baby/stage14/PROMOTION.md), [checkpoints](Project-Baby/stage14/results/checkpoints/) and [Adolescent handoff](Project-Baby/stage14/ADOLESCENT_HANDOFF.md). |
+| XV–XVII | [XV report](Project-Baby/stage15/REPORT.md), [XVI initial result](Project-Baby/stage16/REPORT.md), [XVI retest](Project-Baby/stage16b/REPORT.md), [XVII report](Project-Baby/stage17/REPORT.md), and [independent audit](Project-Baby/stage17/audit/AUDIT.md). |
+| XVIII–XVIII-c | [XVIII report](Project-Baby/stage18/REPORT.md), [XVIII-b report](Project-Baby/stage18b/REPORT.md), [XVIII-c development](Project-Baby/stage18c/DEVELOPMENT.md), [first audit](Project-Baby/stage18c/audit/AUDIT.md), and [latest audit](Project-Baby/stage18c/audit/AUDIT_2.md). |
 
 The archived command lines use Windows PowerShell and Python 3.12. A CPU workstation is sufficient for the recorded studies; no GPU, language-model API, or pretrained weights are required. The Stage I formal GRU comparison uses CPU PyTorch and process metering uses psutil; the Stage I interactive viewer uses Tk. Later numerical study drivers use NumPy, with psutil for applicable measurement harnesses. Use the stage's manifest and instructions for version-sensitive runs. Pickle checkpoints are Python-specific and can execute code on load; use only known, trusted files from a verified revision. The Stage IX checkpoint was deterministically reconstructed from a selected shift lifetime and is not an original run-time save.
 
