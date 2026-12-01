@@ -6,6 +6,8 @@ py -3.12 -m stage18c.dev_branch back <seeds> <workers> [arms] a world, its chang
                                                        world, then the changed law again
 py -3.12 -m stage18c.dev_branch xvi <seeds> <workers> [arms] Stage XVI conditions and rows
 py -3.12 -m stage18c.dev_branch single <seeds>         one unchanged world, action for action
+py -3.12 -m stage18c.dev_branch donly <workers>        D's questions from established knowledge alone,
+                                                       at the end of every formal lifetime
 
 Everything here is development on used worlds. Raw rows are written as they finish under `dev/`.
 """
@@ -212,6 +214,45 @@ def smoke(workers=3):
         print(row)
 
 
+# ---- what she knows about D from established knowledge alone ----------------------------
+def run_donly(task):
+    """The lifetime as registered, then D's own questions answered from established knowledge only.
+
+    This is the measurement the independent auditor found missing: P6 examines A, B and C, never D,
+    so a learner could pass it by establishing nothing about D.
+    """
+    from stage18.run import ORDER, VISIT, probe, probe_scenes, scene_for, train
+    from stage18b import study as xviiib
+    from stage18b.run import established_only
+
+    source, key, seed = task
+    worlds, labels, _, _ = xviiib.four(source, key, seed)
+    learner = make("branch")
+    seen = [set() for _ in worlds]
+    for visit, w in enumerate(ORDER):
+        for index in range(VISIT):
+            train(learner, worlds[w], scene_for(worlds[w], labels[w], seed, visit, index), seen[w])
+    questions = probe_scenes(worlds[3], labels[3], seed, seen[3])
+    share, strict, _ = probe(established_only(learner), worlds[3], questions)
+    return dict(key=key, seed=seed, d_alone=share, d_alone_strict=strict,
+                memories=len(learner.core), d_questions=len(questions))
+
+
+def donly(workers=6):
+    from stage18b import study as xviiib
+    formal = xviiib.load(xviiib.HERE / "results")
+    tasks = [(t[0], t[1], t[2]) for t in formal["lives"] if t[3] == "new"]
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        rows = list(pool.map(run_donly, tasks, chunksize=1))
+    keep("branch-donly", rows)
+    values = sorted(r["d_alone"] for r in rows)
+    print(f"{len(rows)} lifetimes | D answered from established knowledge alone: mean"
+          f" {sum(values) / len(values):.3f}, least {values[0]:.3f}, lifetime median"
+          f" {values[len(values) // 2]:.3f}, at or above 90% in"
+          f" {sum(v >= 0.9 - 1e-9 for v in values)} of {len(values)}"
+          f" | memories {min(r['memories'] for r in rows)}-{max(r['memories'] for r in rows)}")
+
+
 def main(argv):
     mode = argv[0]
     if mode == "failed":
@@ -223,6 +264,8 @@ def main(argv):
         first = int(argv[4]) if len(argv) > 4 else 72001
         xvi(range(first, first + int(argv[1])), int(argv[2]),
             tuple(argv[3].split(",")) if len(argv) > 3 else ARMS)
+    elif mode == "donly":
+        donly(int(argv[1]) if len(argv) > 1 else 6)
     elif mode == "single":
         single(range(79001, 79001 + int(argv[1])))
     elif mode == "smoke":

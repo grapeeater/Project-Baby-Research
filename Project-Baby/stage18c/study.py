@@ -131,7 +131,7 @@ def main(argv):
         name = argv[3] if len(argv) > 3 else "c"
         compare(directory, workers, name)
     elif mode == "verify":
-        verify(directory)
+        verify(directory, int(argv[2]) if len(argv) > 2 else WORKERS)
     elif mode == "replay":
         replay(directory)
     else:

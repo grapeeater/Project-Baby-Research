@@ -66,7 +66,7 @@ stand. Raw record: `dev/compare-branch-1/record.json.gz`; figures: `dev/compare-
 | P5 | wrong-world actions under 2% | 0.61% | **0.48%** |
 | **P6** | **no false established fact; established alone 90% or more** | **1 false fact in 1 of 54** | **0 in 54**; alone 98.4, 98.2/98.6/100.0 |
 | P7 | memory under 16,000,000 bytes | 13,967,238 | 13,967,290 |
-| P8 | rerun identical | 270 of 270 | see below |
+| P8 | rerun identical | 270 of 270 | **324 of 324** (every lifetime and schedule repeated) |
 | P9 | `protect`: no false; 90% or more | 0 false; 98-99% both ways | 0 false; 98-100% both ways |
 | P10 | `twin`: at most 1 in 16 false; A 90% or more | 0 in 54; 98.1-99.4% | 0 in 54; 98.1-100% |
 
@@ -137,7 +137,10 @@ branching record. The registered P6 measure is not changed by this.
 - Replay (`study replay`, learner-free): 180,144 learning tasks and 358,560 questions, **0
   disagreements**; rows and figures recomputed from the record equal the saved summary.
 - `test_stage18c` (the previous session's 5 tests) and `test_branch` (6 new): **11 pass**.
-- Repeat-run verification of the branching comparison: `dev/compare-branch-1/verify.txt` (below).
+- Repeat-run verification: **324 of 324 runs identical** (54 lifetimes, the 54 wiped lifetimes and
+  216 schedules); memory re-measured at 13,967,290 bytes, the same as recorded
+  (`dev/compare-branch-1/verify.txt`). Stage XVIII-b's own verify covered 270 runs because it did not
+  repeat the `wiped` arm; this one does.
 - Stage XVI on used worlds, three seeds: `dev/xvi-branch.log` and `dev/xvi-branch-2.log`.
 
 ### Stage XVI: a law that changes inside one world - and the cost of the change
@@ -185,8 +188,10 @@ following of a law that flips inside one world (0.764 against 0.917, requirement
   Stage XVIII-b's record has exactly the known failure.
 - **It does not pass P6 by establishing nothing.** The independent auditor's test of the first
   Stage XVIII-c learner is that it answers 0% of D's questions from established knowledge alone in
-  the failed lifetime; the branching learner answers **100%** there, because the disputed law is
-  D's own law in a memory of its own. Its task success in D is 104 of 120 against 101.
+  the failed lifetime; the branching learner answers **100%**, and over all 54 lifetimes D's
+  questions answered from established knowledge alone average 1.000 (least 1.000, 54 of 54 above
+  90%), because the disputed law is D's own law in a memory of its own. Its task success in D in the
+  failed lifetime is 104 of 120 against 101.
 - **A legitimately changed rule is retained.** On return after living elsewhere, the first five
   affected tasks are solved 92.5% of the time against 45.4% for the previous session's Stage XVIII-c
   learner and 59.2% for Stage XVIII-b; all thirty back, 98.3% against 84.7% and 87.9%.
@@ -218,9 +223,10 @@ following of a law that flips inside one world (0.764 against 0.917, requirement
 - **D's established knowledge is not an examined world in the registered rows.** The auditor's
   finding on `learner.py` is right: in the failed lifetime it answers **0%** of D's questions from
   established knowledge, and P6 would not see that because D is never examined. The branching learner
-  answers **100%** there (the memory it files is D's own law), and the auditor's `Near` rows report
-  D from established knowledge for it too. But the registered rows still do not examine D, so the
-  measurement exists for the failed lifetime only; a formal run should examine it.
+  answers **100%** there (the memory it files is D's own law), and measured on all 54 lifetimes
+  (`dev_branch donly`) D's questions answered from established knowledge alone average **1.000, least
+  1.000, 54 of 54 lifetimes at or above 90%** (`dev/branch-donly-1.json.gz`). That measurement is not
+  a registered row - P6 still examines A, B and C only - and a formal run should examine D.
 - **One route into established knowledge is still open**: a choice for a situation the old law has no
   rule for is not a dispute, so it can still be established in a mature memory. Branching does not
   close it. The auditor found no case; neither did I, and no run has been built to look.
@@ -228,9 +234,6 @@ following of a law that flips inside one world (0.764 against 0.917, requirement
   and were tuned on used worlds; no fresh world exists and nothing is registered.
 - **A branch is one more place to put knowledge in a design with a ceiling of six memories.** It was
   never reached on these worlds, but a formal run should watch "forgot" events.
-
-{{LAST}}
-
 
 ## The owner's decision
 
@@ -255,7 +258,7 @@ stand as recorded.
 ## Commands
 
     py -3.12 -m stage18c.dev_branch failed
-    py -3.12 -m stage18c.dev_branch single 3
+    py -3.12 -m stage18c.dev_branch single 3`n    py -3.12 -m stage18c.dev_branch donly 6
     py -3.12 -m stage18c.dev_branch back 6 5
     py -3.12 -m stage18c.dev_branch xvi 1 6 branch
     py -3.12 -m stage18c.dev_branch xvi 2 6 branch 72002
