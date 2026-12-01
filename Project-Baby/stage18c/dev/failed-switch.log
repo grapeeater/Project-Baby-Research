@@ -1,0 +1,7 @@
+raw dev/branch-failed-2.json.gz
+b     : false established tasks 27 (most 1) | success by visit [111, 109, 109, 120, 101] | memories 3 | bytes 10,465,507 | established 4247 | false assumptions 123
+        established alone {'v0 w0': 1.0, 'v2 w0': 1.0, 'v2 w1': 0.95, 'v2 w2': 1.0}
+c     : false established tasks 0 (most 0) | success by visit [111, 109, 109, 120, 101] | memories 3 | bytes 10,465,507 | established 4239 | false assumptions 123
+        established alone {'v0 w0': 1.0, 'v2 w0': 1.0, 'v2 w1': 0.95, 'v2 w2': 1.0}
+branch: false established tasks 0 (most 0) | success by visit [111, 109, 109, 120, 104] | memories 4 | bytes 10,465,559 | established 4625 | false assumptions 86
+        established alone {'v0 w0': 1.0, 'v2 w0': 1.0, 'v2 w1': 0.95, 'v2 w2': 1.0}

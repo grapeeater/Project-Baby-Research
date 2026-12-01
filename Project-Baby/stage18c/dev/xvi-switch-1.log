@@ -1,0 +1,4 @@
+raw dev/branch-xvi-3.json.gz
+switch: {"first_30": 0.844, "needed_to_90": 14, "median_lifetime_needed": 12, "late": 0.976, "on_return": 0.854, "unaffected_probes": 1.0, "false_knowledge": 0}
+        checks {'A1_first_30': True, 'A2_needed_to_90': True, 'A3_late': True, 'A4_on_return': True, 'A5_unaffected': True, 'A6_no_false_knowledge': True} | more than one memory 48 of 48
+done

@@ -286,3 +286,31 @@ after this session's measurements began and is independent of them.
 Nothing else was stopped: no other project's process was touched, and no Python process was stopped
 by name or by age.
 
+
+## Addendum: faster switching between kin memories (`learner_switch.py`), not successful
+
+DeepSeek's branching learner (`learner_branch.py`, tag `stage18c-branch-checkpoint`, unchanged) failed
+Stage XVI's "old law returns" row (0.764 against 0.85). `learner_switch.py` keeps it and, only
+between a memory and the one filed from it, takes the faster lead Stage XVIII already uses outside
+learning (QUICK in a task, LEAD instead of RIVAL between tasks). No new constant; nothing is
+established by it. Used worlds, 3 workers, raw rows in `dev/`.
+
+| Check | XVIII-b | Branching | Branching + faster switching |
+|---|---|---|---|
+| Stage XVI old law returns, seeds 72001-3 (48 rows) | 0.917 | 0.764 | 0.854 |
+| same, seeds 72004-5 | 0.906 | - | **0.740** |
+| same, seeds 72007-9 | 0.938 | - | 0.868 |
+| same, pooled over the three runs | ~0.92 | - | **~0.83 (fails 0.85)** |
+| Failed lifetime, false established tasks | 27 | 0 | 0 |
+| Failed lifetime, D success of 120 | 101 | 104 | **96** |
+| Changed-rule retention, first 5 back | 0.592 | 0.925 | 0.908 |
+| Look-alike D (44 / 59 / 74% agreement), lifetimes with a false fact, of 18 | 1 / 9 / 17 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Look-alike D success at 59 / 74% | 0.763 / 0.864 | 0.712 / 0.761 | 0.710 / 0.769 |
+
+Seed 72006 cannot be used: Stage XVI has no unaffected probe for world k1 on it.
+Not run for this learner: the full comparison, replay, repeat run and unit tests.
+
+Verdict: the faster switching helps on one seed set and hurts the failed lifetime, and the pooled Stage XVI
+row stays below the requirement. Branching removes every false fact in these tests but holds two
+memories where XVIII-b keeps one, and that costs following a law that flips inside one world. The
+look-alike test also shows a cost in D itself (success 0.71-0.77 against 0.76-0.86). Not registered.

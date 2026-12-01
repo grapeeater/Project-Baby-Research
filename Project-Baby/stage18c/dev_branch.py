@@ -29,6 +29,9 @@ def make(arm):
     if arm == "c":
         from stage18c.learner import Contextual
         return Contextual("baby")
+    if arm == "switch":
+        from stage18c.learner_switch import Switching
+        return Switching("baby")
     from stage18c.learner_branch import Branching
     return Branching("baby")
 
@@ -70,9 +73,9 @@ def run_failed(arm):
                 assumed_false=sum(v > 0 for v in trace["supposed"]))
 
 
-def failed(workers=3):
+def failed(workers=3, arms=ARMS):
     with ProcessPoolExecutor(max_workers=workers) as pool:
-        rows = list(pool.map(run_failed, ARMS))
+        rows = list(pool.map(run_failed, arms))
     keep("branch-failed", rows)
     for row in rows:
         print(f"{row['arm']:6s}: false established tasks {row['false_tasks']} (most {row['most']})"
@@ -256,7 +259,8 @@ def donly(workers=6):
 def main(argv):
     mode = argv[0]
     if mode == "failed":
-        failed(int(argv[1]) if len(argv) > 1 else 3)
+        failed(int(argv[1]) if len(argv) > 1 else 3,
+               tuple(argv[2].split(",")) if len(argv) > 2 else ARMS)
     elif mode == "back":
         back(range(73001, 73001 + int(argv[1])), int(argv[2]),
              tuple(argv[3].split(",")) if len(argv) > 3 else ARMS)

@@ -1,0 +1,11 @@
+share 0.45 (actual 0.44) b     : n 18 | lifetimes with a false established fact 1 (most 4) | D success 0.710 first 30 0.376 | D from established alone 0.739 as she acts 0.903 | A alone 0.981 acts 0.936 | memories 4.00 | branches 0 forgot 0
+share 0.45 (actual 0.44) branch: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.704 first 30 0.376 | D from established alone 0.747 as she acts 0.883 | A alone 0.983 acts 0.983 | memories 4.06 | branches 1 forgot 0
+share 0.45 (actual 0.44) switch: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.704 first 30 0.376 | D from established alone 0.747 as she acts 0.883 | A alone 0.983 acts 0.983 | memories 4.06 | branches 1 forgot 0
+share 0.6 (actual 0.59) b     : n 18 | lifetimes with a false established fact 9 (most 8) | D success 0.763 first 30 0.480 | D from established alone 0.514 as she acts 0.950 | A alone 0.956 acts 0.625 | memories 3.50 | branches 0 forgot 0
+share 0.6 (actual 0.59) branch: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.712 first 30 0.480 | D from established alone 0.597 as she acts 0.811 | A alone 0.983 acts 0.989 | memories 4.00 | branches 9 forgot 0
+share 0.6 (actual 0.59) switch: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.710 first 30 0.480 | D from established alone 0.558 as she acts 0.808 | A alone 0.981 acts 0.989 | memories 4.00 | branches 9 forgot 0
+share 0.75 (actual 0.74) b     : n 18 | lifetimes with a false established fact 17 (most 10) | D success 0.864 first 30 0.681 | D from established alone 0.425 as she acts 0.978 | A alone 0.861 acts 0.494 | memories 3.06 | branches 0 forgot 0
+share 0.75 (actual 0.74) branch: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.761 first 30 0.680 | D from established alone 0.383 as she acts 0.711 | A alone 0.983 acts 0.997 | memories 4.11 | branches 19 forgot 0
+share 0.75 (actual 0.74) switch: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.769 first 30 0.680 | D from established alone 0.333 as she acts 0.689 | A alone 0.978 acts 1.000 | memories 4.17 | branches 20 forgot 0
+
+done

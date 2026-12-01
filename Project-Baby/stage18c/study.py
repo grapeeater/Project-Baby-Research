@@ -25,11 +25,12 @@ from stage18b import measure, study as xviiib
 from stage18b.run import SCHEDULES, lifetime, switching
 from stage18c.learner import Contextual
 from stage18c.learner_branch import Branching
+from stage18c.learner_switch import Switching
 
 HERE = Path(__file__).resolve().parent
 WORKERS = 3
 REUSED = ("previous", "truth")
-LEARNERS = dict(c=Contextual, branch=Branching)
+LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching)
 
 
 def run_life(task):
