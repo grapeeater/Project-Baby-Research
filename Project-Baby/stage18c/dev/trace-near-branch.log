@@ -1,0 +1,2 @@
+{"arm": "branch", "success": [109, 108, 112, 120, 95], "events": {"branch": 1, "new": 2, "search": 2, "settle": 1}, "home": 3, "acting": 3, "ids": [0, 1, 2, 3], "fit": [-0.15860503017663885, -0.15860503017663885, 0.24686007793152553, 2.3263016196113617], "broken": [false, false, false, false], "kin": [], "probe_success": 0.65, "memories": 4, "false_tasks": 0, "most": 0}
+probe_success 0.65 wrote stage18c\dev\trace-near-branch-0.75-990101.json

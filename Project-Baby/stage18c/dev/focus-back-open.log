@@ -1,0 +1,4 @@
+{'arm': 'branch', 'first5': [True, True, True, True, True], 'first5_rate': 1.0, 'affected_rate': 1.0, 'all30': 1.0, 'memories': 3, 'events': {'settle': 1, 'new': 1, 'search': 1, 'branch': 1}}
+{'arm': 'fast', 'first5': [True, True, True, True, True], 'first5_rate': 1.0, 'affected_rate': 1.0, 'all30': 1.0, 'memories': 3, 'events': {'branch': 1, 'search': 1, 'new': 1, 'settle': 1}}
+{'arm': 'openfrfkin', 'first5': [True, True, True, True, True], 'first5_rate': 1.0, 'affected_rate': 1.0, 'all30': 1.0, 'memories': 3, 'events': {'settle': 45, 'follow': 44, 'new': 1, 'search': 1, 'branch': 1}}
+wrote stage18c\dev\focus-back-alpha-beta-72001-branch-fast-openfrfkin.jsonl

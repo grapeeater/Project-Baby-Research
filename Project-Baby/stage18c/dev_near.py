@@ -3,8 +3,9 @@ of situations), run for the learners side by side. Used worlds (q1-q12) and the 
 `stage18c/audit/c_tests.py` is not modified: this imports its `Near` world and `run_near` and only
 changes which learners are compared.
 
-py -3.12 -m stage18c.dev_near <seeds> <workers> [arms] [shares]
-    arms: b,c,branch,switch   shares: e.g. 0.45,0.6,0.75
+py -3.12 -m stage18c.dev_near <seeds> <workers> [arms] [shares] [set-index]
+    arms: b,c,branch,switch plus controlled routing arms; shares: e.g. 0.45,0.6,0.75
+    set-index restricts the world set for small development runs; omitted means all sets.
 Each finished run is appended to dev/near-<arms>.jsonl as it finishes, so a stopped run resumes.
 """
 import json
@@ -26,7 +27,10 @@ def make(arm):
     if arm == "switch":
         from stage18c.learner_switch import Switching
         return Switching("baby")
-    return c_tests.make_original(arm)
+    if arm in ("b", "c"):
+        return c_tests.make_original(arm)
+    from stage18c.dev_route import make as route_make
+    return route_make(arm)
 
 
 c_tests.make_original = c_tests.make
@@ -50,7 +54,8 @@ def main(argv):
     part = HERE / "dev" / f"near-{'-'.join(arms)}.jsonl"
     outs = [json.loads(x) for x in open(part)] if part.exists() else []
     have = {json.dumps([o["key"], o["seed"], o["share"], o["arm"]]) for o in outs}
-    work = [(key, seed, share, arm) for key in SETS for seed in seeds for share in shares for arm in arms]
+    keys = SETS if len(argv) <= 4 else [SETS[int(argv[4])]]
+    work = [(key, seed, share, arm) for key in keys for seed in seeds for share in shares for arm in arms]
     todo = [t for t in work if json.dumps([t[0], t[1], t[2], t[3]]) not in have]
     with ProcessPoolExecutor(max_workers=workers) as pool, open(part, "a") as keep:
         for o in pool.map(one, todo, chunksize=1):

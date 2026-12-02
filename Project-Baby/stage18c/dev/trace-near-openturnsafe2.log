@@ -1,0 +1,2 @@
+{"arm": "openturnsafe2", "success": [109, 108, 112, 120, 90], "events": {"settle": 9, "new": 2, "follow": 8, "branch": 1, "search": 2}, "home": 3, "acting": 3, "ids": [0, 1, 2, 3], "fit": [-0.15860503017663885, -0.15860503017663885, 0.24686007793152553, 2.3263016196113617], "broken": [false, false, false, false], "kin": [[0, 1], [1, 2], [0, 3]], "probe_success": 0.55, "memories": 4, "false_tasks": 0, "most": 0}
+probe_success 0.55 wrote stage18c\dev\trace-near-openturnsafe2-0.75-990101.json

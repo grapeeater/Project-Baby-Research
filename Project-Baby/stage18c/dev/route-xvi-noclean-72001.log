@@ -1,0 +1,4 @@
+resuming: 0 of 16 rows already present
+raw dev/route-xvi-72001-1-openturnnoclean-1.json.gz
+openturnnoclean: {"first_30": 0.826, "needed_to_90": 14, "median_lifetime_needed": 14, "late": 0.986, "on_return": 0.896, "unaffected_probes": 1.0, "false_knowledge": 0}
+          checks {'A1_first_30': True, 'A2_needed_to_90': True, 'A3_late': True, 'A4_on_return': True, 'A5_unaffected': True, 'A6_no_false_knowledge': True} | more than one memory 16 of 16 | branch/reuse/follow 14 0 118

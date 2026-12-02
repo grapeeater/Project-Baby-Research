@@ -1,0 +1,299 @@
+{
+ "arm": "openturnnoclean",
+ "success": [
+  109,
+  108,
+  112,
+  120,
+  95
+ ],
+ "events": {
+  "settle": 9,
+  "search": 2,
+  "new": 2,
+  "branch": 1,
+  "follow": 8
+ },
+ "home": 3,
+ "acting": 3,
+ "ids": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "fit": [
+  -0.15860503017663885,
+  -0.15860503017663885,
+  0.24686007793152553,
+  2.3263016196113617
+ ],
+ "broken": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "kin": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   0,
+   3
+  ]
+ ],
+ "route_log": [
+  [
+   "follow",
+   566,
+   3,
+   0,
+   0.0,
+   2.326,
+   "silent",
+   "clean"
+  ],
+  [
+   "follow",
+   567,
+   0,
+   3,
+   2.045,
+   4.653,
+   "mismatch",
+   "clean"
+  ],
+  [
+   "follow",
+   577,
+   3,
+   0,
+   0.0,
+   2.326,
+   "silent",
+   "clean"
+  ],
+  [
+   "follow",
+   580,
+   0,
+   3,
+   -0.159,
+   2.326,
+   "mismatch",
+   "clean"
+  ],
+  [
+   "follow",
+   584,
+   3,
+   0,
+   0.0,
+   2.326,
+   "silent",
+   "clean"
+  ],
+  [
+   "follow",
+   588,
+   0,
+   3,
+   2.009,
+   6.979,
+   "mismatch",
+   "clean"
+  ],
+  [
+   "follow",
+   595,
+   3,
+   0,
+   0.0,
+   2.326,
+   "silent",
+   "clean"
+  ],
+  [
+   "follow",
+   596,
+   0,
+   3,
+   2.168,
+   4.653,
+   "mismatch",
+   "clean"
+  ]
+ ],
+ "probes": [
+  {
+   "n": 0,
+   "success": true,
+   "home": 3,
+   "acting": 3,
+   "solved": true,
+   "targets": 5
+  },
+  {
+   "n": 1,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 6
+  },
+  {
+   "n": 2,
+   "success": true,
+   "home": 3,
+   "acting": 3,
+   "solved": true,
+   "targets": 7
+  },
+  {
+   "n": 3,
+   "success": true,
+   "home": 3,
+   "acting": 3,
+   "solved": true,
+   "targets": 5
+  },
+  {
+   "n": 4,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 6
+  },
+  {
+   "n": 5,
+   "success": true,
+   "home": 3,
+   "acting": 0,
+   "solved": true,
+   "targets": 7
+  },
+  {
+   "n": 6,
+   "success": true,
+   "home": 3,
+   "acting": 0,
+   "solved": true,
+   "targets": 5
+  },
+  {
+   "n": 7,
+   "success": false,
+   "home": 3,
+   "acting": 0,
+   "solved": false,
+   "targets": 6
+  },
+  {
+   "n": 8,
+   "success": true,
+   "home": 3,
+   "acting": 3,
+   "solved": true,
+   "targets": 7
+  },
+  {
+   "n": 9,
+   "success": true,
+   "home": 3,
+   "acting": 0,
+   "solved": true,
+   "targets": 5
+  },
+  {
+   "n": 10,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 6
+  },
+  {
+   "n": 11,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 7
+  },
+  {
+   "n": 12,
+   "success": true,
+   "home": 3,
+   "acting": 3,
+   "solved": true,
+   "targets": 5
+  },
+  {
+   "n": 13,
+   "success": true,
+   "home": 3,
+   "acting": 0,
+   "solved": true,
+   "targets": 6
+  },
+  {
+   "n": 14,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 7
+  },
+  {
+   "n": 15,
+   "success": true,
+   "home": 3,
+   "acting": 3,
+   "solved": true,
+   "targets": 5
+  },
+  {
+   "n": 16,
+   "success": false,
+   "home": 3,
+   "acting": 0,
+   "solved": false,
+   "targets": 6
+  },
+  {
+   "n": 17,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 7
+  },
+  {
+   "n": 18,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 5
+  },
+  {
+   "n": 19,
+   "success": false,
+   "home": 3,
+   "acting": 3,
+   "solved": false,
+   "targets": 6
+  }
+ ],
+ "probe_success": 0.5,
+ "memories": 4,
+ "false_tasks": 0,
+ "most": 0
+}
