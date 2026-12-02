@@ -1,0 +1,1 @@
+{"key": ["q1", "q3", "q5", "q7"], "seed": 990101, "share": 0.75, "agree": 0.734375, "arm": "openturnyoung", "d_success": 84, "d_first30": 23, "false_tasks": 0, "most": 0, "memories": 4, "facts": 4160, "events": {"false alarm": 1, "branch": 1, "settle": 16, "new": 2, "follow": 14, "search": 3}, "d_alone": 0.25, "d_acting": 0.5, "a_alone": 0.95, "a_acting": 1.0}

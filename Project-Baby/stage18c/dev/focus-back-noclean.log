@@ -1,0 +1,2 @@
+{'arm': 'openturnnoclean', 'first5': [True, True, True, True, True], 'first5_rate': 1.0, 'affected_rate': 1.0, 'all30': 1.0, 'memories': 3, 'events': {'settle': 19, 'follow': 19, 'new': 1, 'search': 1, 'branch': 1}}
+wrote stage18c\dev\focus-back-alpha-beta-72001-openturnnoclean.jsonl

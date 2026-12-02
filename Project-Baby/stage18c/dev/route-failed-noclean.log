@@ -1,0 +1,3 @@
+{"arm": "branch", "success": [111, 109, 109, 120, 104], "false_tasks": 0, "most": 0, "first": null, "memories": 4, "facts": 4610, "events": {"settle": 4, "false alarm": 3, "branch": 1, "search": 5, "new": 2}, "d_alone": 1.0, "d_acting": 1.0}
+{"arm": "openturnnoclean", "success": [111, 109, 106, 120, 94], "false_tasks": 0, "most": 0, "first": null, "memories": 4, "facts": 4613, "events": {"new": 2, "search": 5, "false alarm": 3, "branch": 1, "settle": 4}, "d_alone": 1.0, "d_acting": 1.0}
+wrote C:\Users\Administrator\repos\Project-Baby-Research\Project-Baby\stage18c\dev\route-failed-audit-branch-openturnnoclean.json

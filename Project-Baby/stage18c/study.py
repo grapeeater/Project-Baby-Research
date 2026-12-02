@@ -3,8 +3,8 @@
 py -3.12 -m stage18c.study compare <dir> [workers] [learner]
                                             the same lifetimes, schedules and seeds as the Stage
                                             XVIII-b formal run, judged by Stage XVIII-b's rows.
-                                            learner: `c` (stage18c/learner.py) or `branch`
-                                            (stage18c/learner_branch.py). Each finished run is
+                                            learner: `c` (stage18c/learner.py), `branch`
+                                            (stage18c/learner_branch.py), `switch`, or `candidate`. Each finished run is
                                             kept, so running it again resumes
 py -3.12 -m stage18c.study replay <dir>     every row but P7 and P8 again, without the learner
 py -3.12 -m stage18c.study verify <dir>     runs every new-learner lifetime and schedule again
@@ -26,11 +26,12 @@ from stage18b.run import SCHEDULES, lifetime, switching
 from stage18c.learner import Contextual
 from stage18c.learner_branch import Branching
 from stage18c.learner_switch import Switching
+from stage18c.learner_route import Candidate
 
 HERE = Path(__file__).resolve().parent
 WORKERS = 3
 REUSED = ("previous", "truth")
-LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching)
+LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching, candidate=Candidate)
 
 
 def run_life(task):

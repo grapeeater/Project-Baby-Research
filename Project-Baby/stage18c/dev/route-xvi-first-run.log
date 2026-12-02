@@ -1,0 +1,12 @@
+resuming: 0 of 80 rows already present
+raw dev/route-xvi-72001-1-branch-follow-reuse-consult-combined-1.json.gz
+branch  : {"first_30": 0.833, "needed_to_90": 14, "median_lifetime_needed": 14, "late": 0.993, "on_return": 0.771, "unaffected_probes": 1.0, "false_knowledge": 0}
+          checks {'A1_first_30': True, 'A2_needed_to_90': True, 'A3_late': True, 'A4_on_return': False, 'A5_unaffected': True, 'A6_no_false_knowledge': True} | more than one memory 16 of 16 | branch/reuse/follow 14 0 0
+follow  : {"first_30": 0.833, "needed_to_90": 14, "median_lifetime_needed": 14, "late": 0.993, "on_return": 0.75, "unaffected_probes": 1.0, "false_knowledge": 0}
+          checks {'A1_first_30': True, 'A2_needed_to_90': True, 'A3_late': True, 'A4_on_return': False, 'A5_unaffected': True, 'A6_no_false_knowledge': True} | more than one memory 16 of 16 | branch/reuse/follow 14 0 36
+reuse   : {"first_30": 0.833, "needed_to_90": 14, "median_lifetime_needed": 14, "late": 0.993, "on_return": 0.771, "unaffected_probes": 1.0, "false_knowledge": 0}
+          checks {'A1_first_30': True, 'A2_needed_to_90': True, 'A3_late': True, 'A4_on_return': False, 'A5_unaffected': True, 'A6_no_false_knowledge': True} | more than one memory 16 of 16 | branch/reuse/follow 14 0 0
+consult : {"first_30": 0.819, "needed_to_90": 16, "median_lifetime_needed": 14, "late": 0.978, "on_return": 0.771, "unaffected_probes": 1.0, "false_knowledge": 0}
+          checks {'A1_first_30': True, 'A2_needed_to_90': False, 'A3_late': True, 'A4_on_return': False, 'A5_unaffected': True, 'A6_no_false_knowledge': True} | more than one memory 16 of 16 | branch/reuse/follow 14 0 0
+combined: {"first_30": 0.819, "needed_to_90": 16, "median_lifetime_needed": 14, "late": 0.978, "on_return": 0.75, "unaffected_probes": 1.0, "false_knowledge": 0}
+          checks {'A1_first_30': True, 'A2_needed_to_90': False, 'A3_late': True, 'A4_on_return': False, 'A5_unaffected': True, 'A6_no_false_knowledge': True} | more than one memory 16 of 16 | branch/reuse/follow 14 0 35
