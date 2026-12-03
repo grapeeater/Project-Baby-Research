@@ -26,11 +26,12 @@ from stage18b.run import SCHEDULES, lifetime, switching
 from stage18c.learner import Contextual
 from stage18c.learner_branch import Branching
 from stage18c.learner_switch import Switching
+from stage18c.learner_fix import Fixed
 
 HERE = Path(__file__).resolve().parent
 WORKERS = 3
 REUSED = ("previous", "truth")
-LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching)
+LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching, fix=Fixed)
 
 
 def run_life(task):

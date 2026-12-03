@@ -26,6 +26,9 @@ def make(arm):
     if arm == "switch":
         from stage18c.learner_switch import Switching
         return Switching("baby")
+    if arm == "fix":
+        from stage18c.learner_fix import Fixed
+        return Fixed("baby")
     return c_tests.make_original(arm)
 
 
