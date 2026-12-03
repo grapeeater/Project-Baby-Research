@@ -142,3 +142,56 @@ class DiscriminatingFollow(Fixed):
 
 class EvidenceRouting(EvidenceReturn, DiscriminatingFollow):
     """Use distinguishing evidence when resolving searches and following memories."""
+
+
+class VerifiedChoiceFirst(EvidenceRouting):
+    """Use an established choice while the current task still supports it."""
+
+    def choose(self, dials, locked=frozenset()):
+        action = super().choose(dials, locked)
+        if action is None or self.acting is None or self.challenge is not None:
+            return action
+        target, choice = action
+        step = dials[target]
+        key = step, self.scene.targets[target]
+        kept = unambiguous(self.core[self.acting], key)
+        done = tuple(value == TOP for value in dials)
+        if kept is None or kept == choice or self.tried.get((target, step, done), 0):
+            return action
+        if any(shown_key == key and shown != kept
+               for shown_key, shown in self._shown_by((self.scene, self.log))):
+            return action
+        return target, kept
+
+
+class VerifiedRetry(EvidenceRouting):
+    """Before leaving a plausible memory, test its established alternative once."""
+
+    def _verified_retry(self):
+        index = self.acting
+        if index is None or self.broken[index] or not self.log:
+            return None
+        entry = self.log[-1]
+        if entry[0] != "act" or entry[3] or entry[4] is not None:
+            return None
+        _, before, (target, choice), _, _, _ = entry
+        step = before[target]
+        kept = unambiguous(self.core[index], (step, self.task_scene.targets[target]))
+        done = tuple(value == TOP for value in before)
+        tried = self.tried.get((target, step, done), 0)
+        if kept is None or kept == choice or tried & (1 << kept):
+            return None
+        return before, target, kept
+
+    def _reconsider(self):
+        if self._verified_retry() is None:
+            super()._reconsider()
+
+    def choose(self, dials, locked=frozenset()):
+        retry = self._verified_retry()
+        if retry is not None:
+            before, target, choice = retry
+            if tuple(dials) == tuple(before) and target not in locked:
+                self.locked, self.challenge = locked, None
+                return target, choice
+        return super().choose(dials, locked)

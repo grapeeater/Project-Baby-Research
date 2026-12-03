@@ -66,7 +66,7 @@ def task_key(item):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("suite", choices=("routing", "back", "near", "near-panel", "safety", "planning", "mix"))
+    parser.add_argument("suite", choices=("routing", "back", "near", "near-panel", "near-recovery", "safety", "planning", "mix"))
     parser.add_argument("output", type=Path)
     parser.add_argument("arms", help="comma-separated learner names")
     parser.add_argument("workers", type=int, choices=(1, 2, 3))
@@ -83,6 +83,11 @@ def main():
     elif args.suite == "near":
         work = [("near", (KEY, seed, .6, arm))
                 for seed, arm in product((990102, 990101), arms)]
+    elif args.suite == "near-recovery":
+        cases = [(("q9", "q10", "q11", "q12"), 990101, .45),
+                 (("q9", "q10", "q11", "q12"), 990102, .45),
+                 (("q1", "q3", "q5", "q7"), 990101, .75)]
+        work = [("near", (*case, arm)) for case, arm in product(cases, arms)]
     elif args.suite == "near-panel":
         work = [("near", (key, seed, share, arm)) for key, seed, share, arm in product(
             (("q1", "q3", "q5", "q7"), KEY), (990101, 990102), (.45, .6, .75), arms)]

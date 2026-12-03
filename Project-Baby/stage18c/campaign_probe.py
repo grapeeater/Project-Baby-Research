@@ -20,11 +20,18 @@ def observed(base, records):
                 choices=[self._verified(w) for w in self.worlds],
                 established=[self._verified(c) for c in self.core],
                 pending=[len(tasks) for tasks in self.pend],
-                ids=list(self.ids), search=bool(self.searching), switches=[])
+                ids=list(self.ids), search=bool(self.searching), switches=[],
+                identified=self.serial_of(self.identified), observations=[])
             records.append(self.diagnostic)
 
         def serial_of(self, index):
             return self.ids[index] if index is not None else None
+
+        def observe(self, before, action, advanced):
+            if self.frozen:
+                self.diagnostic["observations"].append(
+                    [list(before), action, bool(advanced), self.serial_of(self.acting)])
+            return super().observe(before, action, advanced)
 
         def _switch(self, index):
             self.diagnostic["switches"].append(
@@ -44,14 +51,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("near", "back"))
     parser.add_argument("output", type=Path)
+    parser.add_argument("--key", default="q7,q8,q9,q10")
+    parser.add_argument("--seed", type=int, default=990102)
+    parser.add_argument("--share", type=float, default=.6)
+    parser.add_argument("--candidate", default="branch")
     args = parser.parse_args()
-    arms = {"fix": Fixed, "branch": Branching}
+    candidate = Branching if args.candidate == "branch" else type(dev_route.make(args.candidate))
+    arms = {"fix": Fixed, args.candidate: candidate}
     with args.output.open("x", encoding="utf-8") as out:
         for arm, learner in arms.items():
             records = []
             if args.mode == "near":
                 dev_near.c_tests.make = lambda _: observed(learner, records)
-                result = dev_near.c_tests.run_near((["q7", "q8", "q9", "q10"], 990102, .6, arm))
+                result = dev_near.c_tests.run_near((args.key.split(","), args.seed, args.share, arm))
             else:
                 dev_route.make = lambda _: observed(learner, records)
                 result = dev_route.run_back(("f6", "alpha", 73001, arm))

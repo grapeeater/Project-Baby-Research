@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from stage18c.campaign_trace import trace
-from stage18c.learner_campaign import UnverifiedAdoptionSearch
+from stage18c.learner_campaign import EvidenceRouting, UnverifiedAdoptionSearch
 
 
 class MixedSearchTests(unittest.TestCase):
@@ -26,6 +26,17 @@ class MixedSearchTests(unittest.TestCase):
             learner._settle(0, [task])
         classify.assert_called_once()
         self.assertEqual(learner.pend[0], [(task, "mismatch")])
+
+    def test_candidate_stores_the_better_explanation_separately(self):
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / "trace.jsonl"
+            trace(EvidenceRouting, output, 48)
+            rows = [json.loads(line) for line in output.read_text().splitlines()]
+        settled = rows[32]
+        self.assertEqual(settled["home_before"], 1)
+        self.assertNotEqual(settled["home_after"], settled["home_before"])
+        self.assertIn("new", settled["events"])
+        self.assertFalse(any(row["wrong"] for row in rows))
 
     def test_search_cannot_certify_a_previously_disputed_stretch(self):
         with TemporaryDirectory() as directory:

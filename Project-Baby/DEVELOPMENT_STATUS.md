@@ -2,6 +2,10 @@
 
 Baby remains **Child**. Stage XVIII-c development is in progress. Stage XIX has not run.
 
+## Final Child campaign
+
+The [local campaign report](stage18c/campaign/REPORT.md) records the traced failures, isolated fixes, regressions and the results that support keeping the V4 Pro checkpoint as the integrated baseline. The [Adolescent readiness record](stage18c/campaign/READINESS.md) describes the remaining development, audit and formal examination work.
+
 ## Preserved baseline
 
 DeepSeek V4 Pro's `487df4f4ce063c68249a137c5cc7f0515b01fda7` is tagged `stage18c-deepseek-v4-pro-checkpoint`. The [fix record](stage18c/FIX_RECORD.md) links the reproduction commands and records the reported replay and 324 matching reruns. Saved comparison and probe records corroborate the P0–P7, P9 and P10 checks, including 0 of 54 contaminated twin lifetimes and 99.4% answers on the original world after the first twin visit. The fix passed all six Stage XVI rows on used seeds. Peak learned memory was 13,968,170 bytes against the registered 16,000,000-byte limit.

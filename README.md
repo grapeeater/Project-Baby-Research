@@ -12,6 +12,8 @@ Baby remains **Child**. The owner approved Child after Stage XIV; Stage XIX, the
 
 The preserved DeepSeek V4 Pro checkpoint, `stage18c-deepseek-v4-pro-checkpoint` (`487df4f`), passes the XVIII-b comparison rows on previously used worlds. It eliminated the candidate's twin-world false established facts (7 of 54 lifetimes to 0 of 54) and recovered 99.4% performance on the original world after the first twin visit. Stage XVI old-law recall reached 91% and recovery took 14 tasks. DeepSeek reports 324 identical repeat runs. Those are development results. The earlier independent audits apply to their own frozen versions.
 
+The [final Child campaign](Project-Baby/stage18c/campaign/REPORT.md) compared targeted fixes and preserved their raw evidence. Baby remains Child. The recommended integrated checkpoint is the V4 Pro tag above.
+
 One cycle12 lifetime still established two false facts. The candidate still trails the earlier branching checkpoint on look-alike worlds and changed-rule retention. See the [checkpoint evidence](Project-Baby/stage18c/FIX_RECORD.md) and [current development status](Project-Baby/DEVELOPMENT_STATUS.md).
 
 ## How Baby is intended to learn

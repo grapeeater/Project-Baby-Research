@@ -1,0 +1,3 @@
+share 0.45 (actual 0.44) evidencerouting: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.706 first 30 0.370 | D from established alone 0.761 as she acts 0.908 | A alone 0.997 acts 0.917 | memories 4.00 | branches 0 forgot 0
+share 0.6 (actual 0.59) evidencerouting: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.701 first 30 0.465 | D from established alone 0.550 as she acts 0.814 | A alone 0.986 acts 0.981 | memories 4.06 | branches 8 forgot 0
+share 0.75 (actual 0.74) evidencerouting: n 18 | lifetimes with a false established fact 0 (most 0) | D success 0.757 first 30 0.646 | D from established alone 0.389 as she acts 0.733 | A alone 0.989 acts 0.964 | memories 4.00 | branches 17 forgot 0
