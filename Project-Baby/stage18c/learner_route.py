@@ -195,6 +195,9 @@ class Routed(Branching):
         self.follow_seen, self.follow_count = None, 0
         return True
 
+    def _can_switch_quickly(self, index):
+        return True
+
     def _reconsider(self):
         """Sonnet's controlled faster-switching experiment, restricted to branched kin."""
         if not self.SWITCH:
@@ -205,7 +208,7 @@ class Routed(Branching):
         if here is None or self._verified(self.worlds[here]) < MATURE:
             return super()._reconsider()
         options = [(self.fit[i], i) for i in range(len(self.worlds))
-                   if i != here and not self.broken[i]
+                   if i != here and not self.broken[i] and self._can_switch_quickly(i)
                    and (self.SWITCH_ALL or self._is_kin(here, i))]
         if options:
             value, other = max(options)

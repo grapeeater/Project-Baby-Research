@@ -78,6 +78,19 @@ def make(arm):
     if arm == "fix":
         from stage18c.learner_fix import Fixed
         return Fixed("baby")
+    if arm in ("search", "corroborated", "tiebreak", "adopted", "accumulated",
+               "adoptionsearch", "suffix", "evidencereturn", "discriminate", "evidencerouting"):
+        from stage18c.learner_campaign import (
+            AccumulatedSettlement, AdoptedMemoryEvidence, CorroboratedSwitch,
+            DiscriminatingFollow, EstablishedTieBreak, EvidenceReturn, EvidenceRouting, SearchEvidence, SearchSuffix,
+            UnverifiedAdoptionSearch,
+        )
+        trials = {"search": SearchEvidence, "corroborated": CorroboratedSwitch,
+                  "tiebreak": EstablishedTieBreak, "adopted": AdoptedMemoryEvidence,
+                  "accumulated": AccumulatedSettlement, "adoptionsearch": UnverifiedAdoptionSearch,
+                  "suffix": SearchSuffix, "evidencereturn": EvidenceReturn, "discriminate": DiscriminatingFollow,
+                  "evidencerouting": EvidenceRouting}
+        return trials[arm]("baby")
     if arm not in kinds:
         raise ValueError(f"unknown arm {arm}")
     return kinds[arm]("baby")

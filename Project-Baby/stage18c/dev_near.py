@@ -20,16 +20,10 @@ from b_common import SETS  # noqa: E402
 
 
 def make(arm):
-    if arm == "branch":
-        from stage18c.learner_branch import Branching
-        return Branching("baby")
-    if arm == "switch":
-        from stage18c.learner_switch import Switching
-        return Switching("baby")
-    if arm == "fix":
-        from stage18c.learner_fix import Fixed
-        return Fixed("baby")
-    return c_tests.make_original(arm)
+    if arm in ("b", "c"):
+        return c_tests.make_original(arm)
+    from stage18c.dev_route import make as route_make
+    return route_make(arm)
 
 
 c_tests.make_original = c_tests.make
