@@ -1,0 +1,183 @@
+{"case": "cycle12-99001-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 13224226, "false_tasks": 0, "most_false": 0, "facts_at_end": 200}
+{"case": "cycle12-99001-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10942832, "false_tasks": 0, "most_false": 0, "facts_at_end": 495}
+{"case": "cycle12-99002-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11921962, "false_tasks": 0, "most_false": 0, "facts_at_end": 382}
+{"case": "cycle12-99002-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11035136, "false_tasks": 0, "most_false": 0, "facts_at_end": 207}
+{"case": "cycle12-99003-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10464126, "false_tasks": 0, "most_false": 0, "facts_at_end": 288}
+{"case": "cycle12-99003-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11048420, "false_tasks": 0, "most_false": 0, "facts_at_end": 243}
+{"case": "cycle12-99004-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 12191376, "false_tasks": 0, "most_false": 0, "facts_at_end": 344}
+{"case": "cycle12-99004-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11082102, "false_tasks": 0, "most_false": 0, "facts_at_end": 283}
+{"case": "cycle12-99005-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10948189, "false_tasks": 0, "most_false": 0, "facts_at_end": 301}
+{"case": "cycle12-99005-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11366154, "false_tasks": 0, "most_false": 0, "facts_at_end": 385}
+{"case": "cycle12-99006-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11604090, "false_tasks": 0, "most_false": 0, "facts_at_end": 259}
+{"case": "cycle12-99006-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11016275, "false_tasks": 0, "most_false": 0, "facts_at_end": 339}
+{"case": "cycle6-99001-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 12813313, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99001-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 14483315, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99002-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10307559, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99002-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 9910804, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99003-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10634772, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99003-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 12150122, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99004-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10041008, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99004-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10350094, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99005-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10432730, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99005-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10980992, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99006-q1-q3-q5-q7.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11404095, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99006-q3-q5-q7-q8.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11889023, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "new-99001-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10549004}
+{"case": "new-99001-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10659608}
+{"case": "new-99001-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 11093151}
+{"case": "new-99001-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 11044866}
+{"case": "new-99001-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10651292}
+{"case": "new-99001-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 11591436}
+{"case": "new-99001-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10901244}
+{"case": "new-99001-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10489888}
+{"case": "new-99001-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10678464}
+{"case": "new-99002-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 11243084}
+{"case": "new-99002-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10443392}
+{"case": "new-99002-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10530924}
+{"case": "new-99002-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10513414}
+{"case": "new-99002-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10896948}
+{"case": "new-99002-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10569796}
+{"case": "new-99002-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10462392}
+{"case": "new-99002-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10664484}
+{"case": "new-99002-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10705920}
+{"case": "new-99003-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10716871}
+{"case": "new-99003-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10591324}
+{"case": "new-99003-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10406079}
+{"case": "new-99003-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10689520}
+{"case": "new-99003-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10486456}
+{"case": "new-99003-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10633483}
+{"case": "new-99003-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10454618}
+{"case": "new-99003-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10405384}
+{"case": "new-99003-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10658956}
+{"case": "new-99004-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 11849339}
+{"case": "new-99004-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10506424}
+{"case": "new-99004-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10912499}
+{"case": "new-99004-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10559880}
+{"case": "new-99004-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10403388}
+{"case": "new-99004-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10606244}
+{"case": "new-99004-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10521632}
+{"case": "new-99004-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10449480}
+{"case": "new-99004-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10619916}
+{"case": "new-99005-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10774876}
+{"case": "new-99005-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10759504}
+{"case": "new-99005-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10566856}
+{"case": "new-99005-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10514404}
+{"case": "new-99005-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10540300}
+{"case": "new-99005-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10874064}
+{"case": "new-99005-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10435066}
+{"case": "new-99005-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10344020}
+{"case": "new-99005-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10695006}
+{"case": "new-99006-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10426339}
+{"case": "new-99006-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10454312}
+{"case": "new-99006-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10638047}
+{"case": "new-99006-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10229929}
+{"case": "new-99006-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10689375}
+{"case": "new-99006-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10521262}
+{"case": "new-99006-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10756762}
+{"case": "new-99006-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10298888}
+{"case": "new-99006-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1560, "disagreements": 0, "bytes": 10804135}
+{"case": "protect-99001-q1-q3-q5-q7.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9958193, "false_tasks": 0, "most_false": 0, "facts_at_end": 3513}
+{"case": "protect-99001-q3-q5-q7-q8.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10041545, "false_tasks": 0, "most_false": 0, "facts_at_end": 3652}
+{"case": "protect-99002-q1-q3-q5-q7.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10028629, "false_tasks": 0, "most_false": 0, "facts_at_end": 3566}
+{"case": "protect-99002-q3-q5-q7-q8.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10005893, "false_tasks": 0, "most_false": 0, "facts_at_end": 3477}
+{"case": "protect-99003-q1-q3-q5-q7.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10089997, "false_tasks": 0, "most_false": 0, "facts_at_end": 3630}
+{"case": "protect-99003-q3-q5-q7-q8.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10079557, "false_tasks": 0, "most_false": 0, "facts_at_end": 3602}
+{"case": "protect-99004-q1-q3-q5-q7.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10033809, "false_tasks": 0, "most_false": 0, "facts_at_end": 3573}
+{"case": "protect-99004-q3-q5-q7-q8.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10023345, "false_tasks": 0, "most_false": 0, "facts_at_end": 3615}
+{"case": "protect-99005-q1-q3-q5-q7.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10108341, "false_tasks": 0, "most_false": 0, "facts_at_end": 3684}
+{"case": "protect-99005-q3-q5-q7-q8.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9962369, "false_tasks": 0, "most_false": 0, "facts_at_end": 3339}
+{"case": "protect-99006-q1-q3-q5-q7.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9856145, "false_tasks": 0, "most_false": 0, "facts_at_end": 3353}
+{"case": "protect-99006-q3-q5-q7-q8.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9982169, "false_tasks": 0, "most_false": 0, "facts_at_end": 3532}
+{"case": "twin-99001-q1-q3-q5-q7.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9705832, "false_tasks": 0, "most_false": 0, "facts_at_end": 1606}
+{"case": "twin-99001-q3-q5-q7-q8.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9527384, "false_tasks": 0, "most_false": 0, "facts_at_end": 1565}
+{"case": "twin-99002-q1-q3-q5-q7.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9654110, "false_tasks": 0, "most_false": 0, "facts_at_end": 1123}
+{"case": "twin-99002-q3-q5-q7-q8.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9419074, "false_tasks": 0, "most_false": 0, "facts_at_end": 1202}
+{"case": "twin-99003-q1-q3-q5-q7.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9354188, "false_tasks": 0, "most_false": 0, "facts_at_end": 1597}
+{"case": "twin-99003-q3-q5-q7-q8.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9440528, "false_tasks": 0, "most_false": 0, "facts_at_end": 1608}
+{"case": "twin-99004-q1-q3-q5-q7.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9332460, "false_tasks": 0, "most_false": 0, "facts_at_end": 1496}
+{"case": "twin-99004-q3-q5-q7-q8.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9903145, "false_tasks": 0, "most_false": 0, "facts_at_end": 864}
+{"case": "twin-99005-q1-q3-q5-q7.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9502732, "false_tasks": 0, "most_false": 0, "facts_at_end": 1848}
+{"case": "twin-99005-q3-q5-q7-q8.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9435992, "false_tasks": 0, "most_false": 0, "facts_at_end": 1167}
+{"case": "twin-99006-q1-q3-q5-q7.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9455864, "false_tasks": 0, "most_false": 0, "facts_at_end": 1526}
+{"case": "twin-99006-q3-q5-q7-q8.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9305476, "false_tasks": 0, "most_false": 0, "facts_at_end": 1399}
+{"case": "wiped-99001-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9202980}
+{"case": "wiped-99001-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9209751}
+{"case": "wiped-99001-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10004012}
+{"case": "wiped-99001-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9318471}
+{"case": "wiped-99001-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9709102}
+{"case": "wiped-99001-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 11591436}
+{"case": "wiped-99001-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9219483}
+{"case": "wiped-99001-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9621451}
+{"case": "wiped-99001-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9446986}
+{"case": "wiped-99002-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9561120}
+{"case": "wiped-99002-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9179385}
+{"case": "wiped-99002-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9278393}
+{"case": "wiped-99002-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9202225}
+{"case": "wiped-99002-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9318121}
+{"case": "wiped-99002-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 11347722}
+{"case": "wiped-99002-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9260561}
+{"case": "wiped-99002-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9279378}
+{"case": "wiped-99002-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10133604}
+{"case": "wiped-99003-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9377175}
+{"case": "wiped-99003-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9212473}
+{"case": "wiped-99003-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9208981}
+{"case": "wiped-99003-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9209225}
+{"case": "wiped-99003-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9689374}
+{"case": "wiped-99003-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10862464}
+{"case": "wiped-99003-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9202963}
+{"case": "wiped-99003-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9199877}
+{"case": "wiped-99003-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10556228}
+{"case": "wiped-99004-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9226737}
+{"case": "wiped-99004-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9212253}
+{"case": "wiped-99004-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10041654}
+{"case": "wiped-99004-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9218825}
+{"case": "wiped-99004-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9497961}
+{"case": "wiped-99004-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9745014}
+{"case": "wiped-99004-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9232829}
+{"case": "wiped-99004-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9564709}
+{"case": "wiped-99004-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9209249}
+{"case": "wiped-99005-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10551932}
+{"case": "wiped-99005-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9227785}
+{"case": "wiped-99005-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9775498}
+{"case": "wiped-99005-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9215419}
+{"case": "wiped-99005-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9197329}
+{"case": "wiped-99005-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9572874}
+{"case": "wiped-99005-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9209403}
+{"case": "wiped-99005-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9674339}
+{"case": "wiped-99005-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9250373}
+{"case": "wiped-99006-q1-q3-q5-q7.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9220527}
+{"case": "wiped-99006-q10-q11-q12-q1.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9129695}
+{"case": "wiped-99006-q11-q12-q1-q3.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9284140}
+{"case": "wiped-99006-q12-q1-q3-q5.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9521323}
+{"case": "wiped-99006-q3-q5-q7-q8.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9302338}
+{"case": "wiped-99006-q5-q7-q8-q9.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10761870}
+{"case": "wiped-99006-q7-q8-q9-q10.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9223733}
+{"case": "wiped-99006-q8-q9-q10-q11.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 9607377}
+{"case": "wiped-99006-q9-q10-q11-q12.json.gz", "tasks": 630, "questions": 1360, "disagreements": 0, "bytes": 10528786}
+{"case": "cycle12-99001-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11362977, "false_tasks": 0, "most_false": 0, "facts_at_end": 571}
+{"case": "cycle12-99001-q7-q8-q9-q10.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 9594730, "false_tasks": 0, "most_false": 0, "facts_at_end": 524}
+{"case": "cycle12-99002-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 9849832, "false_tasks": 0, "most_false": 0, "facts_at_end": 302}
+{"case": "cycle12-99003-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11795798, "false_tasks": 0, "most_false": 0, "facts_at_end": 394}
+{"case": "cycle12-99004-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10694324, "false_tasks": 0, "most_false": 0, "facts_at_end": 479}
+{"case": "cycle12-99005-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 9951128, "false_tasks": 0, "most_false": 0, "facts_at_end": 388}
+{"case": "cycle12-99006-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10641732, "false_tasks": 0, "most_false": 0, "facts_at_end": 474}
+{"case": "cycle6-99001-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11213598, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99001-q7-q8-q9-q10.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11934868, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99002-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 12033829, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99003-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 11246228, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99004-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10966967, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "cycle6-99005-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 12575686, "false_tasks": 0, "most_false": 0, "facts_at_end": 6}
+{"case": "cycle6-99006-q5-q7-q8-q9.json.gz", "tasks": 288, "questions": 120, "disagreements": 0, "bytes": 10604325, "false_tasks": 0, "most_false": 0, "facts_at_end": 0}
+{"case": "protect-99001-q5-q7-q8-q9.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9907929, "false_tasks": 0, "most_false": 0, "facts_at_end": 3339}
+{"case": "protect-99001-q7-q8-q9-q10.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10035689, "false_tasks": 0, "most_false": 0, "facts_at_end": 3519}
+{"case": "protect-99002-q5-q7-q8-q9.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 10350881, "false_tasks": 0, "most_false": 0, "facts_at_end": 3626}
+{"case": "protect-99003-q5-q7-q8-q9.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9925021, "false_tasks": 0, "most_false": 0, "facts_at_end": 3458}
+{"case": "protect-99004-q5-q7-q8-q9.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9991745, "false_tasks": 0, "most_false": 0, "facts_at_end": 3599}
+{"case": "protect-99005-q5-q7-q8-q9.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9946245, "false_tasks": 0, "most_false": 0, "facts_at_end": 3541}
+{"case": "protect-99006-q5-q7-q8-q9.json.gz", "tasks": 540, "questions": 480, "disagreements": 0, "bytes": 9964661, "false_tasks": 0, "most_false": 0, "facts_at_end": 3474}
+{"case": "twin-99001-q5-q7-q8-q9.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9615973, "false_tasks": 0, "most_false": 0, "facts_at_end": 1188}
+{"case": "twin-99002-q5-q7-q8-q9.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9331647, "false_tasks": 0, "most_false": 0, "facts_at_end": 1112}
+{"case": "twin-99003-q5-q7-q8-q9.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9447136, "false_tasks": 0, "most_false": 0, "facts_at_end": 1237}
+{"case": "twin-99004-q5-q7-q8-q9.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9678966, "false_tasks": 0, "most_false": 0, "facts_at_end": 1181}
+{"case": "twin-99005-q5-q7-q8-q9.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 10283625, "false_tasks": 0, "most_false": 0, "facts_at_end": 1042}
+{"case": "twin-99006-q5-q7-q8-q9.json.gz", "tasks": 300, "questions": 400, "disagreements": 0, "bytes": 9322547, "false_tasks": 0, "most_false": 0, "facts_at_end": 1330}

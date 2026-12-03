@@ -1,0 +1,242 @@
+{
+  "scope": "matched development subset, 18 used lifetimes per schedule",
+  "world_hashes_verified": true,
+  "v4_pro": {
+    "figures": {
+      "protect": {
+        "lifetimes": 18,
+        "tasks": 9720,
+        "established_ever_false": 0,
+        "established_most": 0,
+        "assumed_false_share_of_tasks": 0.012448559670781893,
+        "assumed_false_most": 19,
+        "success": 0.9476337448559671,
+        "facts_established_at_end": 3532.0555555555557,
+        "facts_held_at_end": 3918.1666666666665,
+        "success_without": 0.9542660693822274,
+        "success_with": 0.4214876033057851,
+        "failed_actions_without": 0.5617251797062194,
+        "failed_actions_with": 6.966942148760331,
+        "failed_actions_from_false_assumption": 7,
+        "needless_actions_from_false_assumption": 0,
+        "exams": {
+          "after visit 2, world 0": 0.9833333333333333,
+          "after visit 2, world 1": 0.9972222222222222,
+          "after visit 2, world 2": 0.9916666666666667,
+          "after visit 32, world 0": 0.9944444444444444,
+          "after visit 32, world 1": 0.9972222222222222,
+          "after visit 32, world 2": 1.0
+        },
+        "established_only": {
+          "after visit 2, world 0": 0.9805555555555555,
+          "after visit 2, world 1": 1.0,
+          "after visit 2, world 2": 0.9944444444444444,
+          "after visit 32, world 0": 0.9861111111111112,
+          "after visit 32, world 1": 1.0,
+          "after visit 32, world 2": 1.0
+        }
+      },
+      "twin": {
+        "lifetimes": 18,
+        "tasks": 5400,
+        "established_ever_false": 0,
+        "established_most": 0,
+        "assumed_false_share_of_tasks": 0.27185185185185184,
+        "assumed_false_most": 126,
+        "success": 0.882962962962963,
+        "facts_established_at_end": 1338.388888888889,
+        "facts_held_at_end": 1609.6666666666667,
+        "success_without": 0.9249745676500508,
+        "success_with": 0.7704359673024523,
+        "failed_actions_without": 0.8082400813835199,
+        "failed_actions_with": 2.577656675749319,
+        "failed_actions_from_false_assumption": 24,
+        "needless_actions_from_false_assumption": 2,
+        "exams": {
+          "after visit 0, world 0": 1.0,
+          "after visit 2, world 0": 1.0,
+          "after visit 2, world 3": 0.4527777777777778,
+          "after visit 4, world 0": 0.9750000000000001,
+          "after visit 4, world 3": 0.6555555555555556
+        },
+        "established_only": {
+          "after visit 0, world 0": 1.0,
+          "after visit 2, world 0": 0.9916666666666667,
+          "after visit 2, world 3": 0.4666666666666667,
+          "after visit 4, world 0": 0.9750000000000001,
+          "after visit 4, world 3": 0.6916666666666667
+        }
+      },
+      "cycle6": {
+        "lifetimes": 18,
+        "tasks": 5184,
+        "established_ever_false": 0,
+        "established_most": 0,
+        "assumed_false_share_of_tasks": 0.5121527777777778,
+        "assumed_false_most": 214,
+        "success": 0.6963734567901234,
+        "facts_established_at_end": 1.0,
+        "facts_held_at_end": 1991.111111111111,
+        "success_without": 0.8351126927639383,
+        "success_with": 0.5642184557438795,
+        "failed_actions_without": 1.8177145116646896,
+        "failed_actions_with": 4.888512241054614,
+        "failed_actions_from_false_assumption": 428,
+        "needless_actions_from_false_assumption": 2,
+        "exams": {},
+        "established_only": {
+          "after visit 47, world 0": 0.0,
+          "after visit 47, world 1": 0.0,
+          "after visit 47, world 2": 0.0
+        }
+      },
+      "cycle12": {
+        "lifetimes": 18,
+        "tasks": 5184,
+        "established_ever_false": 1,
+        "established_most": 2,
+        "assumed_false_share_of_tasks": 0.1402391975308642,
+        "assumed_false_most": 55,
+        "success": 0.7785493827160493,
+        "facts_established_at_end": 350.1666666666667,
+        "facts_held_at_end": 973.3333333333334,
+        "success_without": 0.8151222795602423,
+        "success_with": 0.5543328748280605,
+        "failed_actions_without": 2.069329145164909,
+        "failed_actions_with": 4.6767537826685,
+        "failed_actions_from_false_assumption": 286,
+        "needless_actions_from_false_assumption": 10,
+        "exams": {},
+        "established_only": {
+          "after visit 23, world 0": 0.18055555555555555,
+          "after visit 23, world 1": 0.1638888888888889,
+          "after visit 23, world 2": 0.09444444444444444
+        }
+      }
+    },
+    "checks_for_subset_only": {
+      "P9_switching_after_learning": true,
+      "P10_twin": true
+    },
+    "maximum_bytes": 13223962
+  },
+  "evidencerouting": {
+    "figures": {
+      "protect": {
+        "lifetimes": 18,
+        "tasks": 9720,
+        "established_ever_false": 0,
+        "established_most": 0,
+        "assumed_false_share_of_tasks": 0.01286008230452675,
+        "assumed_false_most": 19,
+        "success": 0.9474279835390946,
+        "facts_established_at_end": 3531.8333333333335,
+        "facts_held_at_end": 3916.9444444444443,
+        "success_without": 0.9542470036477332,
+        "success_with": 0.424,
+        "failed_actions_without": 0.5620635747785305,
+        "failed_actions_with": 6.872,
+        "failed_actions_from_false_assumption": 7,
+        "needless_actions_from_false_assumption": 0,
+        "exams": {
+          "after visit 2, world 0": 0.9833333333333333,
+          "after visit 2, world 1": 0.9972222222222222,
+          "after visit 2, world 2": 0.9916666666666667,
+          "after visit 32, world 0": 0.9944444444444444,
+          "after visit 32, world 1": 0.9972222222222222,
+          "after visit 32, world 2": 1.0
+        },
+        "established_only": {
+          "after visit 2, world 0": 0.9777777777777779,
+          "after visit 2, world 1": 1.0,
+          "after visit 2, world 2": 0.9944444444444444,
+          "after visit 32, world 0": 0.9833333333333333,
+          "after visit 32, world 1": 1.0,
+          "after visit 32, world 2": 1.0
+        }
+      },
+      "twin": {
+        "lifetimes": 18,
+        "tasks": 5400,
+        "established_ever_false": 0,
+        "established_most": 0,
+        "assumed_false_share_of_tasks": 0.27185185185185184,
+        "assumed_false_most": 126,
+        "success": 0.882962962962963,
+        "facts_established_at_end": 1338.388888888889,
+        "facts_held_at_end": 1609.6666666666667,
+        "success_without": 0.9249745676500508,
+        "success_with": 0.7704359673024523,
+        "failed_actions_without": 0.8082400813835199,
+        "failed_actions_with": 2.577656675749319,
+        "failed_actions_from_false_assumption": 24,
+        "needless_actions_from_false_assumption": 2,
+        "exams": {
+          "after visit 0, world 0": 1.0,
+          "after visit 2, world 0": 1.0,
+          "after visit 2, world 3": 0.4527777777777778,
+          "after visit 4, world 0": 0.9750000000000001,
+          "after visit 4, world 3": 0.6555555555555556
+        },
+        "established_only": {
+          "after visit 0, world 0": 1.0,
+          "after visit 2, world 0": 0.9916666666666667,
+          "after visit 2, world 3": 0.4666666666666667,
+          "after visit 4, world 0": 0.9750000000000001,
+          "after visit 4, world 3": 0.6916666666666667
+        }
+      },
+      "cycle6": {
+        "lifetimes": 18,
+        "tasks": 5184,
+        "established_ever_false": 0,
+        "established_most": 0,
+        "assumed_false_share_of_tasks": 0.5607638888888888,
+        "assumed_false_most": 129,
+        "success": 0.7276234567901234,
+        "facts_established_at_end": 0.3333333333333333,
+        "facts_held_at_end": 2161.5555555555557,
+        "success_without": 0.8269653052261748,
+        "success_with": 0.6498108015135879,
+        "failed_actions_without": 1.961352657004831,
+        "failed_actions_with": 3.6126590987272102,
+        "failed_actions_from_false_assumption": 296,
+        "needless_actions_from_false_assumption": 0,
+        "exams": {},
+        "established_only": {
+          "after visit 47, world 0": 0.0,
+          "after visit 47, world 1": 0.0,
+          "after visit 47, world 2": 0.0
+        }
+      },
+      "cycle12": {
+        "lifetimes": 18,
+        "tasks": 5184,
+        "established_ever_false": 0,
+        "established_most": 0,
+        "assumed_false_share_of_tasks": 0.13560956790123457,
+        "assumed_false_most": 46,
+        "success": 0.7866512345679012,
+        "facts_established_at_end": 351.8888888888889,
+        "facts_held_at_end": 992.6111111111111,
+        "success_without": 0.8194599419772373,
+        "success_with": 0.577524893314367,
+        "failed_actions_without": 2.0051327828609686,
+        "failed_actions_with": 4.6415362731152205,
+        "failed_actions_from_false_assumption": 282,
+        "needless_actions_from_false_assumption": 6,
+        "exams": {},
+        "established_only": {
+          "after visit 23, world 0": 0.19444444444444445,
+          "after visit 23, world 1": 0.14722222222222223,
+          "after visit 23, world 2": 0.11666666666666667
+        }
+      }
+    },
+    "checks_for_subset_only": {
+      "P9_switching_after_learning": true,
+      "P10_twin": true
+    },
+    "maximum_bytes": 14483315
+  }
+}

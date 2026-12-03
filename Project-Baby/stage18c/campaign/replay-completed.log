@@ -1,0 +1,43 @@
+Replayed 160 completed development parts
+Replayed 180 completed development parts
+{
+  "tasks": 94644,
+  "questions": 178560,
+  "disagreements": 0,
+  "parts": 183,
+  "peak_bytes": 14483315,
+  "same": 6,
+  "repeats": {
+    "cycle12-99002-q5-q7-q8-q9.json.gz": {
+      "primary_bytes": 9849832,
+      "repeat_bytes": 9849832,
+      "same": true
+    },
+    "cycle6-99002-q5-q7-q8-q9.json.gz": {
+      "primary_bytes": 12033829,
+      "repeat_bytes": 12033829,
+      "same": true
+    },
+    "new-99001-q1-q3-q5-q7.json.gz": {
+      "primary_bytes": 10549004,
+      "repeat_bytes": 10549004,
+      "same": true
+    },
+    "protect-99002-q5-q7-q8-q9.json.gz": {
+      "primary_bytes": 10350881,
+      "repeat_bytes": 10350881,
+      "same": true
+    },
+    "twin-99002-q5-q7-q8-q9.json.gz": {
+      "primary_bytes": 9331647,
+      "repeat_bytes": 9331647,
+      "same": true
+    },
+    "wiped-99001-q1-q3-q5-q7.json.gz": {
+      "primary_bytes": 9202980,
+      "repeat_bytes": 9202980,
+      "same": true
+    }
+  },
+  "switching_faults": []
+}

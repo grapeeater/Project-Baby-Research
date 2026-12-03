@@ -27,7 +27,9 @@ The q9/q10/q11/q12 case at seed 990101 and 45% requested agreement reproduced th
 
 This narrows the failure from initial context selection to the authority of unverified rules within a retrieved memory. After an unverified choice fails, the routing can switch to memories with weak positive or zero evidence simply because they have not yet contradicted the observation. The controlled follow-up gives a known established choice the first attempt unless observations in the same task already contradict it. It uses the same rule during training and during frozen probes, with no extra input.
 
-[Paired action-level trace](near-q9-original-loss.jsonl).
+A fresh local rerun on the same consumed seed isolated the cause. The distinguishing-choice rule by itself reproduced the combined learner's 40% acting score in the original world, despite 100% from established knowledge alone. The direct search settlement repair by itself matched V4 Pro's 100% in the original world and 55% in the similar world. That repair previously missed the Stage XVI recovery limit at 16 tasks. The distinguishing-choice rule by itself also reproduced the original cycle12 failure with two false facts. This separates the changed-rule retention gain and return-world regression from the contamination repair.
+
+[Paired action-level trace](near-q9-original-loss.jsonl) · [Isolated counterexample reruns](isolated-counterexamples.jsonl).
 
 ## Changed-rule retention
 

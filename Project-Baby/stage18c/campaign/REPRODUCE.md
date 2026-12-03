@@ -70,6 +70,22 @@ To start independent repeat work while the initial comparison is running, the op
 In the routing suite the changed-rule case is f6/alpha 73001. The two focused look-alike cases use the q7 set at 60% agreement. The expanded panel uses q1 and q7 at 45%, 60% and 75% requested agreement, for both used seeds. Four alternate-law cases at seed 72005 are the quick checks for old-rule recall. These are diagnostic cases selected from previously measured failures. Candidate screening compares each edit separately against the fixed checkpoint. A useful safety result includes both zero false established facts and positive evidence of learned choices and useful actions. Changes that fail an existing required row do not proceed to comprehensive validation unless separately fixed and retested.
 
 
+## Independent checks of the stopped comparison
+
+The ordinary compare and verify commands above resume from the preserved parts. For the exact isolated counterexamples:
+
+    py -3.12 -c "from stage18c.campaign_eval import CYCLE_KEY, switch_case; print(switch_case((CYCLE_KEY,99002,'cycle12','discriminate'))['figures'])"
+    py -3.12 -m stage18c.campaign_eval near-recovery stage18c/campaign/near-isolated-reproduction.jsonl discriminate,evidencereturn,evidencerouting 1
+
+The near-recovery command additionally runs the same other two used cases for each arm. The archived isolated counterexamples ran only its first case for each arm. To repeat the four switching schedules for the affected key and replay the complete saved parts without the learner:
+
+    py -3.12 -u -c "from pathlib import Path; from stage18c.study import one; p=Path('stage18c/campaign/repeat-evidencerouting/parts'); p.mkdir(parents=True,exist_ok=True); k=('q5','q7','q8','q9'); [(one((p,('sealed',k,99002,kind,'evidencerouting'))),print('Independent switch repeat',kind,flush=True)) for kind in ('cycle12','twin','protect','cycle6')]"
+    py -3.12 -m stage18c.campaign_replay stage18c/campaign/compare-evidencerouting/parts stage18c/campaign/replayed-completed.jsonl stage18c/campaign/repeat-evidencerouting/parts
+
+A truly independent repeat starts with an empty repeat directory. These commands reuse its saved parts when the directory exists. Replay re-executes recorded actions through the world rules and is resumable against the named JSONL output. It compares a repeat to a primary case only when both files exist. The comparison ignores measured memory in the equality test and reports both measurements separately. The saved replay and repeat subset cannot establish P8 or a complete P0–P10 outcome.
+
+To reproduce the paired switching figures, load the baseline with `stage18b.study.load(Path("stage18c/dev/compare-fix-1"))` and use its `switched` array. For the candidate, load each finished switching part from `compare-evidencerouting/parts` with `stage18c.campaign_replay.read_record`. In both sets, keep keys q1/q3/q5/q7, q3/q5/q7/q8 and q5/q7/q8/q9, six seeds each. Verify that the `(key, seed, kind)` tuples match before computing `stage18b.measure.switching_rows(rows, [stage18b.study.knowledge_of(row) for row in rows])`. The next three unpaired candidate parts stay in the replay and memory totals.
+
 ## Disclosed harness corrections
 
 The archived routing-corroborated-tiebreak and routing-adopted-accumulated files contain earlier mixed-suite attempts. Their near rows were mislabeled branching results, because the inherited look-alike dispatcher silently substituted branching for new names. Their changed-rule and Stage XVI rows used the requested learner. The corrected-dispatch near file is the replacement for the invalid near rows.

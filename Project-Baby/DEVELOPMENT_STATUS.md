@@ -1,10 +1,10 @@
 # Project Baby: development status and next assignment
 
-Baby remains **Child**. Stage XVIII-c development is in progress. Stage XIX has not run.
+Baby remains **Child**. The final Child campaign ended with a reproducible cross-world execution regression. Stage XIX has not run.
 
 ## Final Child campaign
 
-The [local campaign report](stage18c/campaign/REPORT.md) records the traced failures, isolated fixes, regressions and the results that support keeping the V4 Pro checkpoint as the integrated baseline. The [Adolescent readiness record](stage18c/campaign/READINESS.md) describes the remaining development, audit and formal examination work.
+EvidenceRouting eliminated the traced cycle12 failure and improved changed-rule return from 85.0% to 95.8%. It also improved learning in all three tested look-alike conditions. On one original-world case it still knew all the right answers and acted correctly only 40% of the time, versus 100% for V4 Pro. The [local campaign report](stage18c/campaign/REPORT.md) records the failure, tests and resumable partial comparison. V4 Pro remains the integrated baseline. The current candidate cannot go forward to formal registration. The [Adolescent readiness record](stage18c/campaign/READINESS.md) describes the remaining development, audit and formal examination work.
 
 ## Preserved baseline
 
