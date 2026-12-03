@@ -1,13 +1,13 @@
 """Stage XVIII-c development runs and checks. Used worlds only: nothing here is a formal result.
 
-py -3.12 -m stage18c.study compare <dir> [workers] [learner]
+py -3.12 -m stage18c.study compare <dir> [workers] [learner] [--keep-parts]
                                             the same lifetimes, schedules and seeds as the Stage
                                             XVIII-b formal run, judged by Stage XVIII-b's rows.
                                             learner: `c` (stage18c/learner.py) or `branch`
                                             (stage18c/learner_branch.py). Each finished run is
                                             kept, so running it again resumes
-py -3.12 -m stage18c.study replay <dir>     every row but P7 and P8 again, without the learner
-py -3.12 -m stage18c.study verify <dir>     runs every new-learner lifetime and schedule again
+py -3.12 -m stage18c.study replay <dir> [workers]     every row but P7 and P8 again, without the learner
+py -3.12 -m stage18c.study verify <dir> [workers] [repeat_parts]     runs every new-learner lifetime and schedule again
 
 The `previous` and `truth` rows are read from the Stage XVIII-b formal record: the first learner
 and the worlds are unchanged, and the second needs no learner of hers.
@@ -27,11 +27,13 @@ from stage18c.learner import Contextual
 from stage18c.learner_branch import Branching
 from stage18c.learner_switch import Switching
 from stage18c.learner_fix import Fixed
+from stage18c.learner_campaign import EvidenceRouting
 
 HERE = Path(__file__).resolve().parent
 WORKERS = 3
 REUSED = ("previous", "truth")
-LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching, fix=Fixed)
+LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching, fix=Fixed,
+                evidencerouting=EvidenceRouting)
 
 
 def run_life(task):
@@ -71,7 +73,7 @@ def collect(pool, parts, tasks):
     return out
 
 
-def compare(directory, workers=WORKERS, name="c"):
+def compare(directory, workers=WORKERS, name="c", keep_parts=False):
     if name not in LEARNERS:
         raise SystemExit(f"unknown learner {name}: {sorted(LEARNERS)}")
     parts = directory / "parts"
@@ -88,11 +90,12 @@ def compare(directory, workers=WORKERS, name="c"):
         figures, checks = xviiib.judge(record["rows"], record["switched"], pool)
     summary = dict(note="development on used worlds", learner=name, figures=figures, checks=checks)
     (directory / "summary.json").write_text(json.dumps(summary, indent=1) + chr(10))
-    shutil.rmtree(parts)                    # everything in it is now in the record
+    if not keep_parts:
+        shutil.rmtree(parts)                # everything in it is now in the record
     print(json.dumps(summary, indent=1))
 
 
-def verify(directory, workers=WORKERS):
+def verify(directory, workers=WORKERS, parts=None):
     record = xviiib.load(directory)
     name = record.get("learner", "c")
     lives = [(r["source"], r["key"], r["seed"], r["arm"]) for r in record["rows"]
@@ -100,8 +103,15 @@ def verify(directory, workers=WORKERS):
     switches = [(r["source"], r["key"], r["seed"], r["kind"]) for r in record["switched"]]
     saved = [r for r in record["rows"] if r["arm"] not in REUSED] + record["switched"]
     with ProcessPoolExecutor(max_workers=workers) as pool:
-        again = list(pool.map(run_life, [t + (name,) for t in lives], chunksize=1))
-        again += list(pool.map(run_switch, [t + (name,) for t in switches], chunksize=1))
+        if parts is None:
+            again = list(pool.map(run_life, [t + (name,) for t in lives], chunksize=1))
+            again += list(pool.map(run_switch, [t + (name,) for t in switches], chunksize=1))
+        else:
+            if parts.resolve() == (directory / "parts").resolve():
+                raise ValueError("independent verification requires its own output directory")
+            parts.mkdir(parents=True, exist_ok=True)
+            again = collect(pool, parts, [t + (name,) for t in lives])
+            again += collect(pool, parts, [t + (name,) for t in switches])
     # memory size is measured, not part of what she did
     strip = lambda r: {k: v for k, v in json.loads(json.dumps(r)).items() if k != "bytes"}
     same = sum(strip(a) == strip(b) for a, b in zip(again, saved))
@@ -131,11 +141,12 @@ def main(argv):
     if mode == "compare":
         workers = int(argv[2]) if len(argv) > 2 else WORKERS
         name = argv[3] if len(argv) > 3 else "c"
-        compare(directory, workers, name)
+        compare(directory, workers, name, keep_parts="--keep-parts" in argv[4:])
     elif mode == "verify":
-        verify(directory, int(argv[2]) if len(argv) > 2 else WORKERS)
+        verify(directory, int(argv[2]) if len(argv) > 2 else WORKERS,
+               Path(argv[3]) if len(argv) > 3 else None)
     elif mode == "replay":
-        replay(directory)
+        replay(directory, int(argv[2]) if len(argv) > 2 else WORKERS)
     else:
         raise SystemExit(__doc__)
 
