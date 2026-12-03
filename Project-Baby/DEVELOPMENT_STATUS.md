@@ -1,6 +1,12 @@
 # Project Baby: development status and next assignment
 
-Status as of 1 December 2026. This is a handoff, not a registration or a promotion decision. Baby remains **Child**. Stage XVIII-c is unfinished and has not been registered for formal evaluation; Stage XIX has not been run.
+Baby remains **Child**. Stage XVIII-c development is in progress. Stage XIX has not run.
+
+## Preserved baseline
+
+DeepSeek V4 Pro's `487df4f4ce063c68249a137c5cc7f0515b01fda7` is tagged `stage18c-deepseek-v4-pro-checkpoint`. The [fix record](stage18c/FIX_RECORD.md) links the reproduction commands and records the reported replay and 324 matching reruns. Saved comparison and probe records corroborate the P0–P7, P9 and P10 checks, including 0 of 54 contaminated twin lifetimes and 99.4% answers on the original world after the first twin visit. The fix passed all six Stage XVI rows on used seeds. Peak learned memory was 13,968,170 bytes against the registered 16,000,000-byte limit.
+
+The remaining development weaknesses are one cycle12 lifetime with two false established facts, weaker look-alike performance than branching, and 85.0% versus branching's 91.7% on the first five affected changed-rule return tasks. The fresh XVIII-b formal failure still stands. Earlier independent audits cover earlier learners. The historical handoff below explains the work that preceded this baseline.
 
 ## Start here
 
@@ -16,7 +22,7 @@ The remaining Stage XVI A4 regression is material: on the initial three tuning s
 
 Fable's [AUDIT_2.md](stage18c/audit/AUDIT_2.md) suggests missing choice rules, rather than switching speed alone, explain much of A4: experience collected while acting from another memory is not learned there when the settled `home` remains elsewhere. This is a limited diagnosis: one seed per learner, 48 swaps each, an approximate definition of held rules, and an XVIII-b comparison trace interrupted by out-of-memory. Extra branches of the same law also appeared in some lifetimes.
 
-## Proposed next implementation assignment
+## Historical handoff before the routing and twin experiments
 
 These are Fable's hypotheses to test separately on used worlds, not changes already made or an approved protocol:
 
