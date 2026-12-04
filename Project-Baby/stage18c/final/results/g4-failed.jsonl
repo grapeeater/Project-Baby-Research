@@ -1,0 +1,3 @@
+{"suite": "failed", "case": ["fix"], "result": {"arm": "fix", "false_tasks": 0, "most": 0, "first": [], "success": [111, 109, 106, 120, 94], "bytes": 10756498, "memories": 4, "facts_established": 4635, "events": {}}, "seconds": 113.161, "pid": 50076}
+{"suite": "failed", "case": ["fixb2"], "result": {"arm": "fixb2", "false_tasks": 0, "most": 0, "first": [], "success": [111, 109, 106, 120, 94], "bytes": 10845293, "memories": 4, "facts_established": 4635, "events": {}}, "seconds": 113.767, "pid": 50384}
+{"suite": "failed", "case": ["fixa"], "result": {"arm": "fixa", "false_tasks": 0, "most": 0, "first": [], "success": [111, 109, 106, 120, 94], "bytes": 10756498, "memories": 4, "facts_established": 4635, "events": {}}, "seconds": 113.802, "pid": 11372}

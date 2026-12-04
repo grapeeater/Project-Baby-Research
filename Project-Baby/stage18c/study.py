@@ -28,12 +28,14 @@ from stage18c.learner_branch import Branching
 from stage18c.learner_switch import Switching
 from stage18c.learner_fix import Fixed
 from stage18c.learner_campaign import EvidenceRouting
+from stage18c.final.learner import CLASSES as FINAL
 
 HERE = Path(__file__).resolve().parent
 WORKERS = 3
 REUSED = ("previous", "truth")
 LEARNERS = dict(c=Contextual, branch=Branching, switch=Switching, fix=Fixed,
                 evidencerouting=EvidenceRouting)
+LEARNERS.update(FINAL)                      # final campaign candidates (stage18c/final)
 
 
 def run_life(task):

@@ -1,38 +1,26 @@
-# Project Baby: development status and next assignment
+# Project Baby: current development status
 
-Baby remains **Child**. The final Child campaign ended with a reproducible cross-world execution regression. Stage XIX has not run.
+**As of the B′ campaign recorded 4 December 2026:** Baby remains **Child**, the owner-approved classification from [Stage XIV](stage14/PROMOTION.md). Stage XVIII-c has a completed candidate and development evidence; it has not been registered for a formal examination or approved for promotion. Stage XIX remains outstanding.
 
-## Final Child campaign
+The protected B′ development baseline is `c9bb194`; `20a7ed4` is the subsequent documentation commit. B′ is implemented as `FixB2` in [stage18c/final/learner.py](stage18c/final/learner.py), layered on V4 Pro. It is a development candidate, not an independently certified graduation checkpoint. The earlier V4 Pro checkpoint `487df4f` remains preserved as `stage18c-deepseek-v4-pro-checkpoint`.
 
-EvidenceRouting eliminated the traced cycle12 failure and improved changed-rule return from 85.0% to 95.8%. It also improved learning in all three tested look-alike conditions. On one original-world case it still knew all the right answers and acted correctly only 40% of the time, versus 100% for V4 Pro. The [local campaign report](stage18c/campaign/REPORT.md) records the failure, tests and resumable partial comparison. V4 Pro remains the integrated baseline. The current candidate cannot go forward to formal registration. The [Adolescent readiness record](stage18c/campaign/READINESS.md) describes the remaining development, audit and formal examination work.
+## What changed and what was observed
 
-## Preserved baseline
+After a false alarm during a context search, the old path could judge an experience against a side copy that had already learned it. B′ restores the pre-search working view and processes each new experience in order through the existing settled path: judge, then learn. It changes that special path without adding a threshold or a new memory mechanism. See the [diagnosis](stage18c/final/DIAGNOSIS.md), [plan](stage18c/final/PLAN.md), and [campaign report](stage18c/final/REPORT.md).
 
-DeepSeek V4 Pro's `487df4f4ce063c68249a137c5cc7f0515b01fda7` is tagged `stage18c-deepseek-v4-pro-checkpoint`. The [fix record](stage18c/FIX_RECORD.md) links the reproduction commands and records the reported replay and 324 matching reruns. Saved comparison and probe records corroborate the P0–P7, P9 and P10 checks, including 0 of 54 contaminated twin lifetimes and 99.4% answers on the original world after the first twin visit. The fix passed all six Stage XVI rows on used seeds. Peak learned memory was 13,968,170 bytes against the registered 16,000,000-byte limit.
+On used worlds, the report records original-world losses of 3/54 → 0/54; matched eight-seed Stage XVI recovery of 14 → 13 tasks and old-rule recall of 90.9% → 91.7%; changed-rule return of 85.0% → 93.3% on the first five affected tasks; cycle12's maximum false established facts of 2 → 0; and 360/360 planning and preservation probes. P0–P10 passed the development comparison. The saved record replay had zero disagreements; 324/324 repeated lifetimes matched; 22/22 unit tests passed. These are campaign-reported results, not new tests for this documentation or a fresh independent certification. [Results and methodology](stage18c/final/REPORT.md#5-matched-baselines-and-candidate-results).
 
-The remaining development weaknesses are one cycle12 lifetime with two false established facts, weaker look-alike performance than branching, and 85.0% versus branching's 91.7% on the first five affected changed-rule return tasks. The fresh XVIII-b formal failure still stands. Earlier independent audits cover earlier learners. The historical handoff below explains the work that preceded this baseline.
+B′ does not solve all weaknesses: unfamiliar look-alike world acting was 58.8% in the panel, and cycle6 rapid-switch success was 67.1%. Memory-fit scoring and the working view remain coupled to action; rule representations and generalization are limited. [Detailed limitations](stage18c/final/REPORT.md#6-weaknesses-and-reproducibility-limits).
 
-## Start here
+## Provenance correction
 
-Read the [repository README](../README.md) for the architecture and research history, [Child promotion](stage14/PROMOTION.md) for the current classification, and [Adolescent handoff](stage14/ADOLESCENT_HANDOFF.md) for the proposed development sequence. The [XV–XVII audit](stage17/audit/AUDIT.md) reproduced the reported results but withheld Adolescent promotion. [XVIII](stage18/REPORT.md) and [XVIII-b](stage18b/REPORT.md) failed their registered evaluations; XVIII-b failed P6 with one false established fact in one of 54 lifetimes. The original formal outcomes remain unchanged.
+An earlier run resumed by experiment label after its learner changed, reusing old results. The saved three-seed 14-task V4 Pro claim was produced by an earlier learner, not the committed V4 Pro. The committed V4 Pro result is 16 tasks on those three seeds and 14 on the matched eight-seed pool. See the [resolved provenance note](stage18c/final/results/REPRO_NOTE.md). Earlier diagnostic reports and the [fix record](stage18c/FIX_RECORD.md) are historical records; where they conflict, use the later provenance finding for interpretation, without altering their original results.
 
-The learners are bounded, explicit rule and memory systems operating on structured observations in small text worlds, not a pretrained language model. The environments expose actions and outcomes; hidden evaluator laws must not be supplied to the learner. See the README and stage protocols for interfaces, accounting and controls. Stage XVIII-b separates established knowledge from hypotheses; the XVIII-c branching variant files disputed laws in related but separate memories rather than merging them. Inspect [branching code](stage18c/learner_branch.py), [development record](stage18c/DEVELOPMENT.md), [proposal](stage18c/PROPOSAL.md), [recovery record](stage18c/RECOVERY.md), and both [first](stage18c/audit/AUDIT.md) and [latest](stage18c/audit/AUDIT_2.md) audits. DeepSeek's branching checkpoint is `stage18c-branch-checkpoint`; subsequent Sonnet experiments are recorded in the history and development record.
+## Evidence and next milestones
 
-## Findings and limitations
+- [Child promotion and limitations](stage14/PROMOTION.md); [Stage XIV independent audit](stage14/audit/AUDIT.md).
+- [XV–XVII independent audit](stage17/audit/AUDIT.md); [XVIII formal result](stage18/REPORT.md); [XVIII-b formal result](stage18b/REPORT.md). The two latter formal evaluations failed and remain failed.
+- [Final Child campaign before B′](stage18c/campaign/REPORT.md); [diagnostic report](stage18c/diagnostic/REPORT.md); [B′ report](stage18c/final/REPORT.md); [audit brief](stage18c/final/AUDIT_BRIEF.md). Earlier audits apply to their own frozen versions.
+- [Navigation and reproduction](README.md) and [plain-English architecture guide](ARCHITECTURE_GUIDE.md).
 
-On reused XVIII-b lifetimes the branching learner's development comparison reports zero P6 false established facts in 54, replay agreement and 324 identical repeat runs; this is not an independent fresh formal evaluation. On a used-world changed-rule return test, first-five affected success was 0.925 for branching, versus 0.592 for XVIII-b and 0.454 for the earlier XVIII-c learner. These are conditional development results, not broad capability claims.
-
-The remaining Stage XVI A4 regression is material: on the initial three tuning seeds, old-law-return success was 0.764 for branching versus the 0.85 requirement and 0.917 for XVIII-b. Sonnet's faster-switching variant reached about 0.83 pooled over usable tuning seeds, still below the bar, and reduced success in the previously failed lifetime; its full comparison, replay, repeat run and unit tests were not performed. Seed 72006 lacked an unaffected probe for k1. Look-alike worlds also showed a cost in D, and switching from birth remains weak. See the detailed measurements and limits in [DEVELOPMENT.md](stage18c/DEVELOPMENT.md).
-
-Fable's [AUDIT_2.md](stage18c/audit/AUDIT_2.md) suggests missing choice rules, rather than switching speed alone, explain much of A4: experience collected while acting from another memory is not learned there when the settled `home` remains elsewhere. This is a limited diagnosis: one seed per learner, 48 swaps each, an approximate definition of held rules, and an XVIII-b comparison trace interrupted by out-of-memory. Extra branches of the same law also appeared in some lifetimes.
-
-## Historical handoff before the routing and twin experiments
-
-These are Fable's hypotheses to test separately on used worlds, not changes already made or an approved protocol:
-
-1. Let settled `home` follow a task to an explaining kin memory when a verified home choice failed and the task finishes using that kin, through the existing leaving step; learn the task there without lowering establishment standards.
-2. Before filing a disputed stretch as a new branch, reuse an existing kin memory if it explains the stretch.
-3. When the active memory is silent, try an established choice from kin as an action, without merging stored knowledge. Test the near-match cost.
-4. Test the in-task QUICK change alone and drop it if it does not independently earn its place. Keep memories separate; merging risks false established facts in alternating near-match worlds.
-
-Before proposing registration, isolate changes 1–4, check all six Stage XVI rows, and run the final learner's full XVIII-b comparison, replay and repeat run. Test near matches at 45%, 60% and 75%, including alternating A and near-match D, false established facts, D success and D established-only answers; set development thresholds on used worlds. Check changed-rule return, an unchanged world action by action, memory counts and forgetting. Seeds 72001–72009 are tuning seeds; reserve at least nine untouched seeds and define unusable-seed handling in advance. The owner decides thresholds and registration. Preserve original protocols, checkpoints and evidence; do not silently weaken gates or treat used worlds as fresh. Follow the resource limits and commands recorded in the stage documentation, and avoid repeating the out-of-memory failure.
+Fresh formal registration, examination and any promotion are separate owner decisions. Historical results, protocols, checkpoints and previous failures remain intact; previously used worlds are not fresh holdouts.
